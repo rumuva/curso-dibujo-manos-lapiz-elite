@@ -8,6 +8,8 @@ convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/asset
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U14-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.png
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U17-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U17-infografia.png using filter : draw_png_Export
+Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U17-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U15-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U15-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U15-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U06-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U06-infografia.png using filter : draw_png_Export
@@ -20,8 +22,12 @@ convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/asset
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U03-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U10-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U10-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U10-infografia.png
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U16-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U16-infografia.png using filter : draw_png_Export
+Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U16-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.png
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U18-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U18-infografia.png using filter : draw_png_Export
+Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U18-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U11-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U11-infografia.png using filter : draw_png_Export

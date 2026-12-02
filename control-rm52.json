@@ -1110,6 +1110,228 @@
           20
         ]
       }
+    },
+    "U16": {
+      "autoevaluacion": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "evaluacion_final": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          66,
+          9,
+          0,
+          0,
+          0
+        ],
+        "Actividad grupal": [
+          0,
+          57,
+          3,
+          0,
+          0
+        ],
+        "Caso profesional": [
+          0,
+          0,
+          55,
+          0,
+          0
+        ],
+        "Simulación": [
+          0,
+          0,
+          8,
+          32,
+          0
+        ],
+        "Reto": [
+          0,
+          0,
+          0,
+          34,
+          6
+        ],
+        "Refuerzo": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "Asociación de glosario": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "Repaso": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ]
+      }
+    },
+    "U17": {
+      "autoevaluacion": [
+        16,
+        16,
+        16,
+        15,
+        15
+      ],
+      "evaluacion_final": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          86,
+          14,
+          0,
+          0,
+          0
+        ],
+        "Actividad grupal": [
+          0,
+          72,
+          8,
+          0,
+          0
+        ],
+        "Caso profesional": [
+          0,
+          0,
+          70,
+          0,
+          0
+        ],
+        "Simulación": [
+          0,
+          0,
+          8,
+          42,
+          0
+        ],
+        "Reto": [
+          0,
+          0,
+          0,
+          44,
+          5
+        ],
+        "Refuerzo": [
+          0,
+          0,
+          0,
+          0,
+          30
+        ],
+        "Asociación de glosario": [
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "Repaso": [
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      }
+    },
+    "U18": {
+      "autoevaluacion": [
+        15,
+        15,
+        14,
+        14,
+        14
+      ],
+      "evaluacion_final": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          80,
+          10,
+          0,
+          0,
+          0
+        ],
+        "Actividad grupal": [
+          0,
+          69,
+          1,
+          0,
+          0
+        ],
+        "Caso profesional": [
+          0,
+          0,
+          65,
+          0,
+          0
+        ],
+        "Simulación": [
+          0,
+          0,
+          13,
+          37,
+          0
+        ],
+        "Reto": [
+          0,
+          0,
+          0,
+          42,
+          9
+        ],
+        "Refuerzo": [
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "Asociación de glosario": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "Repaso": [
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      }
     }
   }
 }

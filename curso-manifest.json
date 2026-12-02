@@ -1429,7 +1429,53 @@
         "Estudio de planos con luz única"
       ],
       "objetivo": "Organizar familias de luz y sombra según una fuente definida y superficies observadas.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué registro permite interpretar mejor un cambio de iluminación?",
+          "opciones": [
+            "Solo la marca comercial del lápiz",
+            "Fuente, postura, vista, apoyo y condiciones que variaron",
+            "Un ángulo exacto inventado a partir de la sombra"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué distingue una sombra proyectada?",
+          "opciones": [
+            "Una superficie receptora y una región que intercepta luz de la fuente considerada",
+            "Un negro obligatorio más intenso que cualquier otra zona",
+            "La presencia de dos objetos independientes"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Cómo se representa la luz reflejada en este taller?",
+          "opciones": [
+            "Como halo blanco continuo alrededor de cada dedo",
+            "Como demostración automática de la reflectancia exacta de piel",
+            "Según extensión y relación observadas, sin franja obligatoria"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué implica una banda oscura longitudinal en el dorso?",
+          "opciones": [
+            "Que se ha identificado un tendón sin otras pruebas",
+            "Que debe interpretarse con superficie, iluminación y contraste anatómico",
+            "Que siempre es una arruga profunda"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Para qué sirve la escala propia de cinco valores?",
+          "opciones": [
+            "Para controlar relaciones gráficas del estudio",
+            "Para medir luminancia física sin instrumento",
+            "Para asignar un gris fijo a cada hueso"
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U17",
@@ -1475,7 +1521,53 @@
         "Unidad tonal de la mano"
       ],
       "objetivo": "Modelar la mano con transiciones y bordes que preserven el volumen anatómico.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa unidad tonal de la mano?",
+          "opciones": [
+            "Usar el mismo gris en todos los dedos",
+            "Hacer coherentes decisiones locales y relaciones del conjunto",
+            "Acabar cada dedo con contraste máximo por separado"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Una transición suave parece un surco por una raya añadida. ¿Qué conviene?",
+          "opciones": [
+            "Reforzarla para explicar mejor la anatomía",
+            "Difuminar todos los bordes de la mano",
+            "Comparar anchura y valores de la transición y reconstruirla localmente"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué define la trama cruzada?",
+          "opciones": [
+            "Superponer grupos de líneas con distintos ángulos",
+            "Seguir siempre el eje de cada tendón visible",
+            "Utilizar una gradación específica de lápiz"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si un borde perdido impide reconocer el contacto principal, ¿qué procede?",
+          "opciones": [
+            "Conservarlo porque todo borde suave mejora el dibujo",
+            "Revisar la selección y recuperar información localizada cuando sea necesaria",
+            "Oscurecer todos los contornos por igual"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué demuestra una escala gráfica propia de siete valores?",
+          "opciones": [
+            "Una medición universal de luminancia",
+            "La correspondencia obligatoria entre cada hueso y un gris",
+            "Un rango de comparación del dibujo realizado con ese material"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U18",
@@ -1521,7 +1613,53 @@
         "Control de pérdida de información"
       ],
       "objetivo": "Diseñar un estudio expresivo con contraste intenso conservando información estructural.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué relación existe entre luz lateral y rasante?",
+          "opciones": [
+            "Son equivalentes para cualquier superficie",
+            "Rasante se refiere al ángulo sobre una superficie local; lateral depende del registro espacial",
+            "Rasante significa que el lápiz debe tener presión intensa"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "En contraluz, ¿qué debe incluirse necesariamente?",
+          "opciones": [
+            "Un halo blanco continuo en todo el contorno",
+            "Una mano totalmente negra sin información interior",
+            "Las relaciones observadas o declaradas que sostienen la lectura elegida"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué registro ayuda a estudiar dos fuentes simultáneas?",
+          "opciones": [
+            "A sola, B sola y A+B con condiciones identificadas",
+            "Una flecha añadida después para justificar cualquier sombra",
+            "Dos fotografías con exposición desconocida usadas como medida exacta"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué garantiza la goma tras bruñir el grafito?",
+          "opciones": [
+            "Que todo papel recupera exactamente su blanco original",
+            "Nada universal: conviene ensayar el mismo soporte y registrar sus límites",
+            "Que todos los brillos del modelo se pueden inventar al final"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué diferencia una pérdida expresiva de ocultar un error conocido?",
+          "opciones": [
+            "La cantidad total de negro depositado",
+            "Que el autor la denomine estilo al final",
+            "Intención declarada, controles de continuidad y contraste de la lectura"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U19",

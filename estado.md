@@ -1,13 +1,11 @@
 # Estado — 02/12/2026
 
-PARCIAL EN PRODUCCIÓN. Objetivo: 300 horas y 30 unidades. Fuentes U01–U15: 150 horas previstas, 75 ejercicios principales y 75 preguntas. Las quince superan controles estructurales originales. Faltan revisión independiente, pilotaje y recursos visuales completos: no son unidades finales aceptadas.
+PARCIAL EN PRODUCCIÓN. Fuentes U01–U18: 185 horas previstas de 300; 90 ejercicios principales y 90 preguntas. Objetivo intacto: 30 unidades. Los controles originales estructurales pasan; aceptación independiente y pilotaje pendientes.
 
 ## Continuidad
 
-1. Continuar por U16 Luz y lectura de planos, siguiendo las cinco lecciones de plan-rm45.json.
-2. Crear fuentes, fichas, soluciones, preguntas y control RM52. Ejecutar los auditores originales sin modificarlos.
-3. Mantener el avance como revisión parcial. No crear U16–U30 con marcadores ni declarar que existen por tener título.
-4. Completar recursos realistas, tutoriales y proyectos. T001 es lectura analítica de una referencia constante: cuatro pasos producidos y revisados internamente, aceptación independiente pendiente. El prototipo VP001 presenta variaciones entre etapas y no se integra como tutorial terminado.
-5. Exportar seis documentos definitivos después de superar la puerta completa de fuentes. Revisar todas las páginas y el campus publicado.
+Continuar por U19 Piel y materialidad: Planos de la piel; Pliegues de flexión; Arrugas y poros; Brillo y dispersión aparente; Textura selectiva. Seguir plan-rm45.json y control-rm52.json sin modificar los auditores originales.
 
-El paquete de continuidad privado conserva soluciones y borradores documentales. No publicar soluciones docentes. Pages activo desde main/raíz. Comprobar el despliegue U01–U15 antes de afirmar que se sirve el nuevo alcance. Evidencia funcional anterior: auditoria/publicacion-U01-U12.json y navegador-manual-U01-U09.json.
+Producir fuente, fichas, soluciones, cinco preguntas y explicaciones; comprobar antes de pasar a U20. No sustituir recursos realistas por iconos ni declarar completos los 90 tutoriales por tener demostraciones textuales. T001 continúa como lectura analítica con aceptación pendiente. VP001 no se integra por variaciones de pose entre etapas.
+
+El campus parcial se sirve desde main/raíz en Pages. U01–U15 estaba verificado; U01–U18 requiere prueba en línea tras el despliegue. Los borradores Word/PDF no son los seis documentos definitivos y las soluciones deben permanecer privadas. Los informes de avances anteriores conservan su fecha y alcance.

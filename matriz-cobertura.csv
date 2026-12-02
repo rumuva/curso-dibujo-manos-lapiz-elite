@@ -74,21 +74,21 @@ U15,U15-L2,Prensión de precisión,O15,Representar contactos y fuerzas de prensi
 U15,U15-L3,Agarre de potencia,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,contenido-rm/U15.json,avance/unidad-15.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U15,U15-L4,Manos y herramientas,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,contenido-rm/U15.json,avance/unidad-15.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U15,U15-L5,Interacción entre dos manos,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,contenido-rm/U15.json,avance/unidad-15.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
-U16,U16-L1,Fuente y dirección,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
-U16,U16-L2,Luz y sombra propia,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
-U16,U16-L3,Sombra proyectada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
-U16,U16-L4,Luz reflejada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
-U16,U16-L5,Estudio de planos con luz única,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
-U17,U17-L1,Grandes masas tonales,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
-U17,U17-L2,Medios tonos y terminador,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
-U17,U17-L3,Bordes duros y blandos,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
-U17,U17-L4,Trama y volumen,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
-U17,U17-L5,Unidad tonal de la mano,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
-U18,U18-L1,Luz lateral y rasante,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
-U18,U18-L2,Contraluz,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
-U18,U18-L3,Fuentes múltiples,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
-U18,U18-L4,Reserva de blancos,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
-U18,U18-L5,Control de pérdida de información,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U16,U16-L1,Fuente y dirección,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,contenido-rm/U16.json,avance/unidad-16.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U16,U16-L2,Luz y sombra propia,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,contenido-rm/U16.json,avance/unidad-16.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U16,U16-L3,Sombra proyectada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,contenido-rm/U16.json,avance/unidad-16.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U16,U16-L4,Luz reflejada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,contenido-rm/U16.json,avance/unidad-16.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U16,U16-L5,Estudio de planos con luz única,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,contenido-rm/U16.json,avance/unidad-16.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U17,U17-L1,Grandes masas tonales,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,contenido-rm/U17.json,avance/unidad-17.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U17,U17-L2,Medios tonos y terminador,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,contenido-rm/U17.json,avance/unidad-17.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U17,U17-L3,Bordes duros y blandos,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,contenido-rm/U17.json,avance/unidad-17.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U17,U17-L4,Trama y volumen,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,contenido-rm/U17.json,avance/unidad-17.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U17,U17-L5,Unidad tonal de la mano,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,contenido-rm/U17.json,avance/unidad-17.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U18,U18-L1,Luz lateral y rasante,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,contenido-rm/U18.json,avance/unidad-18.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U18,U18-L2,Contraluz,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,contenido-rm/U18.json,avance/unidad-18.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U18,U18-L3,Fuentes múltiples,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,contenido-rm/U18.json,avance/unidad-18.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U18,U18-L4,Reserva de blancos,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,contenido-rm/U18.json,avance/unidad-18.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U18,U18-L5,Control de pérdida de información,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,contenido-rm/U18.json,avance/unidad-18.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U19,U19-L1,Planos de la piel,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
 U19,U19-L2,Pliegues de flexión,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
 U19,U19-L3,Arrugas y poros,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO

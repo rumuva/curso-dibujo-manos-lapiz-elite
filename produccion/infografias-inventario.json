@@ -137,5 +137,38 @@
     "tipo": "infografia conceptual, no lamina anatomica",
     "fuente": "Elaboración propia; principios y fuentes G01/M03/M04 en fuentes.md",
     "estado": "PRODUCIDO; revisión independiente pendiente"
+  },
+  {
+    "unidad": "U16",
+    "archivo": "web/assets/infografias/U16-infografia.svg",
+    "objetivo": "Luz y lectura de planos",
+    "actividad": "E076",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Comparar mecanismos, operaciones y decisiones sin convertirlos en recetas anatómicas",
+    "fuente": "Elaboración propia; L01–L06 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U17",
+    "archivo": "web/assets/infografias/U17-infografia.svg",
+    "objetivo": "Modelado tonal",
+    "actividad": "E081",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Comparar mecanismos, operaciones y decisiones sin convertirlos en recetas anatómicas",
+    "fuente": "Elaboración propia; L01–L06 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U18",
+    "archivo": "web/assets/infografias/U18-infografia.svg",
+    "objetivo": "Iluminación dramática",
+    "actividad": "E086",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Comparar mecanismos, operaciones y decisiones sin convertirlos en recetas anatómicas",
+    "fuente": "Elaboración propia; L01–L06 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
   }
 ]

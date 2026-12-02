@@ -46,5 +46,31 @@
     "sha256": "697b67bc29e4d23493b51e768e3085ab4709373f31d8a7c27d520afcb1bf6f48",
     "cuenta_como_lamina_anatomica": false,
     "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R005",
+    "autor_obra": "Théodule Ribot, Study of Hands (recto), siglo XIX. Piedra negra y grafito sobre papel vitela crema; 23,6 × 30,8 cm. Cleveland Museum of Art, Bequest of Muriel Butkin, 2009.120.a. Open Access. Hoja completa.",
+    "archivo": "web/assets/referentes/Ribot-2009.120.a.jpg",
+    "fuente": "https://www.clevelandart.org/art/2009.120.a",
+    "descarga": "https://openaccess-cdn.clevelandart.org/2009.120.a/2009.120.a_print.jpg",
+    "uso": "U17",
+    "licencia": "Open Access de Cleveland Museum of Art: permite copiar, modificar y distribuir",
+    "transformacion": "Hoja completa optimizada, sin invertir, recortar ni cambiar contraste",
+    "sha256": "9ab2d7cd231b2e79751a65c0238c1009bd5cc418e0dc93b2f3937aed520bcfcf",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R006",
+    "autor_obra": "Pierre Lenfant, Study of Hands (recto), siglo XVIII. Piedras roja y negra con realces de piedra blanca sobre papel verjurado beige; 20,1 × 20,4 cm. Cleveland Museum of Art, Gift of Victor Spark, New York, 1946.447.a. Open Access. Hoja completa.",
+    "archivo": "web/assets/referentes/Lenfant-1946.447.a.jpg",
+    "fuente": "https://www.clevelandart.org/art/1946.447.a",
+    "descarga": "https://openaccess-cdn.clevelandart.org/1946.447.a/1946.447.a_print.jpg",
+    "uso": "U18",
+    "licencia": "Open Access de Cleveland Museum of Art: permite copiar, modificar y distribuir",
+    "transformacion": "Hoja completa optimizada, sin invertir, recortar ni cambiar contraste",
+    "sha256": "4077d9dd3ae23173738c92c2f324d2ddff99f459b6f3526e5f2d77b4fd3558a2",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
   }
 ]
