@@ -1,0 +1,32 @@
+[
+  {
+    "control": "validar-curso-global",
+    "retorno": 1,
+    "log": "auditoria/validar-curso-global-r1.log"
+  },
+  {
+    "control": "RM52-completo",
+    "retorno": 1,
+    "log": "auditoria/RM52-completo-r1.log"
+  },
+  {
+    "control": "RM45-completo",
+    "retorno": 1,
+    "log": "auditoria/RM45-completo-r1.log"
+  },
+  {
+    "control": "fabrica-completa",
+    "retorno": 1,
+    "log": "auditoria/fabrica-completa-r1.log"
+  },
+  {
+    "control": "navegador-rm441",
+    "retorno": 1,
+    "log": "auditoria/navegador-rm441-r1.log"
+  },
+  {
+    "control": "navegador-rm442",
+    "retorno": 1,
+    "log": "auditoria/navegador-rm442-r1.log"
+  }
+]

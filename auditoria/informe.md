@@ -32,3 +32,7 @@ La auditoría global original se ejecutó manteniendo el alcance de 300 horas y 
 ## Revisiones aún obligatorias
 
 Exactitud anatómica y claves por revisión independiente; desarrollo íntegro del resto; calidad universitaria del atlas y tutoriales; inspección final de todas las páginas Word/PDF; cuestionarios, bloqueo, omisiones, persistencia, teclado, reflow, impresión y tamaños de pantalla; licencias por recurso; publicación y comprobación de la URL final.
+
+## Ejecuciones globales adicionales
+
+Se ejecutaron también validar_curso.py, control_rm52.py --completo, produccion_rm45.py --completo y la Fábrica oficial en modo completo con el alcance íntegro de 300 horas y 30 unidades. Se conservan salidas y retornos en controles-globales-adicionales.json y los logs asociados. Los fallos por preguntas/unidades/controles ausentes se mantienen como pendientes, sin falsear fuentes ni modificar auditores. Los dos comprobadores de navegador originales se intentaron con el lanzador disponible y no acreditan pruebas funcionales.
