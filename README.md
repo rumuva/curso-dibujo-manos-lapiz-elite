@@ -11,7 +11,7 @@ Docente: Rubén Muñoz Valadés. Objetivo: 30 unidades y 300 horas, nivel avanza
 - Tres referencias gráficas: una hoja de Ingres y dos páginas de Bridgman (1920). No se cuentan como nuevas láminas anatómicas ni tutoriales del curso.
 - Doce infografías propias. U10–U11 incluyen ejemplos geométricos de perspectiva central y proyección ortográfica con cálculos identificados. No sustituyen dibujo naturalista.
 - RM45/RM52 y RM53 por unidad: PASS_ESTRUCTURAL. Revisión independiente y aceptación final pendientes.
-- Campus parcial en `avance/`, plantillas oficiales RM43 y progresión RM46. Pages activo; el avance U01–U09 fue verificado en navegador. Despliegue U01–U12 pendiente de comprobación en línea.
+- Campus parcial en `avance/`, plantillas oficiales RM43 y progresión RM46. Pages activo; avance U01–U12 observado en navegador con doce tarjetas, 120 horas y conservación del progreso previo. Comprobación funcional integral pendiente.
 
 [Campus de avance](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Estado](estado.md) · [Auditoría](auditoria/informe.md) · [Fuentes](fuentes.md)
 

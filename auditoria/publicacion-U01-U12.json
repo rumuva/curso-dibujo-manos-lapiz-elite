@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-02",
+  "zona_horaria": "Europe/Madrid",
+  "fuentes_commit": "c9e5aab61eeafc55a8b8fc5b9347ba138d269281",
+  "url_observada": "https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html",
+  "alcance": "Comprobación de publicación, itinerario y conservación de progreso previo; no auditoría funcional completa",
+  "observado": [
+    "Título U01–U12",
+    "120 horas y aviso explícito de 18 unidades pendientes",
+    "Doce tarjetas con U10 Perspectiva anatómica, U11 Escorzos complejos y U12 Rotación espacial",
+    "Progreso previo conservado: 1 de 12, U01 Superada · 4/5 y U02 accesible; resto bloqueado"
+  ],
+  "resultado": "PASS_PARCIAL",
+  "pendiente": [
+    "Prueba de los cuestionarios nuevos de U10–U12",
+    "Comprobación integral de todos los flujos y recursos",
+    "Móvil, tableta, teclado y lector de pantalla",
+    "Revisión independiente"
+  ],
+  "curso_completo": false
+}

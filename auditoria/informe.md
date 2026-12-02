@@ -18,6 +18,10 @@ Doce fuentes redactadas: 120 horas previstas de 300; 60 ejercicios principales c
 
 ## Puertas de aceptación
 
-Alcance y temporalización definidos; alineación total incompleta. Producción global: FAIL. Revisión independiente y evaluación final: pendientes. Pages activo, prueba manual parcial previa en U01–U09; nueva versión de doce unidades pendiente de comprobar en línea. Las exportaciones Word/PDF son borradores y no los seis documentos definitivos. No se modificaron los auditores originales.
+Alcance y temporalización definidos; alineación total incompleta. Producción global: FAIL. Revisión independiente y evaluación final: pendientes. Pages activo, prueba manual parcial previa en U01–U09; versión de doce unidades observada en línea con 120 horas, aviso de alcance parcial y progreso previo conservado. Evidencia: publicacion-U01-U12.json. Los cuestionarios nuevos no se declaran probados funcionalmente. Las exportaciones Word/PDF son borradores y no los seis documentos definitivos. No se modificaron los auditores originales.
 
 Se conservan informes previos y corrección ANAT-001. Los archivos históricos reflejan el estado en su fecha, no el alcance actual.
+
+## Revisión documental del avance
+
+Manual final de esta revisión: 137 páginas; guía y soluciones: 74. Todos los DOCX se convirtieron a PDF y sus páginas se renderizaron. Se inspeccionaron hojas de contacto de todas las páginas y se ampliaron manual 103, 113 y 116. Se detectó un pie de imagen separado de su reproducción y se redujeron las dos páginas históricas a 19,5 cm de altura: imagen y pie quedan juntos en 116 y 127. La reexportación conserva idénticas las páginas 1–115; se volvieron a inspeccionar los contactos de las páginas restantes. La extracción PDF confirma U01–U12 y E001–E060. Quedan lectura editorial completa y revisión independiente a tamaño de lectura: estos son borradores, no documentos finales aprobados.

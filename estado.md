@@ -10,4 +10,4 @@ PARCIAL EN PRODUCCIÓN. Objetivo: 300 horas y 30 unidades. Fuentes U01–U12: 12
 4. Completar recursos realistas, tutoriales y proyectos. Conservar licencias y localizadores exactos. El prototipo VP001 presenta variaciones entre etapas: no está aceptado ni contado como tutorial completo.
 5. Exportar seis documentos definitivos después de superar la puerta completa de fuentes. Revisar todas las páginas y el campus publicado.
 
-El paquete de continuidad privado conserva soluciones y borradores documentales. No publicar soluciones docentes. Pages activo desde main/raíz. Comprobar la versión U01–U12 antes de afirmar que se sirve el nuevo alcance. Evidencia funcional anterior: auditoria/navegador-manual-U01-U09.json.
+El paquete de continuidad privado conserva soluciones y borradores documentales. No publicar soluciones docentes. Pages activo desde main/raíz. La versión U01–U12 se observó en línea: auditoria/publicacion-U01-U12.json. Evidencia funcional parcial anterior: auditoria/navegador-manual-U01-U09.json. Los cuestionarios nuevos requieren prueba funcional.
