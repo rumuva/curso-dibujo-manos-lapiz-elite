@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-02",
+  "zona_horaria": "Europe/Madrid",
+  "url_observada": "https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html",
+  "fuentes_commit": "cf83c375e30293af8e8e8bb91efca06c4943dc08",
+  "alcance": "Prueba manual en navegador del avance U01–U09; no auditoría funcional completa",
+  "configuracion": {
+    "rama": "main",
+    "carpeta": "/ (root)",
+    "https_obligatorio": true
+  },
+  "resultados": [
+    {
+      "caso": "Publicación de nueve unidades",
+      "observado": "Título U01–U09, 90 horas, aviso de 21 unidades pendientes y nueve tarjetas",
+      "resultado": "PASS_PARCIAL"
+    },
+    {
+      "caso": "Intento U01 con cinco respuestas incorrectas",
+      "observado": "0/5 · Todavía no superada. Repasa y vuelve a intentarlo. Siguiente unidad bloqueada. Retroalimentación específica en cinco preguntas.",
+      "resultado": "PASS"
+    },
+    {
+      "caso": "Repetición U01 con cuatro respuestas correctas",
+      "observado": "4/5 · Unidad superada. Aparece enlace Siguiente unidad.",
+      "resultado": "PASS"
+    },
+    {
+      "caso": "Acceso y persistencia U02",
+      "observado": "Enlace lleva al contenido Percepción y proporciones; continúa accesible al recargar. Inicio muestra 1 de 9, U01 Superada · 4/5, U02 accesible y U03–U09 bloqueadas.",
+      "resultado": "PASS"
+    }
+  ],
+  "pendiente": [
+    "Prueba de todos los cuestionarios y explicaciones",
+    "Móvil y tableta reales",
+    "Navegación por teclado y lector de pantalla",
+    "Carga y legibilidad de todas las imágenes en todos los tamaños",
+    "Recuperación ante almacenamiento no disponible",
+    "Validadores originales automatizados de navegador: ejecución local previa bloqueada por Chromium ausente"
+  ],
+  "curso_completo": false
+}

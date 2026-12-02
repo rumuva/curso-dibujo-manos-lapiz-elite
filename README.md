@@ -11,7 +11,7 @@ Docente: Rubén Muñoz Valadés. Objetivo: 30 unidades y 300 horas, nivel avanza
 - Una hoja de estudios de Ingres con cuatro grupos de manos, procedente de la colección Open Access del Cleveland Museum of Art. Se contabiliza como referencia artística, no como cuatro láminas anatómicas.
 - Nueve infografías conceptuales propias, que no sustituyen láminas naturalistas ni tutoriales visuales.
 - Controles RM45/RM52 y RM53 por unidad: PASS_ESTRUCTURAL. Revisión independiente y aceptación final pendientes.
-- Campus parcial en `avance/`, generado con las plantillas oficiales RM43 y progresión RM46. Pages activado el 02/12/2026; comprobación del despliegue actual pendiente.
+- Campus parcial en `avance/`, generado con las plantillas oficiales RM43 y progresión RM46. Pages activado y avance de nueve unidades observado en línea el 02/12/2026. Pruebas manuales parciales de autoevaluación y progresión documentadas.
 
 [Campus de avance](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/) · [Estado](estado.md) · [Auditoría](auditoria/informe.md) · [Fuentes](fuentes.md)
 
