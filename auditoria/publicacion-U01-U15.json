@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-12-02T22:26:22.325703+00:00",
+  "commit_contenido": "cf5c4dcbfa4633dd19d6438ffc6fb240c2f510e3",
+  "url": "https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html",
+  "metodo": "Inspección manual del navegador tras recargar",
+  "observado": [
+    "Título U01–U15",
+    "150 horas previstas; advertencia de avance parcial",
+    "15 unidades en itinerario, incluidas Dibujo gestual, Tensión y movimiento e Interacción con objetos",
+    "Progreso anterior conservado: 1 de 15; U01 4/5",
+    "U02 disponible y U03–U15 bloqueadas conforme al progreso previo"
+  ],
+  "no_comprobado": [
+    "No se han resuelto las 75 preguntas en navegador",
+    "Sin nueva prueba móvil ni auditoría completa de accesibilidad",
+    "PDF T001 no abierto desde el campus en esta comprobación"
+  ],
+  "estado": "PUBLICACION_AVANCE_VERIFICADA; FUNCIONALIDAD_GLOBAL_PENDIENTE"
+}

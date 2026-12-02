@@ -18,6 +18,10 @@ Quince fuentes redactadas: 150 horas previstas de 300; 75 ejercicios principales
 
 ## Puertas de aceptación
 
-Alcance y temporalización definidos; alineación total incompleta. Producción global: FAIL. Revisión independiente, evaluación final y proyectos: pendientes. Pages activo con avance previo verificado; nueva versión de quince unidades pendiente de comprobar en línea. Las exportaciones Word/PDF son borradores y no los seis documentos definitivos. No se modificaron los auditores originales.
+Alcance y temporalización definidos; alineación total incompleta. Producción global: FAIL. Revisión independiente, evaluación final y proyectos: pendientes. Pages activo: avance de quince unidades verificado en línea; evidencia publicacion-U01-U15.json. Pruebas funcionales parciales, sin aprobación global. Las exportaciones Word/PDF son borradores y no los seis documentos definitivos. No se modificaron los auditores originales.
 
 Se conservan informes previos, prototipo VP001 no aceptado y corrección ANAT-001. Los archivos históricos reflejan el estado en su fecha, no el alcance actual.
+
+## Revisión documental de trabajo
+
+Manual de 172 páginas y guía privada de 92 páginas exportados en DOCX/PDF. Se renderizaron todas las páginas. La comparación binaria de imágenes distingue páginas idénticas a la revisión anterior y cambios; las páginas cambiadas se inspeccionaron en hojas de contacto y páginas seleccionadas a tamaño completo. Se corrigió T001 de cuatro imágenes altas con texto separado a cuatro pasos con imagen e instrucciones juntas. Esto es revisión interna de maquetación de borradores, no lectura independiente de todo el contenido ni aprobación de los documentos definitivos. Integridad, cobertura y hashes se entregan en el paquete privado.
