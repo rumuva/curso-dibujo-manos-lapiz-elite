@@ -1,0 +1,50 @@
+{
+  "id": "T001",
+  "unidad": "U13",
+  "tipo": "tutorial visual secuencial de lectura analítica; no demostración manuscrita de ejecución",
+  "titulo": "Leer el gesto en una hoja de Ingres",
+  "duracion_minutos": 15,
+  "integracion": "Opción dentro del bloque de 30 minutos de E061: 15 minutos de lectura + 10,5 de trazo de las tres rondas + 4,5 de pausas y ajustes; no añade tiempo al curso. Si se usa otra referencia, se conserva la distribución.",
+  "fuente": "R001, Ingres, Study of Hands, 1842, Cleveland Museum of Art, 2003.37, Open Access",
+  "referencia_sha256": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+  "pasos": [
+    {
+      "titulo": "1. Delimitar la acción que vas a estudiar",
+      "minutos": 3,
+      "instruccion": "Observa el grupo de manos juntas de la parte superior derecha. En tu hoja, propone una dirección desde la región de muñeca hacia las puntas y acompáñala con una masa. El recuadro selecciona una región de lectura; no marca una frontera anatómica.",
+      "comprobacion": "Compara dos inclinaciones y la relación mano–antebrazo. No elijas una curva únicamente porque parezca elegante.",
+      "solucion": "Una síntesis defendible conserva la orientación ascendente del grupo y su conexión proximal. La línea es una hipótesis actual del curso, no un tendón ni una marca que se atribuya a Ingres."
+    },
+    {
+      "titulo": "2. Distinguir agrupación digital y masa proximal",
+      "minutos": 4,
+      "instruccion": "Los recuadros señalan dos zonas de observación aproximadas: región digital y masa próxima a la muñeca. Dibuja ambas en relación, sin copiar el rectángulo como forma de piel. Selecciona después un cambio de dirección que diferencie el conjunto de un tubo recto.",
+      "comprobacion": "Comprueba ancho aparente de las zonas y continuidad. Los recuadros son ayudas de atención: no son cortes, medidas ni límites exactos de palma o articulaciones.",
+      "solucion": "Las dos zonas se relacionan mediante una transición continua y no exigen separar todos los dedos con huecos inventados. Conserva masa y dirección antes de añadir uñas o pliegues."
+    },
+    {
+      "titulo": "3. Comparar el boceto con la referencia intacta",
+      "minutos": 4,
+      "instruccion": "Vuelve a mirar la reproducción sin marcas. Junto al boceto, anota tres relaciones: orientación global, proporción entre agrupación digital y masa proximal, y un borde o vacío externo. Señala una omisión deliberada y una conexión que todavía necesita comprobarse.",
+      "comprobacion": "No conviertas el sombreado de esta hoja en una medida de fuerza o de tiempo de ejecución. La obra contiene otros grupos: no mezcles sus posturas para corregir este sin declarar una nueva propuesta.",
+      "solucion": "Una respuesta puede mantener dedos juntos sin abrirlos para mostrar inventario y corregir una muñeca enderezada por hábito. La relación debe localizarse en la misma región de la obra, no en otra mano de la hoja."
+    },
+    {
+      "titulo": "4. Revisar y transferir el criterio a tu serie",
+      "minutos": 4,
+      "instruccion": "Realiza una revisión breve en tu hoja y compárala con el primer estado. Escribe qué cambio recupera el gesto y qué detalle has decidido omitir. Aplica la misma prioridad a una referencia propia en E061; guarda el análisis y el dibujo como evidencias distintas.",
+      "comprobacion": "La secuencia muestra cuatro pasos de lectura del curso sobre una reproducción constante. No documenta cómo dibujó Ingres ni presenta cuatro fases históricas de su proceso.",
+      "solucion": "La revisión conserva dirección, masa y continuidad y explica un cambio visible. Se acepta una síntesis incompleta en detalle cuando sus omisiones son intencionales y no destruyen la relación mano–antebrazo."
+    }
+  ],
+  "criterios": [
+    "Identifica la región sin mezclar otros grupos",
+    "Relaciona dirección y masas",
+    "Distingue guía actual y dibujo histórico",
+    "Contrasta tres relaciones con la reproducción",
+    "Presenta revisión y límite"
+  ],
+  "estado": "PRODUCIDO Y REVISADO INTERNAMENTE; aceptación pedagógica/visual independiente pendiente",
+  "cuenta_como_lamina_anatomica": false,
+  "publicacion_como_recurso_de_analisis": true
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "T001",
+    "unidad": "U13",
+    "titulo": "Leer el gesto en una hoja de Ingres",
+    "tipo": "tutorial visual secuencial de lectura analítica; no demostración manuscrita de ejecución",
+    "pasos": 4,
+    "duracion_minutos": 15,
+    "fuente": "R001",
+    "archivo": "web/assets/tutoriales/T001.json",
+    "pdf": "web/assets/tutoriales/T001-lectura-gesto.pdf",
+    "estado": "PRODUCIDO Y REVISADO INTERNAMENTE; aceptación pedagógica/visual independiente pendiente",
+    "aceptacion_independiente": false
+  }
+]

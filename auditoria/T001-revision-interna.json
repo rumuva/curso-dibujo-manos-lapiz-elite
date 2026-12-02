@@ -1,0 +1,68 @@
+{
+  "id": "T001",
+  "fecha": "2026-12-02",
+  "tipo": "Lectura analítica de una referencia histórica; no demostración manuscrita de ejecución",
+  "estado": "PRODUCIDO; revisión interna de secuencia y legibilidad realizada; aceptación independiente pendiente",
+  "pdf_paginas": 4,
+  "pasos": [
+    {
+      "paso": 1,
+      "imagen_xref": 3,
+      "sha256_referencia_extraida": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+      "reproduccion_jpeg_identica": true,
+      "posicion": [
+        [
+          45.0442008972168,
+          97.0,
+          430.9557800292969,
+          605.0
+        ]
+      ]
+    },
+    {
+      "paso": 2,
+      "imagen_xref": 3,
+      "sha256_referencia_extraida": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+      "reproduccion_jpeg_identica": true,
+      "posicion": [
+        [
+          45.0442008972168,
+          97.0,
+          430.9557800292969,
+          605.0
+        ]
+      ]
+    },
+    {
+      "paso": 3,
+      "imagen_xref": 3,
+      "sha256_referencia_extraida": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+      "reproduccion_jpeg_identica": true,
+      "posicion": [
+        [
+          45.0442008972168,
+          97.0,
+          430.9557800292969,
+          605.0
+        ]
+      ]
+    },
+    {
+      "paso": 4,
+      "imagen_xref": 3,
+      "sha256_referencia_extraida": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+      "reproduccion_jpeg_identica": true,
+      "posicion": [
+        [
+          45.0442008972168,
+          97.0,
+          430.9557800292969,
+          605.0
+        ]
+      ]
+    }
+  ],
+  "inspeccion_visual": "Las cuatro páginas de la ficha PDF se renderizaron e inspeccionaron. La obra y su posición se mantienen; solo cambian guías vectoriales de atención en pasos 1–2. Instrucciones y respuestas de referencia son elaboración del curso.",
+  "tiempo_integrado": "15 min de lectura dentro del bloque de 30 min E061; 10,5 min de trazo y 4,5 min de ajustes y pausas completan el bloque.",
+  "limitacion": "No muestra cómo ejecutó Ingres su obra, no es una disección ni una medición anatómica y no resuelve los otros 89 tutoriales previstos."
+}

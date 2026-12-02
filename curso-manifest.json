@@ -1153,7 +1153,53 @@
         "Selección del gesto informativo"
       ],
       "objetivo": "Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué justifica mejor una línea de acción?",
+          "opciones": [
+            "Que adopte siempre forma de S",
+            "Que siga necesariamente un tendón visible",
+            "Que organice dirección y masas de la postura observada"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué suma el tiempo de trazo de tres rondas de 30, 60 y 120 segundos?",
+          "opciones": [
+            "Diez minutos y medio",
+            "Tres minutos y medio",
+            "Treinta minutos"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si el desarrollo pierde la acción al enderezar la muñeca, ¿qué conviene?",
+          "opciones": [
+            "Añadir primero más pliegues para compensar",
+            "Comparar con boceto y referencia y revisar la transición",
+            "Mantener la nueva inclinación porque tiene más detalle"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué distingue una omisión deliberada de una conexión accidental?",
+          "opciones": [
+            "Que todo dibujo breve carece de errores",
+            "Que la omisión conserva el objetivo y puede justificarse",
+            "Que la omisión elimina la necesidad de estructura"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Al seleccionar un gesto para una ilustración, ¿qué criterio es más sólido?",
+          "opciones": [
+            "El número de uñas terminadas",
+            "La limpieza del papel como único criterio",
+            "Acción legible, relaciones espaciales e intención contrastadas"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U14",
@@ -1199,7 +1245,53 @@
         "Síntesis de energía sin deformación accidental"
       ],
       "objetivo": "Distinguir reposo, tensión y transición gestual mediante cambios observables.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa reposo en este taller?",
+          "opciones": [
+            "Ausencia demostrada de toda actividad muscular",
+            "Condición de apoyo o ausencia de una tarea de prensión intencionada durante la observación",
+            "Una silueta idéntica para todas las manos"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Si cambian postura y luz a la vez, ¿qué conclusión admite un relieve más oscuro?",
+          "opciones": [
+            "No permite atribuir por sí solo la diferencia a activación",
+            "Demuestra mayor fuerza de contacto",
+            "Identifica necesariamente un tendón concreto"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué distingue una secuencia de acción de una colección de vistas?",
+          "opciones": [
+            "Todas sus fases deben durar lo mismo",
+            "La cámara no puede cambiar de posición nunca",
+            "Registra momentos de un proceso cuyo orden y condiciones se identifican"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué debe revisarse primero si un vaso parece atravesar la mano?",
+          "opciones": [
+            "La cantidad de arrugas del dorso",
+            "Contactos, bordes de oclusión y continuidad",
+            "El contraste global como único recurso"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite un esquema cualitativo de carga?",
+          "opciones": [
+            "Medir fuerza con el grosor de sus flechas",
+            "Obtener velocidad de cuatro imágenes sin registro temporal",
+            "Explicar una hipótesis de apoyo y dirección sin atribuir valores medidos"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U15",
@@ -1245,7 +1337,53 @@
         "Interacción entre dos manos"
       ],
       "objetivo": "Representar contactos y fuerzas de prensión de forma espacialmente consistente.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué demuestra por sí sola una coincidencia entre contornos de dedo y objeto?",
+          "opciones": [
+            "Una tangencia aparente que requiere contexto para decidir contacto",
+            "Que ambas superficies están ejerciendo una fuerza conocida",
+            "Que no puede existir separación en profundidad"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si dos tramos de un lápiz recto resultan incompatibles, ¿qué conviene?",
+          "opciones": [
+            "Ocultar el problema con una sombra más intensa",
+            "Comparar eje, proyección y contactos y revisar la relación localizada",
+            "Curvar el lápiz en la zona oculta sin referencia"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué criterio distingue mejor categorías de prensión en este taller?",
+          "opciones": [
+            "La cantidad de negro aplicada al dorso",
+            "Una longitud gráfica obligatoria del pulgar",
+            "Superficies participantes y propósito de la tarea, contrastados con la referencia"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "En dos manos parcialmente ocultas, ¿cómo se atribuye un dedo a su mano?",
+          "opciones": [
+            "Por recorrido, implantación y contraste de referencia",
+            "Por el contorno más próximo en la página como única regla",
+            "Por simetría obligatoria entre ambos gestos"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué debe mantenerse identificado al estudiar iluminación en U16?",
+          "opciones": [
+            "Únicamente la marca comercial del lápiz",
+            "Postura, objeto y punto de vista para interpretar el cambio de luz",
+            "Una nueva postura por cada sombra diferente"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U16",

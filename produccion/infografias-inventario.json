@@ -110,5 +110,32 @@
     "tipo": "infografia conceptual, no lamina anatomica",
     "fuente": "Elaboración propia; principios P01–P02 y derivación trigonométrica descrita en U11",
     "estado": "PRODUCIDO; revisión independiente pendiente"
+  },
+  {
+    "unidad": "U13",
+    "archivo": "web/assets/infografias/U13-infografia.svg",
+    "objetivo": "Del tiempo de trazo a la selección informativa",
+    "actividad": "E061",
+    "tipo": "infografia conceptual, no lamina anatomica",
+    "fuente": "Elaboración propia; principios y fuentes G01/M03/M04 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente"
+  },
+  {
+    "unidad": "U14",
+    "archivo": "web/assets/infografias/U14-infografia.svg",
+    "objetivo": "Observación, hipótesis y decisión",
+    "actividad": "E066",
+    "tipo": "infografia conceptual, no lamina anatomica",
+    "fuente": "Elaboración propia; principios y fuentes G01/M03/M04 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente"
+  },
+  {
+    "unidad": "U15",
+    "archivo": "web/assets/infografias/U15-infografia.svg",
+    "objetivo": "Contacto y continuidad",
+    "actividad": "E071",
+    "tipo": "infografia conceptual, no lamina anatomica",
+    "fuente": "Elaboración propia; principios y fuentes G01/M03/M04 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente"
   }
 ]

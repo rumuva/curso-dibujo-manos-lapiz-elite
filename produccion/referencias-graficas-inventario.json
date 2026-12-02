@@ -34,5 +34,17 @@
     "sha256": "4b2d669db2947d976d253da69d0cb46d38e98f72dffeb504b176f37fd2c660c9",
     "cuenta_como_lamina_anatomica": false,
     "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R004",
+    "autor_obra": "Allan Ramsay, Hand Studies [verso], 1995.52.144.b",
+    "archivo": "web/assets/referentes/Ramsay-1995.52.144.b.jpg",
+    "fuente": "https://www.nga.gov/artworks/76124-hand-studies-verso",
+    "uso": "U13",
+    "licencia": "Dominio público / Open Access de National Gallery of Art",
+    "transformacion": "JPEG optimizado de la hoja completa; sin alterar contraste ni inventar detalle",
+    "sha256": "697b67bc29e4d23493b51e768e3085ab4709373f31d8a7c27d520afcb1bf6f48",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
   }
 ]
