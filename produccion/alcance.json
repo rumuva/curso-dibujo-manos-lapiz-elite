@@ -1,0 +1,33 @@
+{
+  "fecha": "2026-12-02",
+  "skill": "Élite Visual 5.4.0",
+  "estado": "EN_PRODUCCION",
+  "docente": "Rubén Muñoz Valadés",
+  "horas": 300,
+  "unidades": 30,
+  "laminas_anatomicas": 60,
+  "tutoriales_visuales": 90,
+  "ejercicios_practicos": 150,
+  "infografias": 30,
+  "autoevaluaciones_preguntas": 150,
+  "proyectos_artisticos": 10,
+  "atlas": true,
+  "proyecto_final": true,
+  "portfolio": true,
+  "entregables_documentales": [
+    "manual",
+    "fichas",
+    "evaluacion-final",
+    "guia",
+    "programacion",
+    "solucionarios"
+  ],
+  "formatos": [
+    "DOCX",
+    "PDF",
+    "HTML",
+    "ZIP"
+  ],
+  "destino": "https://github.com/rumuva/curso-dibujo-manos-lapiz-elite",
+  "no_modificar_otros_repositorios": true
+}

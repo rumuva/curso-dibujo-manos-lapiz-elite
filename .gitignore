@@ -1,0 +1,11 @@
+# Material docente privado: se conserva en el paquete maestro, no en Pages.
+docente/
+documentos-rm/unidades/*-soluciones.html
+entregas/
+produccion/u04-teoria.json
+**/__pycache__/
+revision/
+auditoria/entrega-global*.json
+auditoria/entrega-global*.log
+web/assets/infografias/*.png
+avance/assets/infografias/*.png

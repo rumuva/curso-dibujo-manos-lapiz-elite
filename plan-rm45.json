@@ -1,0 +1,1330 @@
+{
+  "id_curso": "rm-manos-elite-300h-20261202-r1",
+  "titulo": "Dibujo de manos a lápiz Élite",
+  "docente": "Rubén Muñoz Valadés",
+  "horas": 300,
+  "version": "4.5",
+  "minutos_final": 60,
+  "unidades": [
+    {
+      "id": "U01",
+      "titulo": "Materiales y grafito",
+      "minutos": 360,
+      "sesiones": [
+        {
+          "teoria": 15,
+          "demostracion": 11,
+          "evaluacion": 8,
+          "practica": 40
+        },
+        {
+          "teoria": 15,
+          "demostracion": 11,
+          "evaluacion": 7,
+          "practica": 40
+        },
+        {
+          "teoria": 14,
+          "demostracion": 11,
+          "evaluacion": 7,
+          "practica": 40
+        },
+        {
+          "teoria": 14,
+          "demostracion": 11,
+          "evaluacion": 7,
+          "practica": 39
+        },
+        {
+          "teoria": 14,
+          "demostracion": 10,
+          "evaluacion": 7,
+          "practica": 39
+        }
+      ],
+      "lecciones": [
+        "Grafito, dureza y depósito",
+        "Papel, grano y absorción mecánica",
+        "Punta, agarre y control de presión",
+        "Corrección, difuminado y conservación",
+        "Carta de materiales y registro de proceso"
+      ]
+    },
+    {
+      "id": "U02",
+      "titulo": "Percepción y proporciones",
+      "minutos": 420,
+      "sesiones": [
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 9,
+          "practica": 47
+        },
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 9,
+          "practica": 46
+        },
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 8,
+          "practica": 46
+        },
+        {
+          "teoria": 17,
+          "demostracion": 12,
+          "evaluacion": 8,
+          "practica": 46
+        },
+        {
+          "teoria": 16,
+          "demostracion": 12,
+          "evaluacion": 8,
+          "practica": 46
+        }
+      ],
+      "lecciones": [
+        "Visión y constancia perceptiva",
+        "Encuadre y envolvente",
+        "Medición comparativa",
+        "Espacios negativos y triangulación",
+        "Diagnóstico de distorsiones"
+      ]
+    },
+    {
+      "id": "U03",
+      "titulo": "Línea y escalas tonales",
+      "minutos": 420,
+      "sesiones": [
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 9,
+          "practica": 47
+        },
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 9,
+          "practica": 46
+        },
+        {
+          "teoria": 17,
+          "demostracion": 13,
+          "evaluacion": 8,
+          "practica": 46
+        },
+        {
+          "teoria": 17,
+          "demostracion": 12,
+          "evaluacion": 8,
+          "practica": 46
+        },
+        {
+          "teoria": 16,
+          "demostracion": 12,
+          "evaluacion": 8,
+          "practica": 46
+        }
+      ],
+      "lecciones": [
+        "Contorno y línea de búsqueda",
+        "Peso y jerarquía lineal",
+        "Tramas y dirección de forma",
+        "Escalas de valor y contraste",
+        "Estudio monocromo integrado"
+      ]
+    },
+    {
+      "id": "U04",
+      "titulo": "Osteología de la mano",
+      "minutos": 840,
+      "sesiones": [
+        {
+          "teoria": 34,
+          "demostracion": 26,
+          "evaluacion": 17,
+          "practica": 93
+        },
+        {
+          "teoria": 34,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 93
+        },
+        {
+          "teoria": 34,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 92
+        },
+        {
+          "teoria": 33,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 92
+        },
+        {
+          "teoria": 33,
+          "demostracion": 25,
+          "evaluacion": 16,
+          "practica": 92
+        }
+      ],
+      "lecciones": [
+        "Carpo y orientación anatómica",
+        "Metacarpo y arcos",
+        "Falanges y articulaciones",
+        "Hitos óseos observables",
+        "Reconstrucción estructural desde el modelo"
+      ]
+    },
+    {
+      "id": "U05",
+      "titulo": "Miología y tendones",
+      "minutos": 840,
+      "sesiones": [
+        {
+          "teoria": 34,
+          "demostracion": 26,
+          "evaluacion": 17,
+          "practica": 93
+        },
+        {
+          "teoria": 34,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 93
+        },
+        {
+          "teoria": 34,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 92
+        },
+        {
+          "teoria": 33,
+          "demostracion": 25,
+          "evaluacion": 17,
+          "practica": 92
+        },
+        {
+          "teoria": 33,
+          "demostracion": 25,
+          "evaluacion": 16,
+          "practica": 92
+        }
+      ],
+      "lecciones": [
+        "Masas tenar e hipotenar",
+        "Interóseos y lumbricales",
+        "Flexores extrínsecos",
+        "Extensores y aparato extensor",
+        "De la estructura profunda a la superficie"
+      ]
+    },
+    {
+      "id": "U06",
+      "titulo": "Biomecánica artística",
+      "minutos": 720,
+      "sesiones": [
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 80
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 28,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        }
+      ],
+      "lecciones": [
+        "Grados de libertad",
+        "Flexión y extensión",
+        "Abducción y aducción",
+        "Oposición del pulgar",
+        "Prensión y cadenas de movimiento"
+      ]
+    },
+    {
+      "id": "U07",
+      "titulo": "Geometrización y construcción",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Caja palmar y cuña",
+        "Arcos longitudinales y transversales",
+        "Cilindros y secciones",
+        "Intersección de masas",
+        "Corrección del maniquí geométrico"
+      ]
+    },
+    {
+      "id": "U08",
+      "titulo": "Construcción de los dedos",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Segmentos y articulaciones",
+        "Nudillos y pliegues",
+        "Yemas y uñas",
+        "Solapamientos y separación",
+        "Variación de ritmos digitales"
+      ]
+    },
+    {
+      "id": "U09",
+      "titulo": "Pulgar, palma, dorso y muñeca",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Implantación del pulgar",
+        "Topografía palmar",
+        "Planos del dorso",
+        "Muñeca y apófisis superficiales",
+        "Continuidad mano y antebrazo"
+      ]
+    },
+    {
+      "id": "U10",
+      "titulo": "Perspectiva anatómica",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Plano de imagen",
+        "Orientación de cajas",
+        "Secciones elípticas",
+        "Tamaño relativo y profundidad",
+        "Verificación con fotografía propia"
+      ]
+    },
+    {
+      "id": "U11",
+      "titulo": "Escorzos complejos",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Acortamiento proyectado",
+        "Oclusión y orden de planos",
+        "Dedos hacia el observador",
+        "Puño en escorzo",
+        "Reconstrucción y contraste"
+      ]
+    },
+    {
+      "id": "U12",
+      "titulo": "Rotación espacial",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Sistema de vistas",
+        "Giro de palma y dorso",
+        "Rotación de dedos",
+        "Continuidad entre vistas",
+        "Secuencia de giro documentada"
+      ]
+    },
+    {
+      "id": "U13",
+      "titulo": "Dibujo gestual",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Línea de acción",
+        "Masa y dirección",
+        "Ritmo y agrupación",
+        "Series de tiempos cortos",
+        "Selección del gesto informativo"
+      ]
+    },
+    {
+      "id": "U14",
+      "titulo": "Tensión y movimiento",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Reposo y activación",
+        "Carga y resistencia",
+        "Contracción y relieve",
+        "Secuencias de acción",
+        "Síntesis de energía sin deformación accidental"
+      ]
+    },
+    {
+      "id": "U15",
+      "titulo": "Interacción con objetos",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Contacto y tangencia",
+        "Prensión de precisión",
+        "Agarre de potencia",
+        "Manos y herramientas",
+        "Interacción entre dos manos"
+      ]
+    },
+    {
+      "id": "U16",
+      "titulo": "Luz y lectura de planos",
+      "minutos": 600,
+      "sesiones": [
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        },
+        {
+          "teoria": 24,
+          "demostracion": 18,
+          "evaluacion": 12,
+          "practica": 66
+        }
+      ],
+      "lecciones": [
+        "Fuente y dirección",
+        "Luz y sombra propia",
+        "Sombra proyectada",
+        "Luz reflejada",
+        "Estudio de planos con luz única"
+      ]
+    },
+    {
+      "id": "U17",
+      "titulo": "Modelado tonal",
+      "minutos": 780,
+      "sesiones": [
+        {
+          "teoria": 32,
+          "demostracion": 24,
+          "evaluacion": 16,
+          "practica": 86
+        },
+        {
+          "teoria": 31,
+          "demostracion": 24,
+          "evaluacion": 16,
+          "practica": 86
+        },
+        {
+          "teoria": 31,
+          "demostracion": 23,
+          "evaluacion": 16,
+          "practica": 86
+        },
+        {
+          "teoria": 31,
+          "demostracion": 23,
+          "evaluacion": 15,
+          "practica": 86
+        },
+        {
+          "teoria": 31,
+          "demostracion": 23,
+          "evaluacion": 15,
+          "practica": 85
+        }
+      ],
+      "lecciones": [
+        "Grandes masas tonales",
+        "Medios tonos y terminador",
+        "Bordes duros y blandos",
+        "Trama y volumen",
+        "Unidad tonal de la mano"
+      ]
+    },
+    {
+      "id": "U18",
+      "titulo": "Iluminación dramática",
+      "minutos": 720,
+      "sesiones": [
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 80
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 28,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        }
+      ],
+      "lecciones": [
+        "Luz lateral y rasante",
+        "Contraluz",
+        "Fuentes múltiples",
+        "Reserva de blancos",
+        "Control de pérdida de información"
+      ]
+    },
+    {
+      "id": "U19",
+      "titulo": "Piel y materialidad",
+      "minutos": 720,
+      "sesiones": [
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 80
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 28,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        }
+      ],
+      "lecciones": [
+        "Planos de la piel",
+        "Pliegues de flexión",
+        "Arrugas y poros",
+        "Brillo y dispersión aparente",
+        "Textura selectiva"
+      ]
+    },
+    {
+      "id": "U20",
+      "titulo": "Diversidad y envejecimiento",
+      "minutos": 660,
+      "sesiones": [
+        {
+          "teoria": 27,
+          "demostracion": 20,
+          "evaluacion": 14,
+          "practica": 73
+        },
+        {
+          "teoria": 27,
+          "demostracion": 20,
+          "evaluacion": 13,
+          "practica": 73
+        },
+        {
+          "teoria": 26,
+          "demostracion": 20,
+          "evaluacion": 13,
+          "practica": 73
+        },
+        {
+          "teoria": 26,
+          "demostracion": 20,
+          "evaluacion": 13,
+          "practica": 72
+        },
+        {
+          "teoria": 26,
+          "demostracion": 19,
+          "evaluacion": 13,
+          "practica": 72
+        }
+      ],
+      "lecciones": [
+        "Variación proporcional",
+        "Edad y tejidos",
+        "Morfologías y experiencia",
+        "Pigmentación en grafito",
+        "Series comparativas sin estereotipos"
+      ]
+    },
+    {
+      "id": "U21",
+      "titulo": "Microdetalle e hiperrealismo",
+      "minutos": 720,
+      "sesiones": [
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 80
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 15,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 22,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 29,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        },
+        {
+          "teoria": 28,
+          "demostracion": 21,
+          "evaluacion": 14,
+          "practica": 79
+        }
+      ],
+      "lecciones": [
+        "Resolución y distancia",
+        "Uñas y cutículas",
+        "Relieves mínimos",
+        "Control del acabado",
+        "Edición del detalle"
+      ]
+    },
+    {
+      "id": "U22",
+      "titulo": "Leonardo y Miguel Ángel",
+      "minutos": 540,
+      "sesiones": [
+        {
+          "teoria": 22,
+          "demostracion": 17,
+          "evaluacion": 11,
+          "practica": 60
+        },
+        {
+          "teoria": 22,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 60
+        },
+        {
+          "teoria": 22,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 59
+        },
+        {
+          "teoria": 21,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 59
+        },
+        {
+          "teoria": 21,
+          "demostracion": 16,
+          "evaluacion": 10,
+          "practica": 59
+        }
+      ],
+      "lecciones": [
+        "Lectura de fichas de museo",
+        "Leonardo y estudio anatómico",
+        "Miguel Ángel y volumen",
+        "Copia analítica declarada",
+        "Transferencia a un modelo propio"
+      ]
+    },
+    {
+      "id": "U23",
+      "titulo": "Durero y Rembrandt",
+      "minutos": 480,
+      "sesiones": [
+        {
+          "teoria": 20,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 52
+        }
+      ],
+      "lecciones": [
+        "Durero y precisión lineal",
+        "Estudios de mano y autorrepresentación",
+        "Rembrandt y economía",
+        "Comparación de recursos",
+        "Ensayo gráfico razonado"
+      ]
+    },
+    {
+      "id": "U24",
+      "titulo": "Academia y prácticas contemporáneas",
+      "minutos": 480,
+      "sesiones": [
+        {
+          "teoria": 20,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 52
+        }
+      ],
+      "lecciones": [
+        "Estudio académico del natural",
+        "Dibujo y fotografía",
+        "Figuración contemporánea",
+        "Apropiación y atribución",
+        "Lectura crítica de referentes"
+      ]
+    },
+    {
+      "id": "U25",
+      "titulo": "Simbolismo y expresión",
+      "minutos": 480,
+      "sesiones": [
+        {
+          "teoria": 20,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 52
+        }
+      ],
+      "lecciones": [
+        "Gesto y contexto",
+        "Convención cultural",
+        "Ambigüedad y lectura",
+        "Secuencias narrativas",
+        "Prueba de interpretación"
+      ]
+    },
+    {
+      "id": "U26",
+      "titulo": "Composición",
+      "minutos": 540,
+      "sesiones": [
+        {
+          "teoria": 22,
+          "demostracion": 17,
+          "evaluacion": 11,
+          "practica": 60
+        },
+        {
+          "teoria": 22,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 60
+        },
+        {
+          "teoria": 22,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 59
+        },
+        {
+          "teoria": 21,
+          "demostracion": 16,
+          "evaluacion": 11,
+          "practica": 59
+        },
+        {
+          "teoria": 21,
+          "demostracion": 16,
+          "evaluacion": 10,
+          "practica": 59
+        }
+      ],
+      "lecciones": [
+        "Encuadre y escala",
+        "Peso y equilibrio",
+        "Direcciones y relaciones",
+        "Figuras y fondo",
+        "Variantes de composición"
+      ]
+    },
+    {
+      "id": "U27",
+      "titulo": "Estilo personal",
+      "minutos": 480,
+      "sesiones": [
+        {
+          "teoria": 20,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 52
+        }
+      ],
+      "lecciones": [
+        "Decisiones formales",
+        "Restricciones de proceso",
+        "Series de variación",
+        "Coherencia y riesgo",
+        "Declaración de intención"
+      ]
+    },
+    {
+      "id": "U28",
+      "titulo": "Investigación artística",
+      "minutos": 480,
+      "sesiones": [
+        {
+          "teoria": 20,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 15,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 10,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 53
+        },
+        {
+          "teoria": 19,
+          "demostracion": 14,
+          "evaluacion": 9,
+          "practica": 52
+        }
+      ],
+      "lecciones": [
+        "Pregunta y alcance",
+        "Archivo de referentes",
+        "Cuaderno de investigación",
+        "Pruebas y selección",
+        "Propuesta de proyecto final"
+      ]
+    },
+    {
+      "id": "U29",
+      "titulo": "Colección original",
+      "minutos": 960,
+      "sesiones": [
+        {
+          "teoria": 39,
+          "demostracion": 29,
+          "evaluacion": 20,
+          "practica": 106
+        },
+        {
+          "teoria": 39,
+          "demostracion": 29,
+          "evaluacion": 19,
+          "practica": 106
+        },
+        {
+          "teoria": 38,
+          "demostracion": 29,
+          "evaluacion": 19,
+          "practica": 106
+        },
+        {
+          "teoria": 38,
+          "demostracion": 29,
+          "evaluacion": 19,
+          "practica": 105
+        },
+        {
+          "teoria": 38,
+          "demostracion": 28,
+          "evaluacion": 19,
+          "practica": 105
+        }
+      ],
+      "lecciones": [
+        "Desarrollo de bocetos",
+        "Sesiones con modelo",
+        "Producción y revisiones",
+        "Coherencia de la serie",
+        "Edición y presentación de la colección"
+      ]
+    },
+    {
+      "id": "U30",
+      "titulo": "Memoria, portfolio y defensa crítica",
+      "minutos": 360,
+      "sesiones": [
+        {
+          "teoria": 12,
+          "demostracion": 8,
+          "practica": 40,
+          "evaluacion": 12
+        },
+        {
+          "teoria": 12,
+          "demostracion": 8,
+          "practica": 40,
+          "evaluacion": 12
+        },
+        {
+          "teoria": 12,
+          "demostracion": 8,
+          "practica": 40,
+          "evaluacion": 12
+        },
+        {
+          "teoria": 12,
+          "demostracion": 8,
+          "practica": 40,
+          "evaluacion": 12
+        },
+        {
+          "teoria": 12,
+          "demostracion": 8,
+          "practica": 40,
+          "evaluacion": 12
+        }
+      ],
+      "lecciones": [
+        "Edición del portfolio",
+        "Reproducción y metadatos",
+        "Memoria crítica",
+        "Defensa y contraste",
+        "Evaluación final y recuperación"
+      ]
+    }
+  ]
+}

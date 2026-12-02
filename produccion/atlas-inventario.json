@@ -1,0 +1,36 @@
+[
+  {
+    "id": "A001",
+    "archivo": "assets/atlas/Gray219.png",
+    "titulo": "Gray 219",
+    "vista": "Mano izquierda, superficie volar",
+    "autor": "Gray, Anatomy of the Human Body, edición de 1918; ficha de Commons",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray219.png",
+    "licencia": "Dominio público / PDM 1.0",
+    "modificada": false,
+    "dimensiones_originales": [
+      650,
+      831
+    ],
+    "sha256": "1ada4099472db46a5ab679501651ee11fc2e96737fc56c885c40752ba7edf18b",
+    "uso": "U04, E016–E020",
+    "estado": "REFERENCIA_INTEGRADA; revisión anatómica independiente pendiente"
+  },
+  {
+    "id": "A002",
+    "archivo": "assets/atlas/Gray220.png",
+    "titulo": "Gray 220",
+    "vista": "Mano izquierda, superficie dorsal",
+    "autor": "Gray, Anatomy of the Human Body, edición de 1918; ficha de Commons",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray220.png",
+    "licencia": "Dominio público / PDM 1.0",
+    "modificada": false,
+    "dimensiones_originales": [
+      733,
+      900
+    ],
+    "sha256": "eaea49586f965ebb0fa06b1ca23ea61290501da32f06b15fb6f222069e07007e",
+    "uso": "U04, E016–E020",
+    "estado": "REFERENCIA_INTEGRADA; revisión anatómica independiente pendiente"
+  }
+]

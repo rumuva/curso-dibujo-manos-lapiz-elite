@@ -1,0 +1,3 @@
+## Corrección ANAT-001
+
+La inspección de la imagen Gray220 muestra extensores e interóseos dorsales. El pie de figura de Gray (1918) identifica «Bones of the left hand. Dorsal surface». Contraste bibliográfico: reproducción de la obra en https://unilus.ac.zm/lms/e-books/books/Basic_Sciences/anatomy/Medicina%20-%20Gray%27s%20Anatomy%2016th%20ed.pdf (pie de figuras 219–220, recuperado en índice de búsqueda el 02/12/2026; apertura directa no disponible). También se documenta esa lectura en la ficha derivada https://commons.wikimedia.org/wiki/File:Gray220_-_Metacarpus.png . No se reutiliza el resaltado de esa derivada. Se conserva el archivo original sin cambios. Revisión externa definitiva de lateralidad y nomenclatura pendiente.

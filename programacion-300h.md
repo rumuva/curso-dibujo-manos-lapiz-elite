@@ -17,7 +17,7 @@ Estado: diseño curricular, pendiente de producción y auditoría. El índice HT
 | Portfolio | 28 Investigación (8); 29 Colección original (16); 30 Memoria y defensa crítica (6) |30|
 | Total | 30 unidades |300|
 
-Distribución global prevista: teoría 60 h, demostraciones 45 h, taller 165 h, evaluación y crítica 30 h. Pendiente desglose por unidad.
+Distribución global prevista, actualizada desde el plan RM45: teoria 3588 min, demostracion 2686 min, practica 9902 min, evaluacion 1824 min. Total: 18000 min. Tiempos de diseño, sin pilotaje realizado.
 
 Objetivo general: construir y representar manos desde la anatomía y la observación, controlar perspectiva y valores, desarrollar una colección original y justificar decisiones artísticas.
 

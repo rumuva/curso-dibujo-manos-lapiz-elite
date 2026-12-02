@@ -1,0 +1,18 @@
+{
+  "scripts/fabrica_rm44.py": "23829a0301dca39caf093bfcfd26e5296998a2f41746778140f8093785cf800e",
+  "scripts/auditar_proyecto.py": "7dbcd3a0466a7e2ee6ec8c12c40541cfe3c7d9f8829651d098f60476c4e73e13",
+  "scripts/validar_web42.py": "52a744cae89d2455ab2657f172f0e0efce7bb9aae708e80c4c4a50f70f7ebdcb",
+  "scripts/edicion_rm441.py": "314539d5b2b3e778a076a60bdbe3630c566f9402723137bef22a72d925011b8e",
+  "scripts/produccion_rm45.py": "ff3a4a36976626fc2df9c54f45bf19a5cd1c95c89688d7b7a546ff89a8ae3346",
+  "scripts/normalizar_rm441.py": "9fd15970e4425d7d5564a12bb04b6e55794e8998c8d5c5249f7560d9bdd27f43",
+  "scripts/exportar_documentos.py": "64d5c5c5eed48f983087841930feea400e79866a9a09f1d3b8cea58c189e8459",
+  "scripts/portada_editorial_rm.py": "967a0c3df97d41c47ce90fe006368cdc10164b011a99076c6e7041d53b87573c",
+  "scripts/control_rm52.py": "c5f502c1eb5c8eaddc4f3760b9fec2305bf4c367127ba460ac1ca5ca689bb80c",
+  "scripts/probar_navegador_rm442.py": "540856d03c0f16b8ffeccc14cc74f8d325d1d54f80695024839015923dbc6fff",
+  "scripts/validar_curso.py": "5eee1aec01394689efbc6cdb2e65a1b179483f17e35c8b10f554de566ec2ba58",
+  "scripts/auditar_rm53.py": "4deb08c0a340779a20dfad245933e9b16e13e7969538ab30c9a2b17df0933843",
+  "scripts/autoprueba_rm52.py": "e6422eaeac9e1fa2f6b6b5ff0642444fde24b0e5f17448b36edb0bca78ce15b8",
+  "scripts/probar_navegador_rm441.py": "2789e52b5391978951ba93d3f6012409d75ee77b8f0bb46c6af12d93e1fceefc",
+  "scripts/generar_editorial43.py": "26d330581dd254ef473dbdcd0900fbb94d3160e17a57d7129c9ac18ce04328f1",
+  "scripts/evaluacion_rm442.py": "ceb8146ff234da8a58380166fe0c18a218cc79b0916ce3be1b18b2af43c8b5ca"
+}

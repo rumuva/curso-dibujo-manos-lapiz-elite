@@ -1,0 +1,151 @@
+unidad_id,contenido_id,contenido,objetivo_id,objetivo,actividad_id,evidencia_id,minutos,ubicacion_manual,ubicacion_web,estado
+U01,U01-L1,"Grafito, dureza y depósito",O01,"Seleccionar y calibrar una combinación de grafito, papel y herramientas de corrección mediante pruebas reproducibles.",,,0,contenido-rm/U01.json,avance/unidad-1.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U01,U01-L2,"Papel, grano y absorción mecánica",O01,"Seleccionar y calibrar una combinación de grafito, papel y herramientas de corrección mediante pruebas reproducibles.",,,0,contenido-rm/U01.json,avance/unidad-1.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U01,U01-L3,"Punta, agarre y control de presión",O01,"Seleccionar y calibrar una combinación de grafito, papel y herramientas de corrección mediante pruebas reproducibles.",,,0,contenido-rm/U01.json,avance/unidad-1.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U01,U01-L4,"Corrección, difuminado y conservación",O01,"Seleccionar y calibrar una combinación de grafito, papel y herramientas de corrección mediante pruebas reproducibles.",,,0,contenido-rm/U01.json,avance/unidad-1.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U01,U01-L5,Carta de materiales y registro de proceso,O01,"Seleccionar y calibrar una combinación de grafito, papel y herramientas de corrección mediante pruebas reproducibles.",,,0,contenido-rm/U01.json,avance/unidad-1.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U02,U02-L1,Visión y constancia perceptiva,O02,"Medir proporciones observadas y corregir una mano mediante relaciones, ángulos y espacios negativos.",,,0,contenido-rm/U02.json,avance/unidad-2.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U02,U02-L2,Encuadre y envolvente,O02,"Medir proporciones observadas y corregir una mano mediante relaciones, ángulos y espacios negativos.",,,0,contenido-rm/U02.json,avance/unidad-2.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U02,U02-L3,Medición comparativa,O02,"Medir proporciones observadas y corregir una mano mediante relaciones, ángulos y espacios negativos.",,,0,contenido-rm/U02.json,avance/unidad-2.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U02,U02-L4,Espacios negativos y triangulación,O02,"Medir proporciones observadas y corregir una mano mediante relaciones, ángulos y espacios negativos.",,,0,contenido-rm/U02.json,avance/unidad-2.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U02,U02-L5,Diagnóstico de distorsiones,O02,"Medir proporciones observadas y corregir una mano mediante relaciones, ángulos y espacios negativos.",,,0,contenido-rm/U02.json,avance/unidad-2.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U03,U03-L1,Contorno y línea de búsqueda,O03,"Controlar línea, trama y valor para construir una mano legible sin depender del detalle.",,,0,contenido-rm/U03.json,avance/unidad-3.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U03,U03-L2,Peso y jerarquía lineal,O03,"Controlar línea, trama y valor para construir una mano legible sin depender del detalle.",,,0,contenido-rm/U03.json,avance/unidad-3.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U03,U03-L3,Tramas y dirección de forma,O03,"Controlar línea, trama y valor para construir una mano legible sin depender del detalle.",,,0,contenido-rm/U03.json,avance/unidad-3.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U03,U03-L4,Escalas de valor y contraste,O03,"Controlar línea, trama y valor para construir una mano legible sin depender del detalle.",,,0,contenido-rm/U03.json,avance/unidad-3.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U03,U03-L5,Estudio monocromo integrado,O03,"Controlar línea, trama y valor para construir una mano legible sin depender del detalle.",,,0,contenido-rm/U03.json,avance/unidad-3.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U04,U04-L1,Carpo y orientación anatómica,O04,Relacionar los 27 huesos de la mano con hitos superficiales y cambios de contorno.,,,0,contenido-rm/U04.json,avance/unidad-4.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U04,U04-L2,Metacarpo y arcos,O04,Relacionar los 27 huesos de la mano con hitos superficiales y cambios de contorno.,,,0,contenido-rm/U04.json,avance/unidad-4.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U04,U04-L3,Falanges y articulaciones,O04,Relacionar los 27 huesos de la mano con hitos superficiales y cambios de contorno.,,,0,contenido-rm/U04.json,avance/unidad-4.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U04,U04-L4,Hitos óseos observables,O04,Relacionar los 27 huesos de la mano con hitos superficiales y cambios de contorno.,,,0,contenido-rm/U04.json,avance/unidad-4.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U04,U04-L5,Reconstrucción estructural desde el modelo,O04,Relacionar los 27 huesos de la mano con hitos superficiales y cambios de contorno.,,,0,contenido-rm/U04.json,avance/unidad-4.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U05,U05-L1,Masas tenar e hipotenar,O05,Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.,,,0,,,PLANIFICADO
+U05,U05-L2,Interóseos y lumbricales,O05,Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.,,,0,,,PLANIFICADO
+U05,U05-L3,Flexores extrínsecos,O05,Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.,,,0,,,PLANIFICADO
+U05,U05-L4,Extensores y aparato extensor,O05,Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.,,,0,,,PLANIFICADO
+U05,U05-L5,De la estructura profunda a la superficie,O05,Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.,,,0,,,PLANIFICADO
+U06,U06-L1,Grados de libertad,O06,Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.,,,0,,,PLANIFICADO
+U06,U06-L2,Flexión y extensión,O06,Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.,,,0,,,PLANIFICADO
+U06,U06-L3,Abducción y aducción,O06,Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.,,,0,,,PLANIFICADO
+U06,U06-L4,Oposición del pulgar,O06,Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.,,,0,,,PLANIFICADO
+U06,U06-L5,Prensión y cadenas de movimiento,O06,Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.,,,0,,,PLANIFICADO
+U07,U07-L1,Caja palmar y cuña,O07,Construir una mano mediante masas orientadas conservando asimetrías observadas.,,,0,,,PLANIFICADO
+U07,U07-L2,Arcos longitudinales y transversales,O07,Construir una mano mediante masas orientadas conservando asimetrías observadas.,,,0,,,PLANIFICADO
+U07,U07-L3,Cilindros y secciones,O07,Construir una mano mediante masas orientadas conservando asimetrías observadas.,,,0,,,PLANIFICADO
+U07,U07-L4,Intersección de masas,O07,Construir una mano mediante masas orientadas conservando asimetrías observadas.,,,0,,,PLANIFICADO
+U07,U07-L5,Corrección del maniquí geométrico,O07,Construir una mano mediante masas orientadas conservando asimetrías observadas.,,,0,,,PLANIFICADO
+U08,U08-L1,Segmentos y articulaciones,O08,"Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",,,0,,,PLANIFICADO
+U08,U08-L2,Nudillos y pliegues,O08,"Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",,,0,,,PLANIFICADO
+U08,U08-L3,Yemas y uñas,O08,"Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",,,0,,,PLANIFICADO
+U08,U08-L4,Solapamientos y separación,O08,"Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",,,0,,,PLANIFICADO
+U08,U08-L5,Variación de ritmos digitales,O08,"Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",,,0,,,PLANIFICADO
+U09,U09-L1,Implantación del pulgar,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,,,PLANIFICADO
+U09,U09-L2,Topografía palmar,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,,,PLANIFICADO
+U09,U09-L3,Planos del dorso,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,,,PLANIFICADO
+U09,U09-L4,Muñeca y apófisis superficiales,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,,,PLANIFICADO
+U09,U09-L5,Continuidad mano y antebrazo,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,,,PLANIFICADO
+U10,U10-L1,Plano de imagen,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
+U10,U10-L2,Orientación de cajas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
+U10,U10-L3,Secciones elípticas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
+U10,U10-L4,Tamaño relativo y profundidad,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
+U10,U10-L5,Verificación con fotografía propia,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
+U11,U11-L1,Acortamiento proyectado,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
+U11,U11-L2,Oclusión y orden de planos,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
+U11,U11-L3,Dedos hacia el observador,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
+U11,U11-L4,Puño en escorzo,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
+U11,U11-L5,Reconstrucción y contraste,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
+U12,U12-L1,Sistema de vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U12,U12-L2,Giro de palma y dorso,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U12,U12-L3,Rotación de dedos,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U12,U12-L4,Continuidad entre vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U12,U12-L5,Secuencia de giro documentada,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U13,U13-L1,Línea de acción,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
+U13,U13-L2,Masa y dirección,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
+U13,U13-L3,Ritmo y agrupación,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
+U13,U13-L4,Series de tiempos cortos,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
+U13,U13-L5,Selección del gesto informativo,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
+U14,U14-L1,Reposo y activación,O14,"Distinguir reposo, tensión y transición gestual mediante cambios observables.",,,0,,,PLANIFICADO
+U14,U14-L2,Carga y resistencia,O14,"Distinguir reposo, tensión y transición gestual mediante cambios observables.",,,0,,,PLANIFICADO
+U14,U14-L3,Contracción y relieve,O14,"Distinguir reposo, tensión y transición gestual mediante cambios observables.",,,0,,,PLANIFICADO
+U14,U14-L4,Secuencias de acción,O14,"Distinguir reposo, tensión y transición gestual mediante cambios observables.",,,0,,,PLANIFICADO
+U14,U14-L5,Síntesis de energía sin deformación accidental,O14,"Distinguir reposo, tensión y transición gestual mediante cambios observables.",,,0,,,PLANIFICADO
+U15,U15-L1,Contacto y tangencia,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,,,PLANIFICADO
+U15,U15-L2,Prensión de precisión,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,,,PLANIFICADO
+U15,U15-L3,Agarre de potencia,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,,,PLANIFICADO
+U15,U15-L4,Manos y herramientas,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,,,PLANIFICADO
+U15,U15-L5,Interacción entre dos manos,O15,Representar contactos y fuerzas de prensión de forma espacialmente consistente.,,,0,,,PLANIFICADO
+U16,U16-L1,Fuente y dirección,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
+U16,U16-L2,Luz y sombra propia,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
+U16,U16-L3,Sombra proyectada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
+U16,U16-L4,Luz reflejada,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
+U16,U16-L5,Estudio de planos con luz única,O16,Organizar familias de luz y sombra según una fuente definida y superficies observadas.,,,0,,,PLANIFICADO
+U17,U17-L1,Grandes masas tonales,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
+U17,U17-L2,Medios tonos y terminador,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
+U17,U17-L3,Bordes duros y blandos,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
+U17,U17-L4,Trama y volumen,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
+U17,U17-L5,Unidad tonal de la mano,O17,Modelar la mano con transiciones y bordes que preserven el volumen anatómico.,,,0,,,PLANIFICADO
+U18,U18-L1,Luz lateral y rasante,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U18,U18-L2,Contraluz,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U18,U18-L3,Fuentes múltiples,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U18,U18-L4,Reserva de blancos,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U18,U18-L5,Control de pérdida de información,O18,Diseñar un estudio expresivo con contraste intenso conservando información estructural.,,,0,,,PLANIFICADO
+U19,U19-L1,Planos de la piel,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
+U19,U19-L2,Pliegues de flexión,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
+U19,U19-L3,Arrugas y poros,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
+U19,U19-L4,Brillo y dispersión aparente,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
+U19,U19-L5,Textura selectiva,O19,Representar piel mediante valores y bordes subordinando textura a forma e iluminación.,,,0,,,PLANIFICADO
+U20,U20-L1,Variación proporcional,O20,Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.,,,0,,,PLANIFICADO
+U20,U20-L2,Edad y tejidos,O20,Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.,,,0,,,PLANIFICADO
+U20,U20-L3,Morfologías y experiencia,O20,Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.,,,0,,,PLANIFICADO
+U20,U20-L4,Pigmentación en grafito,O20,Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.,,,0,,,PLANIFICADO
+U20,U20-L5,Series comparativas sin estereotipos,O20,Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.,,,0,,,PLANIFICADO
+U21,U21-L1,Resolución y distancia,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,,,PLANIFICADO
+U21,U21-L2,Uñas y cutículas,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,,,PLANIFICADO
+U21,U21-L3,Relieves mínimos,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,,,PLANIFICADO
+U21,U21-L4,Control del acabado,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,,,PLANIFICADO
+U21,U21-L5,Edición del detalle,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,,,PLANIFICADO
+U22,U22-L1,Lectura de fichas de museo,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
+U22,U22-L2,Leonardo y estudio anatómico,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
+U22,U22-L3,Miguel Ángel y volumen,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
+U22,U22-L4,Copia analítica declarada,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
+U22,U22-L5,Transferencia a un modelo propio,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
+U23,U23-L1,Durero y precisión lineal,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
+U23,U23-L2,Estudios de mano y autorrepresentación,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
+U23,U23-L3,Rembrandt y economía,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
+U23,U23-L4,Comparación de recursos,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
+U23,U23-L5,Ensayo gráfico razonado,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
+U24,U24-L1,Estudio académico del natural,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U24,U24-L2,Dibujo y fotografía,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U24,U24-L3,Figuración contemporánea,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U24,U24-L4,Apropiación y atribución,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U24,U24-L5,Lectura crítica de referentes,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U25,U25-L1,Gesto y contexto,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
+U25,U25-L2,Convención cultural,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
+U25,U25-L3,Ambigüedad y lectura,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
+U25,U25-L4,Secuencias narrativas,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
+U25,U25-L5,Prueba de interpretación,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
+U26,U26-L1,Encuadre y escala,O26,"Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",,,0,,,PLANIFICADO
+U26,U26-L2,Peso y equilibrio,O26,"Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",,,0,,,PLANIFICADO
+U26,U26-L3,Direcciones y relaciones,O26,"Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",,,0,,,PLANIFICADO
+U26,U26-L4,Figuras y fondo,O26,"Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",,,0,,,PLANIFICADO
+U26,U26-L5,Variantes de composición,O26,"Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",,,0,,,PLANIFICADO
+U27,U27-L1,Decisiones formales,O27,Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.,,,0,,,PLANIFICADO
+U27,U27-L2,Restricciones de proceso,O27,Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.,,,0,,,PLANIFICADO
+U27,U27-L3,Series de variación,O27,Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.,,,0,,,PLANIFICADO
+U27,U27-L4,Coherencia y riesgo,O27,Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.,,,0,,,PLANIFICADO
+U27,U27-L5,Declaración de intención,O27,Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.,,,0,,,PLANIFICADO
+U28,U28-L1,Pregunta y alcance,O28,Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.,,,0,,,PLANIFICADO
+U28,U28-L2,Archivo de referentes,O28,Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.,,,0,,,PLANIFICADO
+U28,U28-L3,Cuaderno de investigación,O28,Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.,,,0,,,PLANIFICADO
+U28,U28-L4,Pruebas y selección,O28,Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.,,,0,,,PLANIFICADO
+U28,U28-L5,Propuesta de proyecto final,O28,Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.,,,0,,,PLANIFICADO
+U29,U29-L1,Desarrollo de bocetos,O29,"Producir una colección original coherente que integre anatomía, técnica e intención artística.",,,0,,,PLANIFICADO
+U29,U29-L2,Sesiones con modelo,O29,"Producir una colección original coherente que integre anatomía, técnica e intención artística.",,,0,,,PLANIFICADO
+U29,U29-L3,Producción y revisiones,O29,"Producir una colección original coherente que integre anatomía, técnica e intención artística.",,,0,,,PLANIFICADO
+U29,U29-L4,Coherencia de la serie,O29,"Producir una colección original coherente que integre anatomía, técnica e intención artística.",,,0,,,PLANIFICADO
+U29,U29-L5,Edición y presentación de la colección,O29,"Producir una colección original coherente que integre anatomía, técnica e intención artística.",,,0,,,PLANIFICADO
+U30,U30-L1,Edición del portfolio,O30,Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.,,,0,,,PLANIFICADO
+U30,U30-L2,Reproducción y metadatos,O30,Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.,,,0,,,PLANIFICADO
+U30,U30-L3,Memoria crítica,O30,Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.,,,0,,,PLANIFICADO
+U30,U30-L4,Defensa y contraste,O30,Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.,,,0,,,PLANIFICADO
+U30,U30-L5,Evaluación final y recuperación,O30,Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.,,,0,,,PLANIFICADO

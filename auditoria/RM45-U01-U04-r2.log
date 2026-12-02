@@ -1,0 +1,14 @@
+PASS RM52 U01 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U01 {'objetivos': 188, 'teoria': 1548, 'demostracion': 454, 'practica': 1181, 'resumen': 119, 'glosario': 156}
+PASS RM52 U02 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U02 {'objetivos': 151, 'teoria': 1466, 'demostracion': 402, 'practica': 1004, 'resumen': 105, 'glosario': 122}
+PASS RM52 U03 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U03 {'objetivos': 152, 'teoria': 1443, 'demostracion': 409, 'practica': 976, 'resumen': 109, 'glosario': 124}
+PASS RM52 U04 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U04 {'objetivos': 201, 'teoria': 2119, 'demostracion': 663, 'practica': 2097, 'resumen': 123, 'glosario': 199}
+PASS ESTRUCTURAL RM45. Calidad pedagogica, visual y funcional: revision independiente pendiente.
+
+STDERR
+PASS RM52 U04 (tiempos, posiciones; revisión semántica pendiente)
+
+EXIT_CODE=0

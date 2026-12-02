@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-12-02",
+  "estado": "PARCIAL_EN_PRODUCCION",
+  "curso_completo": false,
+  "unidades_con_fuente": 4,
+  "unidades_objetivo": 30,
+  "horas_fuentes_producidas": 34,
+  "horas_objetivo": 300,
+  "ejercicios_principales_redactados": 20,
+  "ejercicios_objetivo": 150,
+  "preguntas_redactadas": 20,
+  "preguntas_objetivo": 150,
+  "laminas_de_referencia_integradas": 2,
+  "laminas_objetivo": 60,
+  "tutoriales_visuales_completos": 0,
+  "tutoriales_objetivo": 90,
+  "infografias_conceptuales_producidas": 4,
+  "infografias_objetivo": 30,
+  "proyectos_artisticos_completos": 0,
+  "proyectos_objetivo": 10,
+  "siguiente_unidad": "U05 Miología y tendones",
+  "revision_independiente": "PENDIENTE",
+  "publicacion_final": "PENDIENTE",
+  "temporizacion_total_minutos": 18000,
+  "distribucion_minutos": {
+    "teoria": 3588,
+    "demostracion": 2686,
+    "practica": 9902,
+    "evaluacion": 1824
+  }
+}

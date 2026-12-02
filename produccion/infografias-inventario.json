@@ -1,0 +1,42 @@
+[
+  {
+    "unidad": "U01",
+    "archivo": "web/assets/infografias/U01-infografia.svg",
+    "objetivo": "Comparación controlada de materiales",
+    "alt": "Procedimiento: conservar condiciones, cambiar una variable, observar valor/cobertura/brillo y registrar una decisión con límites.",
+    "actividad": "E001",
+    "fuente": "Recurso vectorial propio de explicación; hechos U04 contrastados en fuentes.md",
+    "estado": "PRODUCIDO; revisión visual pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U02",
+    "archivo": "web/assets/infografias/U02-infografia.svg",
+    "objetivo": "Escala y margen de un encaje",
+    "alt": "Caso ficticio: 144/240=0,60; para 20 cm de altura, 12 cm de anchura; con margen de 2 cm, ocupación16 por24cm.",
+    "actividad": "E008",
+    "fuente": "Recurso vectorial propio de explicación; hechos U04 contrastados en fuentes.md",
+    "estado": "PRODUCIDO; revisión visual pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U03",
+    "archivo": "web/assets/infografias/U03-infografia.svg",
+    "objetivo": "Escala tonal y aplicación",
+    "alt": "Cinco muestras digitales ordenadas de claro a oscuro. Sirven para entender relaciones, no para asignar durezas de lápiz ni valores físicos.",
+    "actividad": "E015",
+    "fuente": "Recurso vectorial propio de explicación; hechos U04 contrastados en fuentes.md",
+    "estado": "PRODUCIDO; revisión visual pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U04",
+    "archivo": "web/assets/infografias/U04-infografia.svg",
+    "objetivo": "Mapa de orientación e inventario óseo",
+    "alt": "A001 izquierda volar y A002 izquierda dorsal; 8 carpianos,5metacarpianos y14falanges. Inventario, continuidad y proyección son comprobaciones distintas.",
+    "actividad": "E016",
+    "fuente": "Recurso vectorial propio de explicación; hechos U04 contrastados en fuentes.md",
+    "estado": "PRODUCIDO; revisión visual pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  }
+]
