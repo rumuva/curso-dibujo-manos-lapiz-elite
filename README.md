@@ -10,7 +10,7 @@ Docente: Rubén Muñoz Valadés. Objetivo: 300 horas y 30 unidades, nivel avanza
 
 Cuatro láminas anatómicas históricas de referencia, seis referencias gráficas naturalistas y dieciocho infografías conceptuales propias. Las referencias artísticas y los mapas no sustituyen las láminas anatómicas restantes. T001: lectura analítica secuencial de Ingres con cuatro pasos, producida y revisada internamente; aceptación independiente pendiente. No es una demostración manuscrita del proceso del artista. VP001 sigue rechazado para integración.
 
-Campus parcial generado con las plantillas oficiales y progresión local. Publicación de la ampliación U01–U18 pendiente de comprobar en línea. Las soluciones docentes permanecen fuera del campus público; las claves formativas y el progreso cliente son inspeccionables, no un sistema seguro de exámenes.
+Campus parcial generado con las plantillas oficiales y progresión local. Publicación de la ampliación U01–U18 verificada en línea; evidencia auditoria/publicacion-U01-U18.json. Las soluciones docentes permanecen fuera del campus público; las claves formativas y el progreso cliente son inspeccionables, no un sistema seguro de exámenes.
 
 [Campus de avance](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Auditoría](auditoria/informe.md) · [Fuentes](fuentes.md) · [Estado](estado.md)
 
