@@ -1,20 +1,22 @@
-# Auditoría actual — avance U01–U06
+# Auditoría actual — avance U01–U09
 
 02/12/2026. **PARCIAL EN PRODUCCIÓN; CURSO COMPLETO NO APROBADO.**
 
-Seis fuentes de unidad redactadas, con 60 horas previstas de 300. Treinta ejercicios principales con soluciones privadas, dieciocho tareas integradas, seis demostraciones resueltas y treinta preguntas de tres opciones. El inventario contiene cuatro láminas históricas de referencia, no sesenta láminas aceptadas. Las seis infografías conceptuales no se cuentan como tutoriales naturalistas. Faltan 24 unidades y el resto de recursos.
+Nueve fuentes redactadas: 90 horas previstas de 300; 45 ejercicios principales con soluciones privadas, 27 tareas integradas, 9 demostraciones resueltas y 45 preguntas. Cuatro láminas históricas de referencia y nueve infografías conceptuales; no se cuentan estas infografías como tutoriales naturalistas. Una referencia de Ingres con cuatro grupos se contabiliza como una obra artística. Faltan 21 unidades y los demás recursos.
 
 ## Evidencias actuales
 
-- RM45/RM52 U01–U06: PASS_ESTRUCTURAL. Salida original en RM45-U01-U06-r1.log.
-- RM53 U05 y U06: PASS_ESTRUCTURAL, informes y logs por unidad. No equivale a aprobación semántica, visual ni funcional independiente.
-- Campus de seis unidades generado mediante RM43 y comprobado con --check antes de aplicar el complemento oficial RM46 y enlaces de ampliación de figuras. Logs piloto-U01-U06-generacion/check. Las figuras pueden abrirse a tamaño completo; su legibilidad móvil sigue pendiente de prueba real.
-- Auditoría global RM53 manteniendo 300 horas y 30 unidades: FAIL, retorno 1. Informe íntegro entrega-global-r3 en el paquete privado. No se fabrican las unidades restantes ni se reduce el alcance para obtener PASS.
-- U05: primera comprobación detectó archivos visuales aún no disponibles. Tras descarga legítima e inspección se incorporaron Gray427 y Gray424 sin modificar. También se completaron comprobaciones específicas de práctica y traducción de rótulos; las nuevas ejecuciones superan la puerta estructural.
-- Las láminas A003 y A004 se inspeccionaron antes de usarlas: disección palmar y región dorsal con extensores, respectivamente. Sus dimensiones originales limitan la ampliación; revisión anatómica independiente pendiente.
+- RM45/RM52 U01–U09: PASS_ESTRUCTURAL; salida original RM45-U01-U09-r1.log.
+- RM53 U07, U08 y U09: PASS_ESTRUCTURAL; informes JSON y logs originales por unidad. No equivale a aprobación pedagógica, anatómica, visual ni funcional independiente.
+- Campus de nueve unidades generado con RM43 y comprobado con --check antes de incorporar RM46 y enlaces de ampliación. Logs piloto-U01-U09-generacion/check.
+- Auditoría global RM53 manteniendo 300 horas y 30 unidades: FAIL, retorno 1, 895 incidencias. Informe íntegro entrega-global-r4 en el paquete privado. No se fabrican unidades restantes ni se reduce el objetivo para obtener PASS.
+- Primera comprobación de U07/U08: demostración por debajo del umbral. Se añadieron comprobaciones concretas de escala y proyección; se repitieron los controles hasta el resultado estructural indicado. El umbral de palabras no acredita suficiencia universitaria.
+- Referencia R001 contrastada en ficha primaria del Cleveland Museum of Art y observada a resolución de lectura. Copia optimizada identificada; no se atribuyen al artista construcciones actuales ni se deduce anatomía oculta a partir del sombreado.
+- Exportación Word de manual y guía privados U01–U09: borradores de revisión. No son los seis documentos definitivos ni el curso completo.
+- Pages activado mediante la interfaz de GitHub: main, / (root), HTTPS obligatorio. Resultado observado «GitHub Pages source saved» y construcción iniciada. Prueba del campus y commit desplegado pendiente.
 
 ## Puertas de aceptación
 
-G0–G1: alcance y temporalización definidos, referencias y alineación total todavía incompletas. G2: FAIL global por producción pendiente. G3–G4: parcial, faltan revisión independiente, evaluaciones restantes y final. G5–G6: pendientes pruebas reales de navegador y revisión completa a tamaño de lectura de todos los documentos. G7: FAIL global; solo se entrega avance. GitHub Pages estaba desactivado en la consulta anterior y no se declara publicación funcional.
+Alcance y temporalización definidos; alineación total incompleta. Producción global: FAIL. Revisión independiente y evaluación final: pendientes. Pruebas reales de navegador y revisión completa a tamaño de lectura de todos los documentos: pendientes. Entrega final: FAIL. No se modificaron los auditores originales.
 
-Se conservan los controles y la corrección ANAT-001 anteriores en informe-U01-U04.md. No se modificaron los auditores originales. Los documentos Word/PDF siguen siendo borradores de revisión y no el manual ni la guía finales de 300 horas.
+Se conservan informes previos y corrección ANAT-001. Los archivos históricos reflejan el estado en su fecha, no el alcance actual.

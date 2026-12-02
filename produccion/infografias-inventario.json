@@ -56,5 +56,32 @@
     "fuente": "Recurso conceptual propio, con contraste en fuentes.md",
     "estado": "PRODUCIDO; revisión independiente pendiente",
     "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U07",
+    "archivo": "web/assets/infografias/U07-infografia.svg",
+    "objetivo": "De la envolvente a la forma",
+    "actividad": "E035",
+    "fuente": "Recurso conceptual propio, contraste en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U08",
+    "archivo": "web/assets/infografias/U08-infografia.svg",
+    "objetivo": "Construir dedos sin repetir tubos",
+    "actividad": "E038",
+    "fuente": "Recurso conceptual propio, contraste en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U09",
+    "archivo": "web/assets/infografias/U09-infografia.svg",
+    "objetivo": "Integrar pulgar, superficie y muñeca",
+    "actividad": "E045",
+    "fuente": "Recurso conceptual propio, contraste en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
   }
 ]

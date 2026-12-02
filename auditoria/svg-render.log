@@ -1,11 +1,16 @@
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U08-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U08-infografia.png using filter : draw_png_Export
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U07-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U07-infografia.png using filter : draw_png_Export
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U01-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U06-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U06-infografia.png using filter : draw_png_Export
+Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U06-infografia.png
+convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U09-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U09-infografia.png using filter : draw_png_Export
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U03-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U03-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U03-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U02-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.png using filter : draw_png_Export
+Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U05-infografia.png
 convert /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U04-infografia.svg as a Draw document -> /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U04-infografia.png using filter : draw_png_Export
 Overwriting: /workspace/scratch/2329dfb57ed4/curso-dibujo-manos-lapiz-elite/web/assets/infografias/U04-infografia.png
 

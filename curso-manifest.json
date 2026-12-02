@@ -601,7 +601,53 @@
         "Corrección del maniquí geométrico"
       ],
       "objetivo": "Construir una mano mediante masas orientadas conservando asimetrías observadas.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué debe decidir la elección entre caja y cuña para una palma?",
+          "opciones": [
+            "La información observada que cada modelo conserva",
+            "Una forma universal idéntica para todas las manos",
+            "La obligación de usar siempre la figura más compleja"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué significa una sección discontinua en una zona oculta de tu modelo?",
+          "opciones": [
+            "Un pliegue que necesariamente se ve en la piel",
+            "Una hipótesis auxiliar declarada",
+            "Una prueba médica del interior"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Si el pulgar parece pegado a la palma, ¿qué conviene revisar primero?",
+          "opciones": [
+            "Solo el número de arrugas",
+            "Una sombra más oscura en toda la unión",
+            "Base, orientación, profundidad y continuidad"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Por qué un cilindro no sustituye la anatomía completa de un dedo?",
+          "opciones": [
+            "Omite articulaciones, variaciones y rasgos de superficie",
+            "Impide pensar en orientación",
+            "Demuestra todos los músculos del dedo"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué evidencia apoya mejor una corrección del maniquí?",
+          "opciones": [
+            "La limpieza de sus rectángulos",
+            "La mejora comprobada de relaciones con la referencia",
+            "El aumento automático de detalle"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U08",
@@ -647,7 +693,53 @@
         "Variación de ritmos digitales"
       ],
       "objetivo": "Resolver dedos articulados mediante ejes, secciones y cambios de plano coherentes.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué debe conservar la construcción de un dedo II–V aunque parte quede oculta?",
+          "opciones": [
+            "Una división de todos los tramos en longitudes iguales",
+            "La cadena correspondiente sin inventar segmentos",
+            "La visibilidad completa de todas sus falanges"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite afirmar un pliegue digital por sí solo?",
+          "opciones": [
+            "Que se observa esa marca de piel, sin fijar automáticamente el centro articular",
+            "Que existe una falange adicional",
+            "Que el dedo debe corregirse hacia una plantilla ideal"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si una uña parece frontal sobre un dedo girado, ¿qué debe revisarse?",
+          "opciones": [
+            "Solo el número de brillos",
+            "Una forma de manicura universal",
+            "Su implantación, eje y anchura proyectada respecto al volumen distal"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Cómo se representa un tramo oculto por otro dedo en el estudio superficial?",
+          "opciones": [
+            "Se interrumpe el borde visible y se conserva la continuidad plausible",
+            "Se dibujan todos los contornos como transparentes",
+            "Se añade siempre un anillo negro completo"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué fundamenta una variación de ritmo entre dedos?",
+          "opciones": [
+            "La obligación de hacerlos siempre distintos",
+            "Relaciones observadas de dirección, giro y separación",
+            "Un patrón fijo de cilindros idénticos"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U09",
@@ -693,7 +785,53 @@
         "Continuidad mano y antebrazo"
       ],
       "objetivo": "Integrar el pulgar y las superficies de la mano con la transición al antebrazo.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Desde dónde debe revisarse un pulgar cuyo alcance parece incoherente?",
+          "opciones": [
+            "Solo desde el brillo de la uña",
+            "Desde una falange adicional inventada",
+            "Desde su base y la continuidad de toda la cadena"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué describe una topografía palmar rigurosa en este curso?",
+          "opciones": [
+            "Masas y marcas observadas, distinguiendo dato e inferencia",
+            "Un mapa fijo de líneas idéntico en todas las personas",
+            "Un método para deducir personalidad o salud"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si una muñeca parece cortada por una banda oscura, ¿qué debe compararse?",
+          "opciones": [
+            "Únicamente una sombra más intensa",
+            "Una prueba de borde y otra de estructura según la referencia",
+            "El número de arrugas del modelo"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué debe declararse al utilizar una segunda vista para comprobar una unión?",
+          "opciones": [
+            "Que es necesariamente otra fase del movimiento",
+            "Que demuestra toda la anatomía oculta",
+            "Que cambió la proyección y, si ocurrió, también la postura"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué apoya mejor la continuidad mano–antebrazo?",
+          "opciones": [
+            "Ejes, grosor aparente y planos compatibles con la referencia",
+            "Dos bordes siempre paralelos",
+            "Un anillo oscuro fijo alrededor de la muñeca"
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U10",
