@@ -1,38 +1,20 @@
-# Auditoría Gauntlet del avance U01–U04
+# Auditoría actual — avance U01–U06
 
-Fecha: 02/12/2026. **Estado global: PARCIAL, NO APROBADO COMO CURSO COMPLETO.**
+02/12/2026. **PARCIAL EN PRODUCCIÓN; CURSO COMPLETO NO APROBADO.**
 
-El encargo conserva 30 unidades y 300 horas. Hay cuatro fuentes de unidad redactadas (34 horas previstas), veinte ejercicios principales, doce tareas integradas y veinte preguntas. No se cuenta una unidad planificada como desarrollada ni un mapa conceptual como lámina anatómica naturalista.
+Seis fuentes de unidad redactadas, con 60 horas previstas de 300. Treinta ejercicios principales con soluciones privadas, dieciocho tareas integradas, seis demostraciones resueltas y treinta preguntas de tres opciones. El inventario contiene cuatro láminas históricas de referencia, no sesenta láminas aceptadas. Las seis infografías conceptuales no se cuentan como tutoriales naturalistas. Faltan 24 unidades y el resto de recursos.
 
-| Puerta | Resultado actual | Evidencia y límite |
-|---|---|---|
-| G0 Alcance y fuentes | PARCIAL | alcance.json y fuentes.md; referencias posteriores sin completar |
-| G1 Diseño alineado | PARCIAL | plan-rm45.json: 18 000 minutos; matriz de 150 lecciones, 20 desarrolladas en 4 unidades |
-| G2 Producción | FAIL global | U01–U04 con fuentes; faltan U05–U30 y recursos del alcance |
-| G3 Edición | PARCIAL | revisión de fuentes y render de borradores; corrección ANAT-001; revisión externa pendiente |
-| G4 Evaluación | PARCIAL | 5×3 por cada unidad redactada, claves razonadas; faltan 130 preguntas y evaluación final |
-| G5 Técnica y función | NO PROBADO global | generador RM43 y --check pasan en el piloto de 4 unidades; navegador local no disponible; no equivale a curso probado |
-| G6 Visual | PARCIAL | borradores DOCX renderizados; vistas generales y páginas seleccionadas inspeccionadas; no se ha completado revisión a tamaño de lectura de todas las páginas |
-| G7 Entrega | FAIL global | paquete de continuidad parcial; no existe ZIP final ni curso completo publicado |
+## Evidencias actuales
 
-## Controles originales ejecutados
+- RM45/RM52 U01–U06: PASS_ESTRUCTURAL. Salida original en RM45-U01-U06-r1.log.
+- RM53 U05 y U06: PASS_ESTRUCTURAL, informes y logs por unidad. No equivale a aprobación semántica, visual ni funcional independiente.
+- Campus de seis unidades generado mediante RM43 y comprobado con --check antes de aplicar el complemento oficial RM46 y enlaces de ampliación de figuras. Logs piloto-U01-U06-generacion/check. Las figuras pueden abrirse a tamaño completo; su legibilidad móvil sigue pendiente de prueba real.
+- Auditoría global RM53 manteniendo 300 horas y 30 unidades: FAIL, retorno 1. Informe íntegro entrega-global-r3 en el paquete privado. No se fabrican las unidades restantes ni se reduce el alcance para obtener PASS.
+- U05: primera comprobación detectó archivos visuales aún no disponibles. Tras descarga legítima e inspección se incorporaron Gray427 y Gray424 sin modificar. También se completaron comprobaciones específicas de práctica y traducción de rótulos; las nuevas ejecuciones superan la puerta estructural.
+- Las láminas A003 y A004 se inspeccionaron antes de usarlas: disección palmar y región dorsal con extensores, respectivamente. Sus dimensiones originales limitan la ampliación; revisión anatómica independiente pendiente.
 
-RM45/RM52 U01–U04: salida estructural satisfactoria. RM53 por unidad, informes r4: PASS_ESTRUCTURAL. Sus salidas dicen expresamente que no acreditan calidad pedagógica, visual ni funcional. Los auditores proceden del paquete Élite Visual 5.4.0 y no han sido modificados.
+## Puertas de aceptación
 
-La auditoría global original se ejecutó manteniendo el alcance de 300 horas y 30 unidades. Resultado: FAIL, retorno 1. Los informes completos de entrega-global-r1/r2 se conservan en el paquete privado de continuidad. No se redujo el manifiesto principal a cuatro unidades para obtener un aprobado global.
+G0–G1: alcance y temporalización definidos, referencias y alineación total todavía incompletas. G2: FAIL global por producción pendiente. G3–G4: parcial, faltan revisión independiente, evaluaciones restantes y final. G5–G6: pendientes pruebas reales de navegador y revisión completa a tamaño de lectura de todos los documentos. G7: FAIL global; solo se entrega avance. GitHub Pages estaba desactivado en la consulta anterior y no se declara publicación funcional.
 
-## Defectos encontrados y correcciones
-
-- RM45 detectó desarrollo insuficiente en práctica U04: 1590 palabras frente a su umbral estructural de 1848. Se añadieron comprobaciones específicas de copia, crítica, edición, cambio de postura, clasificación y defensa. Nueva ejecución: supera el control. El umbral es heurístico, no prueba de duración ni de calidad.
-- ANAT-001: la descripción de Commons de Gray220 era contradictoria. Inicialmente se trasladó derecha/volar a las fuentes; la inspección de la imagen mostró extensores e interóseos dorsales. Se contrastó el pie original y se corrigió a izquierda/dorsal en teoría, actividades, clave de pregunta 4, resumen, infografía, inventario, campus y borradores. Véanse ANAT-001.md y nota-fuente-A04.md. Revisión externa definitiva pendiente.
-- Primer intento de generar el campus: faltaba estilo.css. Se incorporó el CSS oficial sin modificar y se repitieron generación y --check: PASS_ESTRUCTURAL en ambos.
-- Chromium instalado como lanzador carecía del ejecutable; Playwright tampoco tenía el navegador descargado. Su descarga estándar devolvió HTTP 403. No se acreditan pruebas de cuestionarios, persistencia, tamaños ni teclado. No se alteraron restricciones para obtener un aprobado.
-- La URL prevista de GitHub Pages devolvió HTTP 404 el 02/12/2026 antes de la sincronización. No se declara publicada ni funcional.
-
-## Revisiones aún obligatorias
-
-Exactitud anatómica y claves por revisión independiente; desarrollo íntegro del resto; calidad universitaria del atlas y tutoriales; inspección final de todas las páginas Word/PDF; cuestionarios, bloqueo, omisiones, persistencia, teclado, reflow, impresión y tamaños de pantalla; licencias por recurso; publicación y comprobación de la URL final.
-
-## Ejecuciones globales adicionales
-
-Se ejecutaron también validar_curso.py, control_rm52.py --completo, produccion_rm45.py --completo y la Fábrica oficial en modo completo con el alcance íntegro de 300 horas y 30 unidades. Se conservan salidas y retornos en controles-globales-adicionales.json y los logs asociados. Los fallos por preguntas/unidades/controles ausentes se mantienen como pendientes, sin falsear fuentes ni modificar auditores. Los dos comprobadores de navegador originales se intentaron con el lanzador disponible y no acreditan pruebas funcionales.
+Se conservan los controles y la corrección ANAT-001 anteriores en informe-U01-U04.md. No se modificaron los auditores originales. Los documentos Word/PDF siguen siendo borradores de revisión y no el manual ni la guía finales de 300 horas.

@@ -32,5 +32,31 @@
     "sha256": "eaea49586f965ebb0fa06b1ca23ea61290501da32f06b15fb6f222069e07007e",
     "uso": "U04, E016–E020",
     "estado": "REFERENCIA_INTEGRADA; revisión anatómica independiente pendiente"
+  },
+  {
+    "id": "A003",
+    "archivo": "assets/atlas/Gray427.png",
+    "titulo": "Gray427.png",
+    "vista": "Disección palmar de músculos y tendones",
+    "autor": "H. V. Carter en Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray427.png",
+    "licencia": "Dominio público / PDM 1.0",
+    "modificada": false,
+    "sha256": "e4111e6611e6687806f3043fcbdbece0eb9bbaa34ef2c51e58eb11a799071416",
+    "uso": "U05",
+    "estado": "REFERENCIA_INTEGRADA; revisión independiente pendiente"
+  },
+  {
+    "id": "A004",
+    "archivo": "assets/atlas/Gray424.png",
+    "titulo": "Gray424.png",
+    "vista": "Región dorsal de muñeca, extensores y vainas",
+    "autor": "H. V. Carter en Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray424.png",
+    "licencia": "Dominio público / PDM 1.0",
+    "modificada": false,
+    "sha256": "b96be69802b06fe88b90ab754cfc18b5b5506b973147be07af4365420393d503",
+    "uso": "U05",
+    "estado": "REFERENCIA_INTEGRADA; revisión independiente pendiente"
   }
 ]

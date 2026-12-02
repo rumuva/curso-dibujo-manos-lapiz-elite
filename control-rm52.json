@@ -296,6 +296,154 @@
           22
         ]
       }
+    },
+    "U05": {
+      "autoevaluacion": [
+        17,
+        17,
+        17,
+        17,
+        16
+      ],
+      "evaluacion_final": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          93,
+          17,
+          0,
+          0,
+          0
+        ],
+        "Actividad grupal": [
+          0,
+          76,
+          4,
+          0,
+          0
+        ],
+        "Caso profesional": [
+          0,
+          0,
+          75,
+          0,
+          0
+        ],
+        "Simulación": [
+          0,
+          0,
+          13,
+          47,
+          0
+        ],
+        "Reto": [
+          0,
+          0,
+          0,
+          45,
+          15
+        ],
+        "Refuerzo": [
+          0,
+          0,
+          0,
+          0,
+          30
+        ],
+        "Asociación de glosario": [
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "Repaso": [
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      }
+    },
+    "U06": {
+      "autoevaluacion": [
+        15,
+        15,
+        14,
+        14,
+        14
+      ],
+      "evaluacion_final": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          80,
+          10,
+          0,
+          0,
+          0
+        ],
+        "Actividad grupal": [
+          0,
+          69,
+          1,
+          0,
+          0
+        ],
+        "Caso profesional": [
+          0,
+          0,
+          65,
+          0,
+          0
+        ],
+        "Simulación": [
+          0,
+          0,
+          13,
+          37,
+          0
+        ],
+        "Reto": [
+          0,
+          0,
+          0,
+          42,
+          8
+        ],
+        "Refuerzo": [
+          0,
+          0,
+          0,
+          0,
+          28
+        ],
+        "Asociación de glosario": [
+          0,
+          0,
+          0,
+          0,
+          21
+        ],
+        "Repaso": [
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      }
     }
   }
 }

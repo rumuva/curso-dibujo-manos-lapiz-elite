@@ -38,5 +38,23 @@
     "fuente": "Recurso vectorial propio de explicación; hechos U04 contrastados en fuentes.md",
     "estado": "PRODUCIDO; revisión visual pendiente",
     "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U05",
+    "archivo": "web/assets/infografias/U05-infografia.svg",
+    "objetivo": "De la estructura a la decisión gráfica",
+    "actividad": "E025",
+    "fuente": "Recurso conceptual propio, con contraste en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U06",
+    "archivo": "web/assets/infografias/U06-infografia.svg",
+    "objetivo": "Movimiento, proyección y contacto",
+    "actividad": "E028",
+    "fuente": "Recurso conceptual propio, con contraste en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
   }
 ]

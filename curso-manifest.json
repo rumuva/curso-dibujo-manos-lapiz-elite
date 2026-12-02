@@ -417,7 +417,53 @@
         "De la estructura profunda a la superficie"
       ],
       "objetivo": "Interpretar masas musculares y trayectos tendinosos para representar volumen y tensión sin inventar relieves.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué distingue a un músculo extrínseco de la mano en este contexto?",
+          "opciones": [
+            "Su vientre se sitúa en el antebrazo",
+            "Es siempre visible por fuera de la piel",
+            "Es un pliegue palmar"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué comparación resulta rigurosa entre una disección y una mano viva?",
+          "opciones": [
+            "Copiar todos los límites expuestos sobre la piel",
+            "Relacionar capas distinguiendo lo observado de lo inferido",
+            "Atribuir cada sombra a un músculo exclusivo"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué describe una contribución de los lumbricales en II–V?",
+          "opciones": [
+            "Añadir una falange al pulgar",
+            "Mover únicamente la muñeca",
+            "Flexionar MCP y colaborar en extender interfalángicas"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Dónde se localiza la región hipotenar?",
+          "opciones": [
+            "En el borde palmar del lado del meñique",
+            "En la base palmar del pulgar",
+            "En cada falange distal"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Una línea dorsal cambia con postura y luz. ¿Qué conclusión es defendible?",
+          "opciones": [
+            "Siempre es una vena",
+            "Su identificación requiere más relaciones que una sola sombra",
+            "Demuestra activación exclusiva de un músculo"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U06",
@@ -463,7 +509,53 @@
         "Prensión y cadenas de movimiento"
       ],
       "objetivo": "Representar acciones plausibles de la mano distinguiendo movimiento articular y apariencia proyectada.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "Si cambia la vista de palma a dorso, ¿qué debe comprobarse antes de atribuirlo todo a la muñeca?",
+          "opciones": [
+            "Solo el contorno de las uñas",
+            "La participación del antebrazo y del brazo y el punto de vista",
+            "Una proporción universal de mano"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué conserva una cadena digital al flexionarse?",
+          "opciones": [
+            "El inventario de sus segmentos aunque cambie su proyección",
+            "La visibilidad completa de todos sus huesos",
+            "La misma silueta desde cualquier vista"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué permite demostrar por sí solo un mapa de contactos dibujado?",
+          "opciones": [
+            "Una fuerza exacta aplicada al objeto",
+            "Un diagnóstico funcional completo",
+            "Las relaciones de apoyo que se han observado y representado"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué revisión es prioritaria si un dedo parece atravesar un cilindro?",
+          "opciones": [
+            "Profundidad y orden de oclusión de los contornos",
+            "Añadir textura de piel",
+            "Oscurecer todo el cruce sin cambiar bordes"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué caracteriza un estudio riguroso de oposición?",
+          "opciones": [
+            "Añadir una falange para alcanzar el contacto",
+            "Seguir base del pulgar, segmentos y orientación de yemas",
+            "Forzar siempre el rango máximo del modelo"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U07",
