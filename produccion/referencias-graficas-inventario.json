@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R001",
+    "autor_obra": "Jean-Auguste-Dominique Ingres, Study of Hands, 1842",
+    "archivo": "web/assets/referentes/Ingres-2003.37.jpg",
+    "fuente": "https://www.clevelandart.org/art/2003.37",
+    "uso": "U07",
+    "licencia": "Open Access de Cleveland Museum of Art",
+    "transformacion": "JPEG optimizado de la reproducción completa",
+    "sha256": "46010346dbeec96b592160f0f9cf74b185a5fec0d95bb94bab1995609053f102",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R002",
+    "autor_obra": "George B. Bridgman, The Book of a Hundred Hands, 1920, p. impresa 42",
+    "archivo": "web/assets/referentes/Bridgman-1920-pdf045.jpg",
+    "fuente": "https://archive.org/details/TheBookOfAHundredHands",
+    "uso": "U11",
+    "licencia": "Dominio público; escaneo original de edición de 1920",
+    "transformacion": "Página completa renderizada del PDF a JPEG; marcas del escaneo conservadas",
+    "sha256": "06cbae9dd6882efc27608f897c6d4f6f3259f6dacc54472ed4af029daa657471",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R003",
+    "autor_obra": "George B. Bridgman, The Book of a Hundred Hands, 1920, hoja de estudios sin número impreso visible, p. PDF 27",
+    "archivo": "web/assets/referentes/Bridgman-1920-pdf027.jpg",
+    "fuente": "https://archive.org/details/TheBookOfAHundredHands",
+    "uso": "U12",
+    "licencia": "Dominio público; escaneo original de edición de 1920",
+    "transformacion": "Página completa renderizada del PDF a JPEG; marcas del escaneo conservadas",
+    "sha256": "4b2d669db2947d976d253da69d0cb46d38e98f72dffeb504b176f37fd2c660c9",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
+  }
+]

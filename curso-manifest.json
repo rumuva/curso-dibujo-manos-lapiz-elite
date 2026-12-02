@@ -877,7 +877,53 @@
         "Verificación con fotografía propia"
       ],
       "objetivo": "Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué conserva una ampliación uniforme de la misma fotografía?",
+          "opciones": [
+            "La posición real de una cámara que se movió",
+            "Las relaciones internas de tamaño en la imagen",
+            "Una nueva vista de la región oculta"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué debe hacerse si una caja palmar muestra caras incompatibles?",
+          "opciones": [
+            "Revisar orientación, anchura y espesor frente a la referencia",
+            "Oscurecer todas las aristas",
+            "Añadir otro dedo para equilibrar"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "En el ejemplo ideal de segmentos iguales a Z=40 y Z=80, ¿qué razón aparente resulta?",
+          "opciones": [
+            "1:1 necesariamente",
+            "1:2 cercana:lejana",
+            "2:1 cercana:lejana"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué aporta una sección auxiliar útil?",
+          "opciones": [
+            "Una regla de longitud igual para cada falange",
+            "Una comprobación de orientación y continuidad",
+            "La demostración de anatomía oculta exacta"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Al comparar dibujo del natural y fotografía, ¿qué debes verificar primero?",
+          "opciones": [
+            "Condiciones de punto de vista, postura y encuadre",
+            "Que la fotografía siempre invalide el dibujo",
+            "Que todas las puntas tengan igual anchura"
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U11",
@@ -923,7 +969,53 @@
         "Reconstrucción y contraste"
       ],
       "objetivo": "Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "Una falange parece corta en imagen y su anchura se mantiene. ¿Qué contraste conviene antes de alargarla?",
+          "opciones": [
+            "Medir solo el recorrido curvo de su borde",
+            "Comparar sus hitos, sección y oclusiones desde la misma vista",
+            "Igualar su longitud gráfica a la vista lateral"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "En un cruce, ¿qué respalda mejor la interpretación de oclusión?",
+          "opciones": [
+            "La mayor oscuridad de una de las líneas por sí sola",
+            "Que el dedo nombrado primero esté delante",
+            "Continuidad de bordes y masas contrastada con la referencia"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué diferencia una reconstrucción de una afirmación sobre lo oculto?",
+          "opciones": [
+            "La reconstrucción explicita su carácter de hipótesis y cómo contrastarla",
+            "La reconstrucción muestra necesariamente todas las articulaciones",
+            "La reconstrucción elimina la necesidad de otra vista"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si otra vista revela una implantación mal situada, ¿qué procede?",
+          "opciones": [
+            "Sustituir toda la silueta frontal por la lateral",
+            "Volver a la primera vista y revisar la unión conservando controles válidos",
+            "Mantener el error para no cambiar el acabado"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite calcular L·cos(alfa) en el caso explicado?",
+          "opciones": [
+            "La longitud física exacta de una falange en cualquier fotografía",
+            "La distancia de cámara a partir de una uña",
+            "La longitud proyectada ortográfica de un segmento con ángulo referido al plano de imagen"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U12",
@@ -969,7 +1061,53 @@
         "Secuencia de giro documentada"
       ],
       "objetivo": "Mantener identidad y estructura al estudiar una misma mano desde varias vistas.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué relación debe conservar necesariamente una serie de la misma mano con postura aproximadamente constante?",
+          "opciones": [
+            "La misma silueta en todos los encuadres",
+            "La misma separación gráfica de las puntas",
+            "Inventario estructural y continuidad compatibles, aunque cambie su proyección"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "Si una uña cambia de anchura aparente, ¿qué conclusión es más rigurosa?",
+          "opciones": [
+            "Comparar vista, orientación y postura antes de atribuir una torsión activa",
+            "Afirmar que el dedo rotó sobre sí mismo en su articulación",
+            "Afirmar que la distancia entre cámara y mano se mantuvo"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué expresa la categoría oculto en la tabla de un hito?",
+          "opciones": [
+            "Que el hito dejó de existir en esa postura",
+            "Que no puede observarse directamente desde esa vista",
+            "Que puede situarse en cualquier borde visible"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué diferencia cuatro vistas alrededor de una mano de cuatro fases de movimiento?",
+          "opciones": [
+            "Las vistas alrededor siempre son ortográficas calibradas",
+            "Las fases temporales garantizan idéntica proyección",
+            "La primera serie puede cambiar observador con postura estable; la segunda registra momentos que deben describirse"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué hace útil una quinta observación de contraste?",
+          "opciones": [
+            "Responder a una hipótesis concreta manteniendo registradas sus condiciones",
+            "Aumentar automáticamente la certeza de toda la anatomía oculta",
+            "Sustituir la silueta de las cuatro vistas iniciales"
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U13",

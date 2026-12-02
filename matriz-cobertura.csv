@@ -44,21 +44,21 @@ U09,U09-L2,Topografía palmar,O09,Integrar el pulgar y las superficies de la man
 U09,U09-L3,Planos del dorso,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,contenido-rm/U09.json,avance/unidad-9.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U09,U09-L4,Muñeca y apófisis superficiales,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,contenido-rm/U09.json,avance/unidad-9.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U09,U09-L5,Continuidad mano y antebrazo,O09,Integrar el pulgar y las superficies de la mano con la transición al antebrazo.,,,0,contenido-rm/U09.json,avance/unidad-9.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
-U10,U10-L1,Plano de imagen,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
-U10,U10-L2,Orientación de cajas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
-U10,U10-L3,Secciones elípticas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
-U10,U10-L4,Tamaño relativo y profundidad,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
-U10,U10-L5,Verificación con fotografía propia,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,,,PLANIFICADO
-U11,U11-L1,Acortamiento proyectado,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
-U11,U11-L2,Oclusión y orden de planos,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
-U11,U11-L3,Dedos hacia el observador,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
-U11,U11-L4,Puño en escorzo,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
-U11,U11-L5,Reconstrucción y contraste,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,,,PLANIFICADO
-U12,U12-L1,Sistema de vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
-U12,U12-L2,Giro de palma y dorso,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
-U12,U12-L3,Rotación de dedos,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
-U12,U12-L4,Continuidad entre vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
-U12,U12-L5,Secuencia de giro documentada,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,,,PLANIFICADO
+U10,U10-L1,Plano de imagen,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,contenido-rm/U10.json,avance/unidad-10.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U10,U10-L2,Orientación de cajas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,contenido-rm/U10.json,avance/unidad-10.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U10,U10-L3,Secciones elípticas,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,contenido-rm/U10.json,avance/unidad-10.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U10,U10-L4,Tamaño relativo y profundidad,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,contenido-rm/U10.json,avance/unidad-10.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U10,U10-L5,Verificación con fotografía propia,O10,Proyectar masas de la mano de forma coherente con el punto de vista y la distancia.,,,0,contenido-rm/U10.json,avance/unidad-10.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U11,U11-L1,Acortamiento proyectado,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,contenido-rm/U11.json,avance/unidad-11.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U11,U11-L2,Oclusión y orden de planos,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,contenido-rm/U11.json,avance/unidad-11.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U11,U11-L3,Dedos hacia el observador,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,contenido-rm/U11.json,avance/unidad-11.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U11,U11-L4,Puño en escorzo,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,contenido-rm/U11.json,avance/unidad-11.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U11,U11-L5,Reconstrucción y contraste,O11,"Resolver acortamientos de dedos y palma mediante oclusión, secciones y relaciones proyectadas.",,,0,contenido-rm/U11.json,avance/unidad-11.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U12,U12-L1,Sistema de vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,contenido-rm/U12.json,avance/unidad-12.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U12,U12-L2,Giro de palma y dorso,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,contenido-rm/U12.json,avance/unidad-12.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U12,U12-L3,Rotación de dedos,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,contenido-rm/U12.json,avance/unidad-12.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U12,U12-L4,Continuidad entre vistas,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,contenido-rm/U12.json,avance/unidad-12.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U12,U12-L5,Secuencia de giro documentada,O12,Mantener identidad y estructura al estudiar una misma mano desde varias vistas.,,,0,contenido-rm/U12.json,avance/unidad-12.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U13,U13-L1,Línea de acción,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
 U13,U13-L2,Masa y dirección,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
 U13,U13-L3,Ritmo y agrupación,O13,"Sintetizar la acción de la mano mediante dirección, ritmo y jerarquía temporal.",,,0,,,PLANIFICADO
