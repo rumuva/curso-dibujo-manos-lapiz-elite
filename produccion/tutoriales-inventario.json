@@ -885,5 +885,119 @@
         "trazado": "M61 253 Q43 155 55 42 M195 259 Q209 153 191 44"
       }
     ]
+  },
+  {
+    "id": "T025",
+    "unidad": "U04",
+    "titulo": "Piramidal · Encajar una pieza con tres caras",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A012",
+    "archivo": "avance/atlas-carpo.html#T025",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Envolvente asimétrica",
+        "indicacion": "Rodea la pieza sin seguir las irregularidades del grabado. Compara el extremo redondeado de la izquierda con el costado más estrecho de la derecha.",
+        "trazado": "M69 68 Q75 43 112 39 Q147 23 162 33 Q175 61 174 89 Q168 111 132 108 L91 104 Q66 96 69 68 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Cara del pisiforme",
+        "indicacion": "Localiza la superficie rotulada para el pisiforme. Dibuja su perímetro como un óvalo oblicuo y deja papel en el centro. Usa el estrechamiento de la derecha para ajustar su tamaño.",
+        "trazado": "M70 73 Q76 51 98 49 Q116 48 115 69 Q114 89 91 89 Q69 91 70 73 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Contraste entre caras",
+        "indicacion": "Compara el costado rotulado para el semilunar y el borde inferior relacionado con el ganchoso. Separa los planos con dos valores sin repasar toda la silueta.",
+        "trazado": "M163 43 Q173 59 174 89 M90 98 Q123 93 153 89 L167 101"
+      },
+      {
+        "paso": 4,
+        "titulo": "Traslado a la muñeca",
+        "indicacion": "Abre A005 y busca el piramidal junto al semilunar. Sitúa delante el pisiforme con una pequeña forma ovalada. Dibuja el solape interrumpiendo el borde que queda cubierto.",
+        "trazado": "M70 73 Q76 51 98 49 Q116 48 115 69 Q114 89 91 89 Q69 91 70 73 Z M117 46 L153 36 L171 81"
+      }
+    ]
+  },
+  {
+    "id": "T026",
+    "unidad": "U09",
+    "titulo": "Pisiforme · Separar una cara de su espesor",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A013",
+    "archivo": "avance/atlas-carpo.html#T026",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Contorno general",
+        "indicacion": "Empieza con un óvalo inclinado, más alto a la derecha y más ancho cerca de la base. Deja margen para revisar la envolvente.",
+        "trazado": "M43 69 Q46 45 70 40 Q96 30 104 48 Q109 64 95 83 Q78 104 61 103 Q38 98 43 69 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Óvalo de la cara articular",
+        "indicacion": "Delimita la cara rotulada para el piramidal. Compara el borde interno con la silueta exterior. Deja una franja más ancha a la izquierda donde se ve mejor el espesor.",
+        "trazado": "M64 59 Q70 44 88 41 Q105 39 105 53 Q104 73 91 86 Q77 98 66 85 Q58 75 64 59 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Valor en el costado",
+        "indicacion": "Da un valor medio a la franja entre ambos bordes. Reserva un claro para la cara que se orienta hacia el piramidal. Si el dibujo parece una moneda plana, revisa la anchura del costado.",
+        "trazado": "M47 57 Q45 77 54 93 Q63 104 80 96"
+      },
+      {
+        "paso": 4,
+        "titulo": "Referencia de superficie",
+        "indicacion": "Observa la base de tu palma por el lado del meñique con la mano relajada. Haz un encaje pequeño de la eminencia y compara su posición con A005. Usa un cambio suave de valor para traducir el volumen.",
+        "trazado": "M51 83 Q58 99 72 97 M66 52 Q72 42 86 41"
+      }
+    ]
+  },
+  {
+    "id": "T027",
+    "unidad": "U09",
+    "titulo": "Ganchoso · Leer el gancho desde dos vistas",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A015",
+    "archivo": "avance/atlas-carpo.html#T027",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja el cuerpo principal",
+        "indicacion": "En la vista izquierda, cubre mentalmente la proyección inferior derecha. Agrupa el resto en un volumen corto y alto antes de marcar las caras articulares.",
+        "trazado": "M69 68 Q73 43 98 41 Q124 41 133 65 L137 102 Q135 128 117 141 Q86 154 71 135 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Añade el gancho",
+        "indicacion": "Recupera la prolongación rotulada como hamulus en el borde inferior derecho. Observa dónde sale del cuerpo y cómo su perfil redondeado vuelve hacia él.",
+        "trazado": "M135 101 Q147 115 165 114 Q178 113 173 127 Q169 140 151 145 L135 142"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara la segunda vista",
+        "indicacion": "En la figura derecha, sitúa primero la cara señalada para el hueso grande. Después sigue el relieve que se proyecta hacia la izquierda. Compara la dirección del saliente con la de la figura anterior.",
+        "trazado": "M407 50 Q415 35 439 39 Q460 43 460 53 Q457 68 432 68 Q411 66 407 50 Z M409 105 Q391 111 369 115 Q350 118 366 137 Q381 153 396 145"
+      },
+      {
+        "paso": 4,
+        "titulo": "Integra el borde cubital",
+        "indicacion": "Abre A005 y coloca el ganchoso en la fila distal hacia el meñique. Traza las direcciones hacia las bases del cuarto y quinto metacarpianos. En tu dibujo del natural reserva la proyección ósea para el esquema interno.",
+        "trazado": "M430 65 L429 109 M429 109 L406 126 M429 109 L446 139"
+      }
+    ]
   }
 ]
