@@ -313,5 +313,141 @@
     "sha256": "d828313283ed90a0643020f9e9fe953c79e30786382f558bba3d6d572d24a44c",
     "uso": "U04 · U09",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A020",
+    "archivo": "assets/atlas/Gray213.png",
+    "titulo": "Radio y cúbito en vista anterior",
+    "vista": "Radio y cúbito en vista anterior",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray213.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      700,
+      1245
+    ],
+    "sha256": "98369184282d05c44687d6bffee4df41d61e5be37d86f6fc2f6f6b09e5ae65fe",
+    "uso": "U04 · U06",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A021",
+    "archivo": "assets/atlas/Gray214.png",
+    "titulo": "Radio y cúbito en vista posterior",
+    "vista": "Radio y cúbito en vista posterior",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray214.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      717,
+      1254
+    ],
+    "sha256": "26e15856d2db3ebc8fa2ccc383541be72ca765b4a0ce777bcf024d89b5affc79",
+    "uso": "U04 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A022",
+    "archivo": "assets/atlas/Gray421.png",
+    "titulo": "Sección transversal junto al extremo del antebrazo",
+    "vista": "Sección transversal junto al extremo del antebrazo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray421.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      550,
+      312
+    ],
+    "sha256": "6ae4e1a8b146d7305664f82118c7ec1fbc6f63aa689331a7bd16341398421e15",
+    "uso": "U05 · U10",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A023",
+    "archivo": "assets/atlas/Gray422.png",
+    "titulo": "Sección transversal a través del carpo",
+    "vista": "Sección transversal a través del carpo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray422.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      650,
+      386
+    ],
+    "sha256": "6900b08a2d90ac89cbd098544a1b3750566f4482ccb808e26b209563ba62745a",
+    "uso": "U05 · U10",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A024",
+    "archivo": "assets/atlas/Gray230.png",
+    "titulo": "Segundo metacarpiano · Base del índice",
+    "vista": "Segundo metacarpiano · Base del índice",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray230.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      350,
+      453
+    ],
+    "sha256": "baa1f83bb904c623c8f2547bb75aaeec317ed80844cdf19064dff8c955f58f5c",
+    "uso": "U04 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A025",
+    "archivo": "assets/atlas/Gray231.png",
+    "titulo": "Tercer metacarpiano · Eje del dedo medio",
+    "vista": "Tercer metacarpiano · Eje del dedo medio",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray231.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      300,
+      452
+    ],
+    "sha256": "ce9584098c93fbdf0c24f7aaf29310d6bd4bc45c0988df619cfd86ff49f4f0bb",
+    "uso": "U04 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A026",
+    "archivo": "assets/atlas/Gray337.png",
+    "titulo": "Articulaciones de un dedo · Vista palmar",
+    "vista": "Articulaciones de un dedo · Vista palmar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray337.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      235,
+      550
+    ],
+    "sha256": "99d4f19ba7b547c610d9ab8f870359ea0e09d1f201e24b0c253e21bad5551565",
+    "uso": "U06 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A027",
+    "archivo": "assets/atlas/Gray338.png",
+    "titulo": "Articulaciones de un dedo · Vista lateral",
+    "vista": "Articulaciones de un dedo · Vista lateral",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray338.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      283,
+      550
+    ],
+    "sha256": "49ca62e7d50da63b6352b26ec0cb21ea0625680146299099aadaac950b20aa35",
+    "uso": "U06 · U14",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]

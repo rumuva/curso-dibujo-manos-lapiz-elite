@@ -10,7 +10,7 @@
   "ejercicios_objetivo": 150,
   "preguntas_redactadas": 150,
   "preguntas_objetivo": 150,
-  "laminas_de_referencia_integradas": 19,
+  "laminas_de_referencia_integradas": 27,
   "laminas_objetivo": 60,
   "tutoriales_visuales_completos": 0,
   "tutoriales_objetivo": 90,
@@ -37,5 +37,5 @@
   "proyecto_final": "Consigna y rúbrica en revisión",
   "proyectos_artisticos_redactados": 10,
   "revision_proyectos": "Diez consignas opcionales publicables. Validación independiente pendiente.",
-  "atlas_interactivo": "Diecinueve láminas anatómicas históricas, veintitrés recorridos anatómicos y tres artísticos"
+  "atlas_interactivo": "27 láminas anatómicas históricas y veintiséis recorridos interactivos"
 }
