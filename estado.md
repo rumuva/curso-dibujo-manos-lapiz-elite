@@ -8,4 +8,4 @@ Continuar por U22 Leonardo y Miguel Ángel: Lectura de fichas de museo; Leonardo
 
 Producir fuente, fichas, soluciones, cinco preguntas y explicaciones; comprobar antes de pasar a U23. No sustituir recursos realistas por iconos ni declarar completos los 90 tutoriales por tener demostraciones textuales. T001 sigue como lectura analítica con aceptación pendiente. VP001 no se integra por variaciones de pose entre etapas. Gray943 consultada no se incorpora: copia localizada insuficiente para el requisito de alta calidad.
 
-Campus parcial desde main/raíz en Pages. U01–U18 estaba verificado; U01–U21 requiere prueba tras despliegue. Los borradores Word/PDF no son los seis documentos definitivos. Las soluciones permanecen privadas. Informes anteriores conservan fecha y alcance.
+Campus parcial desde main/raíz en Pages. U01–U21 verificado en línea; se comprobó persistencia previa y bloqueo de acceso directo a U21. Resto de pruebas funcionales pendientes. Los borradores Word/PDF no son los seis documentos definitivos. Las soluciones permanecen privadas. Informes anteriores conservan fecha y alcance.

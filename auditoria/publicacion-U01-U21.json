@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-12-03T02:48:01.855771+00:00",
+  "commit_contenido": "2d8d9f8a29f4745c183a477e3d336860c7b2a394",
+  "url": "https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html",
+  "metodo": "Inspección manual en navegador tras recarga e interacción",
+  "observado": [
+    "Título U01–U21, 220 horas y advertencia de proyecto parcial",
+    "Itinerario de 21 unidades, U19 720 min, U20 660 y U21 720",
+    "Persistencia previa: U01 4/5 y 1 de 21 superadas; U02 disponible",
+    "Acceso directo a unidad-21.html muestra Unidad bloqueada y remite a U02 como primera pendiente",
+    "Volver al itinerario vuelve al índice correcto sin perder progreso"
+  ],
+  "no_comprobado": [
+    "Sin prueba de las 105 preguntas en navegador",
+    "Sin nueva prueba móvil, zoom o auditoría integral de accesibilidad",
+    "Sin comprobación exhaustiva de todos los enlaces y contenidos en navegador"
+  ],
+  "estado": "PUBLICACION_AVANCE_VERIFICADA; FUNCIONALIDAD_GLOBAL_PENDIENTE"
+}
