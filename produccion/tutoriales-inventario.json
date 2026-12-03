@@ -1151,5 +1151,157 @@
         "trazado": "M86 46 L153 222 L182 385 L140 475 L105 526"
       }
     ]
+  },
+  {
+    "id": "T032",
+    "unidad": "U12",
+    "titulo": "El antebrazo por detrás · Proporción y silueta",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A021",
+    "archivo": "avance/atlas-articulaciones.html#T032",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Sitúa codo y muñeca",
+        "indicacion": "Localiza el extremo alto del cúbito a la derecha y el extremo ancho del radio abajo a la izquierda. Marca ambos puntos en la hoja y compara su separación vertical y lateral.",
+        "trazado": "M419 49 L270 1129"
+      },
+      {
+        "paso": 2,
+        "titulo": "Sigue el eje del radio",
+        "indicacion": "Traza desde la cabeza pequeña de arriba hacia la base ancha de abajo. Observa cómo cambia el ancho del cuerpo cerca de la muñeca. Registra el giro con un contorno muy ligero.",
+        "trazado": "M284 186 Q250 362 271 631 Q267 867 271 1129 M203 1093 L373 1093"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara con el cúbito",
+        "indicacion": "Añade el eje del otro hueso. Usa guías transversales a tres alturas para detectar dónde se juntan visualmente los cuerpos y dónde se separan. Conserva el desnivel entre sus extremos.",
+        "trazado": "M422 46 Q392 338 398 629 Q403 878 414 1098 M248 209 L451 209 M222 613 L441 613 M210 1090 L459 1090"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el contorno vivo",
+        "indicacion": "Dibuja tu antebrazo con el dorso de la mano visible. En el boceto del natural marca solo el contorno y una transición de valor cerca de la muñeca. Compáralo con el encaje óseo y aclara dónde el músculo modifica el perfil.",
+        "trazado": "M219 819 Q227 1002 205 1140 M446 808 Q460 1010 437 1110"
+      }
+    ]
+  },
+  {
+    "id": "T033",
+    "unidad": "U08",
+    "titulo": "Segundo metacarpiano · El recorrido hacia el índice",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A024",
+    "archivo": "avance/atlas-articulaciones.html#T033",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra cabeza y base",
+        "indicacion": "En la vista izquierda, marca la cabeza redondeada en la parte alta y la base irregular en la parte baja. Colócalas en tu hoja antes de construir el cuerpo intermedio.",
+        "trazado": "M30 48 Q74 1 124 50 M21 374 Q57 399 116 375"
+      },
+      {
+        "paso": 2,
+        "titulo": "Encaja el estrechamiento",
+        "indicacion": "Une ambos extremos con un eje. Señala la parte estrecha del cuerpo y contrástala con los dos extremos. Mantén el giro suave que ves en el perfil.",
+        "trazado": "M80 49 Q37 179 56 239 L68 369 M34 218 L79 218"
+      },
+      {
+        "paso": 3,
+        "titulo": "Contrasta la segunda vista",
+        "indicacion": "En la vista derecha repite las tres medidas de anchura. Compara la silueta de la base y señala las caras pequeñas que se orientan hacia los huesos vecinos. Trabaja primero los planos grandes.",
+        "trazado": "M198 50 L268 50 M224 219 L274 219 M195 356 L288 356 M204 355 Q245 365 266 390"
+      },
+      {
+        "paso": 4,
+        "titulo": "Enlaza con el índice",
+        "indicacion": "Abre la vista dorsal del atlas A002. Sigue el eje desde la base del índice hasta su nudillo. Añade la primera falange a continuación y comprueba que el nudillo queda entre ambos volúmenes.",
+        "trazado": "M66 372 Q47 226 80 54 M42 62 Q79 72 117 64"
+      }
+    ]
+  },
+  {
+    "id": "T034",
+    "unidad": "U08",
+    "titulo": "Tercer metacarpiano · Dar dirección al dedo medio",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A025",
+    "archivo": "avance/atlas-articulaciones.html#T034",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja los extremos",
+        "indicacion": "Observa la cabeza redondeada arriba y la base más irregular abajo. En la vista izquierda marca sus centros y une ambos con una línea fina.",
+        "trazado": "M103 44 L86 359"
+      },
+      {
+        "paso": 2,
+        "titulo": "Construye el cuerpo",
+        "indicacion": "Dibuja las dos caras largas sin engrosarlas por igual. Compara el ancho en el centro y cerca de la base. Reserva el detalle de las superficies articulares para el final.",
+        "trazado": "M57 83 Q55 202 57 295 M111 88 Q87 192 102 295 M58 202 L94 202"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara la base desde otro ángulo",
+        "indicacion": "En la vista derecha delimita las dos pequeñas superficies inferiores indicadas en la lámina. Ubícalas dentro de un bloque de base común y observa cuánto cambia la silueta con respecto a la figura izquierda.",
+        "trazado": "M190 343 Q217 319 224 347 Q224 365 205 375 Q195 365 190 343 Z M226 352 Q228 321 251 323 Q265 339 255 364 L236 371 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Usa un eje central en el dorso",
+        "indicacion": "Esboza el dorso de tu mano. Sitúa primero el dedo medio y continúa hacia la muñeca, pasando por el nudillo. Si el eje sale por un costado de la palma, vuelve a medirlo desde el centro del nudillo y la base de la mano.",
+        "trazado": "M102 39 Q77 199 84 357"
+      }
+    ]
+  },
+  {
+    "id": "T035",
+    "unidad": "U08",
+    "titulo": "Vista palmar · Tres articulaciones y sus intervalos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A026",
+    "archivo": "avance/atlas-articulaciones.html#T035",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza el inicio del dedo",
+        "indicacion": "Marca el encuentro entre el metacarpiano de arriba y la primera falange. Observa la banda transversal cercana y colócala como referencia de anchura en tu esquema.",
+        "trazado": "M111 75 L195 75 M147 120 L160 121"
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide la falange proximal",
+        "indicacion": "Traza el recorrido desde el nudillo hasta la primera articulación entre falanges. Compara la anchura del cuerpo con el ensanchamiento cerca del final.",
+        "trazado": "M153 124 L153 299 M129 215 L176 215 M121 298 L183 298"
+      },
+      {
+        "paso": 3,
+        "titulo": "Distingue los tramos cortos",
+        "indicacion": "Marca la segunda articulación entre falanges y el extremo distal. Compara estos segmentos con el primero. Copia el estrechamiento gradual en lugar de repetir tres cilindros iguales.",
+        "trazado": "M153 299 L154 442 L155 537 M127 443 L179 443"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con la piel",
+        "indicacion": "Dibuja un dedo propio por la cara palmar. Marca las articulaciones en vegetal y desplaza la hoja para compararlas con los pliegues que realmente observas. Confirma la relación con una pequeña vista lateral.",
+        "trazado": "M122 120 L190 120 M121 301 L185 301 M127 442 L181 442"
+      }
+    ]
   }
 ]
