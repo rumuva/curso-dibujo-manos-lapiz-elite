@@ -657,5 +657,119 @@
         "trazado": "M9 199 L74 212 L108 228 M151 221 L198 220"
       }
     ]
+  },
+  {
+    "id": "T019",
+    "unidad": "U04",
+    "titulo": "Semilunar · Una cuña curva con espesor",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A017",
+    "archivo": "avance/atlas-carpo.html#T019",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "La envolvente",
+        "indicacion": "Trabaja primero con la vista derecha. Traza el arco superior y los dos extremos inferiores. Usa tres marcas antes de cerrar el contorno.",
+        "trazado": "M254 111 Q248 74 280 51 Q315 30 339 43 Q371 57 364 98 L361 124 M254 111 L265 124"
+      },
+      {
+        "paso": 2,
+        "titulo": "La concavidad",
+        "indicacion": "Une los extremos inferiores con un arco que entre hacia el centro de la figura. Compara cuánto sube con respecto al arco superior. Mantén un grosor visible entre los dos.",
+        "trazado": "M265 124 Q307 85 361 124"
+      },
+      {
+        "paso": 3,
+        "titulo": "La segunda vista",
+        "indicacion": "Pasa a la figura izquierda. Sitúa la cara rotulada para el piramidal y señala qué parte queda por debajo de ella. Mantén visible el costado derecho que aporta espesor.",
+        "trazado": "M74 49 Q99 31 116 47 Q133 63 120 79 Q98 88 76 81 Q67 65 74 49 Z M68 104 Q100 73 145 109"
+      },
+      {
+        "paso": 4,
+        "titulo": "La pieza en la muñeca",
+        "indicacion": "Cierra la guía y abre la vista de conjunto A005. Localiza el semilunar debajo del radio, entre el escafoides y el piramidal. Esboza una cuña curva dentro del arco proximal. Si parece una media luna plana, devuelve anchura al plano que mira hacia ti.",
+        "trazado": "M254 110 Q249 70 282 49 Q319 29 344 47 Q375 68 361 124 Q311 87 265 124 Z"
+      }
+    ]
+  },
+  {
+    "id": "T020",
+    "unidad": "U04",
+    "titulo": "Trapezoide · Comparar dos bloques irregulares",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A018",
+    "archivo": "avance/atlas-carpo.html#T020",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos envolventes",
+        "indicacion": "Rodea cada vista con un contorno muy ligero. Compara su altura y anchura en esta reproducción. Anota qué vista se ensancha lateralmente y cuál se aproxima a una forma vertical.",
+        "trazado": "M16 125 Q35 92 76 64 Q96 47 139 89 L132 149 Q93 137 29 146 Z M198 93 Q218 85 256 64 Q287 39 301 101 Q322 144 290 167 Q264 178 234 138 L205 130 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Una cara hacia el carpo",
+        "indicacion": "En la vista izquierda, localiza la superficie rotulada para el escafoides. Cópiala como un plano con borde curvo. Añade el cambio de valor en el encuentro con la cara situada por debajo.",
+        "trazado": "M77 67 Q90 46 109 67 Q134 85 139 94 Q118 111 86 103 Q68 97 77 67 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "La base del índice",
+        "indicacion": "En la vista derecha, busca la cara señalada para el segundo metacarpiano. Compara su inclinación con la del plano vecino que mira hacia el trapecio.",
+        "trazado": "M204 126 Q223 103 252 96 Q274 90 284 105 Q287 121 275 142 Q241 135 204 126 Z M221 77 Q245 69 268 58 Q280 63 288 88"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el encaje",
+        "indicacion": "En la vista de conjunto A002, sigue el índice desde el nudillo hasta su base. Coloca allí el pequeño bloque en otro boceto y compara su dirección con la base del primer metacarpiano. Conserva dos ejes distintos.",
+        "trazado": "M213 130 Q246 101 282 105 M225 78 Q254 68 270 59"
+      }
+    ]
+  },
+  {
+    "id": "T021",
+    "unidad": "U04",
+    "titulo": "Hueso grande · Un volumen continuo",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A019",
+    "archivo": "avance/atlas-carpo.html#T021",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos partes de una pieza",
+        "indicacion": "En la vista izquierda, encaja la cabeza redondeada y la base más ancha. Dibuja la primera con un arco y la segunda con una forma baja e irregular. Conserva el estrechamiento entre ellas.",
+        "trazado": "M119 46 Q119 13 153 9 Q186 7 197 39 M112 98 Q130 82 166 82 Q196 70 211 105 L221 132 Q188 151 126 141 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "El cambio de anchura",
+        "indicacion": "Traza dos líneas cortas para comparar el ancho de la cabeza y el de la zona estrecha que la une al cuerpo. Quita después las líneas y conserva la diferencia en la silueta.",
+        "trazado": "M122 37 L190 37 M132 71 L185 71"
+      },
+      {
+        "paso": 3,
+        "titulo": "La vista de la derecha",
+        "indicacion": "Señala la zona rotulada para el semilunar y sigue el contorno exterior hasta la base. Distingue la parte lisa de la superficie rugosa. Usa una mancha clara y otra media.",
+        "trazado": "M376 62 Q396 33 424 40 Q447 43 454 57 M453 60 Q451 77 458 90 Q475 104 463 146 L452 178 Q436 168 396 175 L356 171"
+      },
+      {
+        "paso": 4,
+        "titulo": "Del carpo al dedo medio",
+        "indicacion": "Abre A005 y busca el hueso grande en la zona central de la fila distal. Traza en una hoja el recorrido hacia el tercer metacarpiano. Si tu cabeza redondeada parece una pieza separada, difumina la transición con un gris continuo.",
+        "trazado": "M161 22 L157 72 L169 113 L175 145"
+      }
+    ]
   }
 ]
