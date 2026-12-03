@@ -2257,7 +2257,53 @@
         "Prueba de interpretación"
       ],
       "objetivo": "Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué permite aislar el efecto del contexto?",
+          "opciones": [
+            "Cambiar también la inclinación",
+            "Mantener la pose y variar el fondo",
+            "Comparar dos manos de distinta escala"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Dos lectores discrepan sobre la intención. ¿Qué se registra primero?",
+          "opciones": [
+            "El indicio visible compartido",
+            "La interpretación más popular como ley",
+            "La intención que atribuye el docente"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Cómo comprobar que la espera se lee en una cubierta pequeña?",
+          "opciones": [
+            "Ampliar el original",
+            "Oscurecer todas las uñas",
+            "Probar al tamaño de salida"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué favorece la continuidad de la llave?",
+          "opciones": [
+            "Rotar el soporte sin pista",
+            "Cambiar la forma de los dientes",
+            "Conservar una muesca reconocible"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué debe preceder al título en una prueba abierta?",
+          "opciones": [
+            "Una lista de emociones esperadas",
+            "Una descripción libre",
+            "La explicación del autor"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U26",
@@ -2303,7 +2349,53 @@
         "Variantes de composición"
       ],
       "objetivo": "Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué resuelve un roce involuntario con el marco?",
+          "opciones": [
+            "Alargar el dedo",
+            "Añadir detalle a la uña",
+            "Desplazar el visor y revisar el margen"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "Si el asa atrae antes que la pinza, ¿qué prueba conviene?",
+          "opciones": [
+            "Acentuar todos los bordes",
+            "Bajar el contraste del asa",
+            "Duplicar el negro del asa"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué cambio exige volver a dibujar los apoyos?",
+          "opciones": [
+            "Girar el sobre entre las manos",
+            "Cambiar la tipografía exterior",
+            "Ampliar el margen de impresión"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué revela mejor un hueco perdido?",
+          "opciones": [
+            "Comparar las siluetas del espacio negativo",
+            "Contar los pliegues",
+            "Difuminar el fondo"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué sustenta la selección entre seis miniaturas?",
+          "opciones": [
+            "Tiempo invertido en cada una",
+            "Elegir siempre la más oscura",
+            "Criterios comunes aplicados a las seis"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U27",
@@ -2349,7 +2441,53 @@
         "Declaración de intención"
       ],
       "objetivo": "Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué borde recuperarías primero en una pinza confusa?",
+          "opciones": [
+            "El solape que aclara el contacto",
+            "Toda la silueta por igual",
+            "El límite exterior del fondo"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Para qué sirve limitar el número de trazos?",
+          "opciones": [
+            "Evitar observar el modelo",
+            "Garantizar una anatomía exacta",
+            "Hacer visibles las prioridades"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué permite comparar la dirección de la trama?",
+          "opciones": [
+            "Cambiar también el gesto",
+            "Igualar encaje y rango tonal",
+            "Usar otro recorte en cada prueba"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué vuelve legible una ruptura puntual?",
+          "opciones": [
+            "Ausencia de relaciones entre hojas",
+            "Una regla reconocible en el resto",
+            "Repetir el mismo acento en todas"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué apoya una declaración sobre tensión?",
+          "opciones": [
+            "Localizar el negro junto al pliegue tenso",
+            "Afirmar que todos sentirán lo mismo",
+            "Enumerar marcas de lápices"
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U28",
@@ -2395,7 +2533,53 @@
         "Propuesta de proyecto final"
       ],
       "objetivo": "Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué pregunta cabe en una prueba de dos dibujos?",
+          "opciones": [
+            "¿Qué expresa toda mano humana?",
+            "¿Cómo cambia la lectura al abrir la pinza?",
+            "¿Cuál es el estilo definitivo?"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite recuperar un referente?",
+          "opciones": [
+            "Identificador y localización de origen",
+            "Solo una valoración estética",
+            "El nombre de una carpeta vacía"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué aporta una prueba descartada bien anotada?",
+          "opciones": [
+            "Demuestra que la solución es universal",
+            "Sustituye la pieza final",
+            "Permite reconstruir por qué se cambió"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Cómo resolver un empate para catálogo?",
+          "opciones": [
+            "Cambiar la escala de puntuación tras ver el favorito",
+            "Sumar puntos por antigüedad",
+            "Repetir la comparación al tamaño impreso"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué hace viable la propuesta si falta el modelo?",
+          "opciones": [
+            "Inventar la zona oculta",
+            "Prever una referencia propia alternativa",
+            "Eliminar toda comprobación"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U29",
@@ -2441,7 +2625,53 @@
         "Edición y presentación de la colección"
       ],
       "objetivo": "Producir una colección original coherente que integre anatomía, técnica e intención artística.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué combinación favorece una serie legible?",
+          "opciones": [
+            "Tres calcos sin diferencias",
+            "Tres cambios simultáneos sin relación",
+            "Formato estable e intervalo variable"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué hacer si el modelo retoma otra apertura?",
+          "opciones": [
+            "Promediar ambas siluetas automáticamente",
+            "Registrar la variante antes de combinar datos",
+            "Forzar la postura hasta terminar"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué revisar antes de acabar una uña?",
+          "opciones": [
+            "La dirección general de la palma",
+            "El título de la ficha",
+            "El brillo del marco"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué permite juzgar una desviación tonal?",
+          "opciones": [
+            "Comparar las hojas bajo una luz común",
+            "Fotografiarlas con filtros diferentes",
+            "Mirar solo la última"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué ancho ocupan tres hojas de 21 cm con huecos de 4 y 8 cm?",
+          "opciones": [
+            "67 cm",
+            "84 cm",
+            "75 cm"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U30",
@@ -2487,7 +2717,53 @@
         "Evaluación final y recuperación"
       ],
       "objetivo": "Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué prueba conviene conservar si falta espacio?",
+          "opciones": [
+            "La que explica una revisión decisiva",
+            "Dos copias idénticas del acabado",
+            "Una página ornamental sin función"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué protege la comparación de grises?",
+          "opciones": [
+            "Aplicar contraste automático irreversible",
+            "Recortar todos los márgenes antes de revisar",
+            "Conservar la toma original con escala"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué delimita una conclusión sobre legibilidad?",
+          "opciones": [
+            "Suponer que se cumple en cualquier formato",
+            "Precisar el tamaño al que se observó",
+            "Omitir la versión fallida"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Cómo responder a una lectura inversa plausible?",
+          "opciones": [
+            "Negar que pueda haber otra lectura",
+            "Mostrar ambos órdenes y explicar el elegido",
+            "Repetir solo el título"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué hace comparable una recuperación?",
+          "opciones": [
+            "Repetir la prueba en condiciones equivalentes",
+            "Variar tamaño y luz sin registro",
+            "Sustituir la evidencia por una promesa"
+          ],
+          "correcta": 0
+        }
+      ]
     }
   ]
 }

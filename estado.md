@@ -1,10 +1,8 @@
-# Estado — 03/12/2026
+## Revisión U01–U30 · 3 de diciembre de 2026
 
-PARCIAL EN PRODUCCIÓN. Fuentes U01–U24: 245 horas previstas de 300; 120 ejercicios principales y 120 preguntas. Objetivo intacto: 30 unidades. Los controles originales estructurales pasan; aceptación independiente y pilotaje pendientes.
+Las 30 unidades cubren 300 horas previstas, 150 ejercicios principales, 90 tareas integradas, 30 demostraciones textuales, 150 preguntas y 30 infografías conceptuales. Las soluciones de taller quedan fuera del campus. El cuestionario formativo se corrige localmente con un umbral de 4 sobre 5. Los tiempos aún requieren pilotaje.
 
-## Continuidad
+[Campus](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Proyecto final y portfolio](avance/Proyecto_final.html) · [Glosario](avance/Glosario.html) · [Fuentes](fuentes.md)
 
-Continuar por U25 Simbolismo y expresión: Gesto y contexto; Convención cultural; Ambigüedad y lectura; Secuencias narrativas; Prueba de interpretación. Seguir plan-rm45.json y control-rm52.json sin modificar los auditores originales. Faltan seis unidades y la producción visual, proyectos y documentos finales. Las fuentes U22–U24 y fichas de museo se conservan; no atribuir secuencia cierta a los motivos de Miguel Ángel ni composición química segura al blanco de Rembrandt. T001 sigue pendiente de aceptación, VP001 rechazado.
+Quedan pendientes el atlas completo, 56 láminas adicionales a las cuatro referencias históricas, 89 tutoriales adicionales y la validación del primero, diez proyectos artísticos independientes, edición definitiva y auditoría integral. La colección de tres originales se realiza como proyecto final del alumnado. Las ocho referencias artísticas y las infografías conceptuales se contabilizan aparte.
 
-
-Campus parcial desde main/raíz en Pages. U01–U24 verificado en línea: título, datos e itinerario, persistencia previa y bloqueo de acceso directo a U24. Resto de pruebas funcionales pendientes. Los borradores Word/PDF no son los seis documentos definitivos. Las soluciones permanecen privadas. Informes anteriores conservan fecha y alcance.

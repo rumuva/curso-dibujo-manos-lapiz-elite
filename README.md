@@ -4,16 +4,11 @@
 
 Docente: Rubén Muñoz Valadés. Objetivo: 300 horas y 30 unidades, nivel avanzado orientado a Bellas Artes. Formación propia sin equivalencia universitaria oficial.
 
-## Avance producido U01–U24
+## Revisión U01–U30 · 3 de diciembre de 2026
 
-24 fuentes de unidad: 245 horas previstas, 120 ejercicios principales con soluciones privadas, 72 tareas integradas, 24 demostraciones resueltas y 120 preguntas. No son unidades finales aceptadas: revisión independiente y pilotaje pendientes.
+Las 30 unidades cubren 300 horas previstas, 150 ejercicios principales, 90 tareas integradas, 30 demostraciones textuales, 150 preguntas y 30 infografías conceptuales. Las soluciones de taller quedan fuera del campus. El cuestionario formativo se corrige localmente con un umbral de 4 sobre 5. Los tiempos aún requieren pilotaje.
 
-Cuatro láminas anatómicas históricas de referencia, ocho referencias gráficas naturalistas y veinticuatro infografías conceptuales propias. Las referencias artísticas y los mapas no sustituyen las láminas anatómicas restantes. T001: lectura analítica secuencial de Ingres con cuatro pasos, producida y revisada internamente; aceptación independiente pendiente. No es una demostración manuscrita del proceso del artista. VP001 sigue rechazado para integración.
+[Campus](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Proyecto final y portfolio](avance/Proyecto_final.html) · [Glosario](avance/Glosario.html) · [Fuentes](fuentes.md)
 
-Campus parcial generado con las plantillas oficiales y progresión local. Ampliación U01–U24 verificada en línea; evidencia auditoria/publicacion-U01-U24.json. Las soluciones docentes permanecen fuera del campus público; claves formativas y progreso cliente son inspeccionables, no un sistema seguro de exámenes.
+Quedan pendientes el atlas completo, 56 láminas adicionales a las cuatro referencias históricas, 89 tutoriales adicionales y la validación del primero, diez proyectos artísticos independientes, edición definitiva y auditoría integral. La colección de tres originales se realiza como proyecto final del alumnado. Las ocho referencias artísticas y las infografías conceptuales se contabilizan aparte.
 
-[Campus de avance](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Auditoría](auditoria/informe.md) · [Fuentes](fuentes.md) · [Estado](estado.md)
-
-## Pendiente
-
-U25–U30 (55 horas), atlas completo y 56 láminas adicionales, 89 tutoriales adicionales y validación de T001 y del conjunto, 30 ejercicios y 30 preguntas más, 6 infografías, 10 proyectos artísticos, proyecto final, portfolio, glosario final, seis documentos definitivos y ZIP final. Auditoría pedagógica, anatómica, visual y funcional integral pendiente.

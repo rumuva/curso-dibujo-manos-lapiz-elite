@@ -236,5 +236,53 @@
     "fuente": "Elaboración propia; H01–H08 en fuentes.md",
     "estado": "PRODUCIDO; revisión independiente pendiente",
     "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U25",
+    "archivo": "web/assets/infografias/U25-infografia.svg",
+    "objetivo": "Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",
+    "actividad": "Pose fija / Entorno variable / Lectura libre / Título posterior / Contraste",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
+  },
+  {
+    "unidad": "U26",
+    "archivo": "web/assets/infografias/U26-infografia.svg",
+    "objetivo": "Organizar manos, vacío y dirección para construir una imagen con jerarquía argumentada.",
+    "actividad": "Recorte / Tres valores / Ejes de entrada / Vacíos / Selección",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
+  },
+  {
+    "unidad": "U27",
+    "archivo": "web/assets/infografias/U27-infografia.svg",
+    "objetivo": "Desarrollar una estrategia gráfica propia a través de variaciones deliberadas y evaluación crítica.",
+    "actividad": "Perfil y luz / Doce trazos / Tramas / Acento único / Cartela",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
+  },
+  {
+    "unidad": "U28",
+    "archivo": "web/assets/infografias/U28-infografia.svg",
+    "objetivo": "Formular una pregunta de investigación y un protocolo de referentes y experimentación para la colección.",
+    "actividad": "Pregunta / Referente / Antes y después / Descarte / Propuesta",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
+  },
+  {
+    "unidad": "U29",
+    "archivo": "web/assets/infografias/U29-infografia.svg",
+    "objetivo": "Producir una colección original coherente que integre anatomía, técnica e intención artística.",
+    "actividad": "Nueve bocetos / Tres anclajes / Hoja final / Grises comunes / Orden de sala",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
+  },
+  {
+    "unidad": "U30",
+    "archivo": "web/assets/infografias/U30-infografia.svg",
+    "objetivo": "Presentar un portfolio y defender decisiones mediante evidencias de proceso y evaluación argumentada.",
+    "actividad": "Ocho páginas / Toma frontal / Dos evidencias / Cuatro minutos / Nueva prueba",
+    "fuente": "Diseño propio",
+    "estado": "PRODUCIDO · revisión independiente pendiente"
   }
 ]
