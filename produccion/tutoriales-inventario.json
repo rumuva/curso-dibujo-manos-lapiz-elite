@@ -999,5 +999,157 @@
         "trazado": "M430 65 L429 109 M429 109 L406 126 M429 109 L446 139"
       }
     ]
+  },
+  {
+    "id": "T028",
+    "unidad": "U12",
+    "titulo": "Del eje del antebrazo al giro de la mano",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A020",
+    "archivo": "avance/atlas-articulaciones.html#T028",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Identifica los dos extremos",
+        "indicacion": "En esta vista anterior el cúbito está a la izquierda y el radio a la derecha. Marca sus extremos del lado del codo y de la muñeca. Compara cuál se ensancha en cada extremo.",
+        "trazado": "M208 109 L249 1128 M405 215 L420 1150"
+      },
+      {
+        "paso": 2,
+        "titulo": "Construye una envolvente flexible",
+        "indicacion": "Marca el ancho conjunto arriba, a media altura y junto a la muñeca. Traza una envolvente sobre las tres mediciones teniendo en cuenta que el grabado muestra los huesos sin la silueta de la piel.",
+        "trazado": "M149 219 L444 219 M212 609 L463 609 M203 1111 L475 1111"
+      },
+      {
+        "paso": 3,
+        "titulo": "Relaciona ambos ejes",
+        "indicacion": "Sigue el eje del radio desde el extremo más estrecho, del lado del codo, hasta su extremo ancho, del lado de la muñeca. Compáralo con la dirección más continua del cúbito en esta vista.",
+        "trazado": "M400 215 Q381 390 418 605 Q435 825 410 960 L426 1148 M209 119 Q257 387 264 607 Q252 861 229 1115"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el giro del natural",
+        "indicacion": "Apoya el codo y dibuja tu antebrazo primero con la palma hacia arriba. Gira la mano cómodamente y repite desde el mismo punto de vista. Marca el eje de la muñeca en ambas poses y compara qué borde gana anchura. Si la mano parece torcida sobre un antebrazo idéntico, revisa el contorno completo.",
+        "trazado": "M204 1111 L474 1151"
+      }
+    ]
+  },
+  {
+    "id": "T029",
+    "unidad": "U10",
+    "titulo": "Antes de la muñeca · Dos formas dentro de un óvalo",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A022",
+    "archivo": "avance/atlas-articulaciones.html#T029",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Envolvente de la sección",
+        "indicacion": "Rodea el contorno general con un óvalo irregular. Compara el lado izquierdo, más alto en este dibujo, con el borde derecho donde la curva se cierra.",
+        "trazado": "M147 139 Q173 77 259 76 Q361 64 401 120 Q433 175 394 217 Q355 258 238 251 Q150 252 144 179 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Bloque óseo mayor",
+        "indicacion": "Delimita el área ósea más grande del centro izquierdo. Dibuja sus cambios de dirección con cuatro marcas y redondea solo las esquinas que lo requieren.",
+        "trazado": "M172 116 Q218 141 286 148 L290 206 Q266 210 214 224 Q176 210 165 174 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Segundo volumen",
+        "indicacion": "En el lado derecho dibuja la segunda pieza ósea. Conserva la separación entre las dos, incluidos los tejidos que las rodean. Compara su tamaño con el del primer bloque.",
+        "trazado": "M317 175 Q351 146 389 158 Q407 174 389 200 Q360 231 328 227 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Lleva la sección al encaje",
+        "indicacion": "Dibuja una muñeca en tres cuartos. Coloca el óvalo transversal como guía temporal y úsalo para orientar las caras iluminada y en sombra. Borra la línea auxiliar y mantén la asimetría del contorno.",
+        "trazado": "M154 148 Q261 219 406 172"
+      }
+    ]
+  },
+  {
+    "id": "T030",
+    "unidad": "U10",
+    "titulo": "En el carpo · Pasar de la sección al volumen",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A023",
+    "archivo": "avance/atlas-articulaciones.html#T030",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Mide ancho y altura",
+        "indicacion": "Marca el ancho de la sección y su altura en el centro. Dibuja un contorno que se ensanche hacia ambos lados y compara cuánto espacio ocupa cada masa respecto al eje central.",
+        "trazado": "M140 183 L492 183 M311 92 L311 311"
+      },
+      {
+        "paso": 2,
+        "titulo": "Agrupa la masa ósea",
+        "indicacion": "Sigue los grandes volúmenes del sector inferior. En una hoja de encaje simplifícalos a tres masas vecinas y conserva el cambio de dirección entre ellas.",
+        "trazado": "M197 218 Q243 185 278 204 Q309 191 334 218 Q360 197 397 221 L419 248 Q383 284 328 287 Q265 307 216 280 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Reconoce el centro de tendones",
+        "indicacion": "Rodea el grupo de pequeñas secciones claras situado sobre el sector óseo. Compara su posición con el borde exterior. Indica el grupo mediante una sola mancha en el esquema de encaje.",
+        "trazado": "M254 146 Q303 134 352 156 Q378 169 366 198 Q350 226 316 200 Q272 184 254 146 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta dos alturas",
+        "indicacion": "Vuelve a A022 y dibuja los dos cortes en perspectiva dentro de una muñeca simplificada. Mantén el mismo eje y une los bordes que cambian de dirección. Si sale un cilindro regular, revisa los anchos y coloca un plano de transición entre ambos cortes.",
+        "trazado": "M157 129 Q295 89 478 138 M161 221 Q306 292 467 230"
+      }
+    ]
+  },
+  {
+    "id": "T031",
+    "unidad": "U14",
+    "titulo": "Flexionar un dedo · Tres giros legibles",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A027",
+    "archivo": "avance/atlas-articulaciones.html#T031",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Distingue mano y dedo",
+        "indicacion": "Localiza el metacarpiano arriba. Señala la articulación donde empieza el dedo. En tu dibujo establece primero el eje de la pieza que viene desde la mano.",
+        "trazado": "M89 46 L153 220"
+      },
+      {
+        "paso": 2,
+        "titulo": "Traza la primera falange",
+        "indicacion": "Desde el nudillo sigue la falange proximal hasta la articulación siguiente. Observa el cambio de pendiente respecto al eje anterior y dibújalo con un tramo recto provisional.",
+        "trazado": "M153 222 L182 385"
+      },
+      {
+        "paso": 3,
+        "titulo": "Añade las dos falanges cortas",
+        "indicacion": "Marca las direcciones de la falange media y la distal. Compara el giro del último tramo con el anterior. Comprueba también dónde termina el volumen antes de perfilar la punta.",
+        "trazado": "M182 385 L140 475 L105 526"
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite con tu mano",
+        "indicacion": "Dibuja tu dedo de lado primero relajado y después algo flexionado sin forzar. Marca las tres articulaciones sobre papel vegetal. Si la flexión queda como una sola curva, recupera los tramos entre las marcas y suaviza después el contorno.",
+        "trazado": "M86 46 L153 222 L182 385 L140 475 L105 526"
+      }
+    ]
   }
 ]
