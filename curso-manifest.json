@@ -1705,7 +1705,53 @@
         "Textura selectiva"
       ],
       "objetivo": "Representar piel mediante valores y bordes subordinando textura a forma e iluminación.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿A qué equivale un plano de trabajo en el dibujo de piel?",
+          "opciones": [
+            "A una capa anatómica expuesta",
+            "A una simplificación de orientación superficial",
+            "A un espesor histológico medido con un gris fijo"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite afirmar un pliegue basal de dedo por sí solo?",
+          "opciones": [
+            "La posición exacta del centro articular en cualquier persona",
+            "Una observación de superficie que debe contrastarse con la cadena estructural",
+            "La profesión habitual del modelo"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Una textura se empasta al reducir. ¿Qué conviene?",
+          "opciones": [
+            "Agrandar todos los puntos sin comparar",
+            "Añadir más presión al dibujo original",
+            "Revisar distribución y contraste en la escala de salida"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué debe hacerse si una imagen no permite comprobar poros?",
+          "opciones": [
+            "Limitar el objetivo o buscar otra referencia identificada",
+            "Inventarlos y presentarlos como detalle observado",
+            "Afirmar que ampliar crea nueva información anatómica"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué distingue textura de piel y grano del papel?",
+          "opciones": [
+            "Que todo punto oscuro pertenece a la piel",
+            "El nombre comercial del lápiz por sí solo",
+            "Contraste de referencia, muestras y condiciones de lectura"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U20",
@@ -1751,7 +1797,53 @@
         "Series comparativas sin estereotipos"
       ],
       "objetivo": "Dibujar variaciones individuales de manos a partir de observación respetuosa y documentada.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué permite medir una relación de dedo y palma en una fotografía sin escala?",
+          "opciones": [
+            "Una proporción aparente bajo esa proyección",
+            "La longitud física exacta en cualquier postura",
+            "La ocupación habitual de la persona"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué conclusión permite una arruga aislada?",
+          "opciones": [
+            "Una edad exacta y una causa personal segura",
+            "Una descripción de superficie que necesita contexto y límites",
+            "Que todas las personas del mismo grupo comparten ese rasgo"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Cómo se traduce apariencia cutánea a grafito?",
+          "opciones": [
+            "Con un gris fijo por categoría humana",
+            "Con sombras siempre negras y brillos siempre idénticos",
+            "Con relaciones internas y condiciones de referencia identificadas"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué hace coherente una serie sin homogeneizarla?",
+          "opciones": [
+            "Criterios comunes de evidencia y presentación con diferencias contrastadas",
+            "Corregir toda mano hacia un promedio memorizado",
+            "Asignar una biografía a cada textura"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si solo hay una persona disponible, ¿qué debe declararse?",
+          "opciones": [
+            "Que dos vistas representan la diversidad de toda una población",
+            "Que se comparan vistas o condiciones de esa mano, con alcance limitado",
+            "Que la segunda vista es una nueva persona para completar la tarea"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U21",
@@ -1797,7 +1889,53 @@
         "Edición del detalle"
       ],
       "objetivo": "Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué aporta ampliar una imagen sin nuevos datos?",
+          "opciones": [
+            "Más información anatómica siempre",
+            "Mayor tamaño de visualización, con el mismo límite de información original",
+            "Una medición exacta del relieve de piel"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué debe construirse antes de añadir estrías a una uña?",
+          "opciones": [
+            "Un aro negro idéntico alrededor de todas",
+            "Una matriz dibujada como parche superficial",
+            "Orientación de placa, falange distal y relación con yema"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué tratamiento recibe una lúnula no distinguible?",
+          "opciones": [
+            "No se impone una media luna blanca por hábito",
+            "Se dibuja idéntica en todos los dedos para probar anatomía",
+            "Se interpreta automáticamente como enfermedad"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Si una fotografía aclara una sombra por reflejo de grafito, ¿qué conviene?",
+          "opciones": [
+            "Oscurecer siempre el original inmediatamente",
+            "Comprobar captura y posición y distinguir obra de reproducción",
+            "Añadir una luz nueva al modelo para justificar la imagen"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué justifica detener el acabado?",
+          "opciones": [
+            "Haber rellenado todo el papel con marcas",
+            "Que la etiqueta de hiperrealismo garantice exactitud clínica",
+            "Criterios observables, función de las intervenciones y límites de referencia y soporte"
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U22",

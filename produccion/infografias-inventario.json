@@ -170,5 +170,38 @@
     "fuente": "Elaboración propia; L01–L06 en fuentes.md",
     "estado": "PRODUCIDO; revisión independiente pendiente",
     "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U19",
+    "archivo": "web/assets/infografias/U19-infografia.svg",
+    "objetivo": "Piel y materialidad",
+    "actividad": "E091",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Separar evidencia, representación y límites antes de extender detalle",
+    "fuente": "Elaboración propia; S01–S07 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U20",
+    "archivo": "web/assets/infografias/U20-infografia.svg",
+    "objetivo": "Diversidad y envejecimiento",
+    "actividad": "E096",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Separar evidencia, representación y límites antes de extender detalle",
+    "fuente": "Elaboración propia; S01–S07 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U21",
+    "archivo": "web/assets/infografias/U21-infografia.svg",
+    "objetivo": "Microdetalle e hiperrealismo",
+    "actividad": "E101",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Separar evidencia, representación y límites antes de extender detalle",
+    "fuente": "Elaboración propia; S01–S07 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
   }
 ]

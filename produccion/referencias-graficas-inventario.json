@@ -72,5 +72,18 @@
     "sha256": "4077d9dd3ae23173738c92c2f324d2ddff99f459b6f3526e5f2d77b4fd3558a2",
     "cuenta_como_lamina_anatomica": false,
     "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R007",
+    "autor_obra": "Horatio Greenough, Study of a Hand, 1979.20.47",
+    "archivo": "web/assets/referentes/Greenough-1979.20.47.jpg",
+    "fuente": "https://www.nga.gov/artworks/56995-study-hand",
+    "descarga": "https://api.nga.gov/iiif/06dcf297-77b8-475a-88a2-14e4652a8887/full/full/0/default.jpg?attachment_filename=study_of_a_hand_1979.20.47.jpg",
+    "uso": "U21",
+    "licencia": "Dominio público / Open Access de National Gallery of Art",
+    "transformacion": "Hoja completa optimizada, sin inversión, recorte ni cambio de contraste",
+    "sha256": "8125606af37057f7db6e045da04f22c8f2315fb7af186736359cf5dea1d10dfd",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
   }
 ]
