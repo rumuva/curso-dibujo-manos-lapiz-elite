@@ -58,5 +58,107 @@
     "sha256": "b96be69802b06fe88b90ab754cfc18b5b5506b973147be07af4365420393d503",
     "uso": "U05",
     "estado": "REFERENCIA_INTEGRADA; revisión independiente pendiente"
+  },
+  {
+    "id": "A005",
+    "archivo": "assets/atlas/Gray336.png",
+    "titulo": "Articulación de la muñeca",
+    "vista": "Articulación de la muñeca",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray336.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      550,
+      430
+    ],
+    "sha256": "496b530cb8d6f2bff9529e4ddffb83b946bcef8bf5ed88316178e94bae33b28b",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A006",
+    "archivo": "assets/atlas/Gray423.png",
+    "titulo": "Trayectos flexores en la palma",
+    "vista": "Trayectos flexores en la palma",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray423.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      516,
+      700
+    ],
+    "sha256": "40e63a19dc0cad6252692d5476e100b1e38f1714e2b56656876e1d0887c93792",
+    "uso": "U05 · U06",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A007",
+    "archivo": "assets/atlas/Gray425.png",
+    "titulo": "Aponeurosis palmar",
+    "vista": "Aponeurosis palmar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray425.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      627,
+      700
+    ],
+    "sha256": "68cb207b4592127d527a9a44dc445c6493494a0eb0f209592e2068db4b1f0573",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A008",
+    "archivo": "assets/atlas/Gray426.png",
+    "titulo": "Plano profundo de la palma",
+    "vista": "Plano profundo de la palma",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray426.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      552,
+      475
+    ],
+    "sha256": "af8f5f85bb8c213b1b7fb25f9b52a6f987abda7118f419c63991c3e3a5081bbd",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A009",
+    "archivo": "assets/atlas/Gray428.png",
+    "titulo": "Interóseos dorsales",
+    "vista": "Interóseos dorsales",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray428.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      271,
+      400
+    ],
+    "sha256": "54bfb9383aa4e9dac747c45b367f83f36700af94c8891b4fb869f45ab81375a1",
+    "uso": "U05 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A010",
+    "archivo": "assets/atlas/Gray429.png",
+    "titulo": "Interóseos palmares",
+    "vista": "Interóseos palmares",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray429.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      244,
+      400
+    ],
+    "sha256": "4877332555fffb0181243236a9e2456df3a72546869b0e915ad9832901d3b478",
+    "uso": "U05 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
