@@ -429,5 +429,233 @@
         "trazado": "M2253 344 Q2344 389 2286 500"
       }
     ]
+  },
+  {
+    "id": "T013",
+    "unidad": "U04",
+    "titulo": "Encajar el arco de la muñeca",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A005",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T013",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos tramos de antebrazo",
+        "indicacion": "Sitúa el radio a la izquierda de esta lámina y el cúbito a la derecha. Copia primero sus direcciones y deja un intervalo entre ellas.",
+        "trazado": "M210 27 L207 138 M334 27 L330 130"
+      },
+      {
+        "paso": 2,
+        "titulo": "Arco y desnivel",
+        "indicacion": "Sigue la curva articular bajo el radio. Observa dónde cambia de dirección al acercarse al disco del lado cubital. Traslada esta relación con un trazo suave.",
+        "trazado": "M148 195 Q212 151 270 155 Q306 154 353 171"
+      },
+      {
+        "paso": 3,
+        "titulo": "Masa del carpo",
+        "indicacion": "Encierra el grupo de huesos pequeños en una forma baja que se abre hacia la base de la mano. Trabaja el conjunto antes de dibujar cada pieza.",
+        "trazado": "M150 199 Q233 151 316 179 Q361 208 350 288 Q299 332 163 309 L112 269 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprobación del natural",
+        "indicacion": "En otra hoja dibuja tu muñeca quieta y después ligeramente inclinada. Usa el arco de la lámina como esquema interno y registra únicamente el contorno que ves.",
+        "trazado": "M198 115 L237 219 L250 325"
+      }
+    ]
+  },
+  {
+    "id": "T014",
+    "unidad": "U05",
+    "titulo": "Seguir las direcciones de los flexores",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A006",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T014",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Entrada por la muñeca",
+        "indicacion": "Localiza la banda transversal rotulada. Marca su anchura y oriéntala con respecto al eje del antebrazo.",
+        "trazado": "M216 460 Q267 485 314 452 M221 537 Q265 524 313 537"
+      },
+      {
+        "paso": 2,
+        "titulo": "Haz central",
+        "indicacion": "Sigue la forma azul central desde su extremo redondeado inferior. Interrumpe el trazo donde la banda la cubre. Recupéralo por encima de esa banda.",
+        "trazado": "M275 633 L277 551 M277 464 L278 418"
+      },
+      {
+        "paso": 3,
+        "titulo": "Apertura hacia los dedos",
+        "indicacion": "Observa la divergencia en la palma. Elige tres direcciones largas y compáralas antes de añadir detalle en la zona de los dedos.",
+        "trazado": "M246 442 Q237 365 206 309 M272 405 L275 289 M282 440 Q335 394 381 313"
+      },
+      {
+        "paso": 4,
+        "titulo": "Traslado a una mano visible",
+        "indicacion": "Dibuja tu palma con los dedos relajados. Usa las direcciones de la lámina como ayuda para encajar. En la hoja del natural registra solo las transiciones de luz que puedes comprobar.",
+        "trazado": "M177 407 Q203 464 244 500 M350 419 Q323 466 291 504"
+      }
+    ]
+  },
+  {
+    "id": "T015",
+    "unidad": "U05",
+    "titulo": "Organizar el centro de la palma",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A007",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T015",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Vértice proximal",
+        "indicacion": "Localiza dónde se estrecha la aponeurosis cerca de la muñeca. Haz una marca corta separada del contorno externo de la mano.",
+        "trazado": "M281 556 L307 556"
+      },
+      {
+        "paso": 2,
+        "titulo": "Borde transversal",
+        "indicacion": "Busca la banda que cruza cerca del arranque de los dedos. Traza su dirección y observa que asciende y cambia de pendiente.",
+        "trazado": "M169 327 Q241 275 312 275 Q355 267 389 253"
+      },
+      {
+        "paso": 3,
+        "titulo": "Abanico central",
+        "indicacion": "Abre tres guías desde la zona estrecha hacia la banda. En tu esquema deja intervalos distintos entre las líneas.",
+        "trazado": "M293 552 Q267 450 198 331 M294 551 Q288 413 265 299 M296 552 Q323 414 349 288"
+      },
+      {
+        "paso": 4,
+        "titulo": "Esquema de superficie",
+        "indicacion": "Compara el abanico con tu palma bajo luz lateral. Dibuja una transición amplia entre el centro y la base del pulgar. Comprueba qué relieves aparecen al girar unos grados la mano.",
+        "trazado": "M296 518 Q322 435 386 389"
+      }
+    ]
+  },
+  {
+    "id": "T016",
+    "unidad": "U09",
+    "titulo": "Construir la base del pulgar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A008",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T016",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos referencias",
+        "indicacion": "Encuentra el pulgar abajo a la izquierda y el paso de la muñeca arriba. Usa esa relación antes de encajar la zona muscular.",
+        "trazado": "M258 102 L82 338 L29 434"
+      },
+      {
+        "paso": 2,
+        "titulo": "Dirección oblicua",
+        "indicacion": "Sigue el grupo de fibras oblicuas del plano profundo. Dibuja una banda estrecha y sitúa su eje en relación con el del pulgar.",
+        "trazado": "M291 232 Q214 274 117 333"
+      },
+      {
+        "paso": 3,
+        "titulo": "Dirección transversal",
+        "indicacion": "Identifica la franja inferior, cuya dirección difiere de la anterior. Ve desde el mismo lado del pulgar hacia el centro de la mano. Deja espacio entre ambas guías.",
+        "trazado": "M120 351 Q209 365 291 376"
+      },
+      {
+        "paso": 4,
+        "titulo": "Pinza observada",
+        "indicacion": "Dibuja la base del pulgar en reposo y durante una pinza suave. Marca en ambos bocetos el punto donde el contorno se aparta de la palma. Usa la guía para recordar que en profundidad hay más de una dirección.",
+        "trazado": "M252 163 Q169 209 87 312"
+      }
+    ]
+  },
+  {
+    "id": "T017",
+    "unidad": "U05",
+    "titulo": "Entender los espacios del dorso",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A009",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T017",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "El intervalo ancho",
+        "indicacion": "Encuentra el pulgar arriba a la izquierda. Marca la dirección del espacio entre su metacarpiano y el del índice.",
+        "trazado": "M66 51 Q83 96 77 161"
+      },
+      {
+        "paso": 2,
+        "titulo": "Los otros tres intervalos",
+        "indicacion": "Sitúa un eje en cada uno de los vientres dibujados entre los metacarpianos restantes. Compara su longitud y su desviación.",
+        "trazado": "M123 78 L121 165 M164 77 L172 183 M211 63 L218 155"
+      },
+      {
+        "paso": 3,
+        "titulo": "Base común de comparación",
+        "indicacion": "Marca el extremo de cada espacio más cercano a los nudillos. Observa el desnivel antes de unir los puntos en tu esquema.",
+        "trazado": "M76 164 L126 170 L174 185 L217 159"
+      },
+      {
+        "paso": 4,
+        "titulo": "Relieve bajo luz lateral",
+        "indicacion": "Mira tu dorso con los dedos separados. Elige un relieve visible y descríbelo con un cambio de valor. Coloca al lado el esquema para comprobar a qué intervalo corresponde.",
+        "trazado": "M62 88 Q80 117 76 150 M115 97 L120 148"
+      }
+    ]
+  },
+  {
+    "id": "T018",
+    "unidad": "U05",
+    "titulo": "Comparar interóseos palmares y dorsales",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A010",
+    "archivo": "avance/atlas-muneca-palma-dorso.html#T018",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Orientación palmar",
+        "indicacion": "Identifica el pulgar arriba a la derecha de la lámina. Usa el dedo medio para fijar el eje de comparación con la vista dorsal.",
+        "trazado": "M126 54 L134 223 L134 381"
+      },
+      {
+        "paso": 2,
+        "titulo": "Tres masas asimétricas",
+        "indicacion": "Copia la dirección de las tres estructuras coloreadas. Observa cómo se apoyan a un lado de los metacarpianos.",
+        "trazado": "M59 76 L37 167 M98 82 L88 164 M157 86 L167 167"
+      },
+      {
+        "paso": 3,
+        "titulo": "Busca la diferencia",
+        "indicacion": "Abre también la lámina dorsal. Redibuja ambos esquemas con la muñeca arriba y el pulgar en el mismo lado. Indica en cada dibujo desde qué cara estás mirando.",
+        "trazado": "M50 72 L101 78 L156 85"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba los vacíos",
+        "indicacion": "En tu mano abierta, localiza los huecos exteriores entre dedos. Sitúalos en un dibujo de silueta y ponlo al lado de los dos esquemas para distinguir la piel de las estructuras profundas.",
+        "trazado": "M9 199 L74 212 L108 228 M151 221 L198 220"
+      }
+    ]
   }
 ]
