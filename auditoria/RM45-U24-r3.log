@@ -1,0 +1,54 @@
+PASS RM52 U01 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U01 {'objetivos': 188, 'teoria': 1561, 'demostracion': 454, 'practica': 1181, 'resumen': 119, 'glosario': 156}
+PASS RM52 U02 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U02 {'objetivos': 151, 'teoria': 1481, 'demostracion': 402, 'practica': 1004, 'resumen': 105, 'glosario': 122}
+PASS RM52 U03 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U03 {'objetivos': 152, 'teoria': 1456, 'demostracion': 409, 'practica': 976, 'resumen': 109, 'glosario': 124}
+PASS RM52 U04 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U04 {'objetivos': 201, 'teoria': 2172, 'demostracion': 662, 'practica': 2097, 'resumen': 126, 'glosario': 199}
+PASS RM52 U05 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U05 {'objetivos': 143, 'teoria': 1608, 'demostracion': 655, 'practica': 1963, 'resumen': 106, 'glosario': 165}
+PASS RM52 U06 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U06 {'objetivos': 147, 'teoria': 1468, 'demostracion': 543, 'practica': 1662, 'resumen': 107, 'glosario': 176}
+PASS RM52 U07 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U07 {'objetivos': 130, 'teoria': 1408, 'demostracion': 464, 'practica': 1373, 'resumen': 101, 'glosario': 134}
+PASS RM52 U08 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U08 {'objetivos': 137, 'teoria': 1317, 'demostracion': 470, 'practica': 1435, 'resumen': 102, 'glosario': 129}
+PASS RM52 U09 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U09 {'objetivos': 143, 'teoria': 1299, 'demostracion': 455, 'practica': 1510, 'resumen': 103, 'glosario': 126}
+PASS RM52 U10 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U10 {'objetivos': 153, 'teoria': 1389, 'demostracion': 492, 'practica': 1488, 'resumen': 104, 'glosario': 132}
+PASS RM52 U11 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U11 {'objetivos': 150, 'teoria': 1422, 'demostracion': 476, 'practica': 1473, 'resumen': 101, 'glosario': 129}
+PASS RM52 U12 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U12 {'objetivos': 152, 'teoria': 1442, 'demostracion': 456, 'practica': 1518, 'resumen': 106, 'glosario': 123}
+PASS RM52 U13 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U13 {'objetivos': 149, 'teoria': 2005, 'demostracion': 470, 'practica': 1511, 'resumen': 96, 'glosario': 113}
+PASS RM52 U14 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U14 {'objetivos': 143, 'teoria': 1295, 'demostracion': 474, 'practica': 1478, 'resumen': 97, 'glosario': 121}
+PASS RM52 U15 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U15 {'objetivos': 151, 'teoria': 1337, 'demostracion': 471, 'practica': 1536, 'resumen': 103, 'glosario': 133}
+PASS RM52 U16 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U16 {'objetivos': 153, 'teoria': 1421, 'demostracion': 482, 'practica': 1528, 'resumen': 104, 'glosario': 135}
+PASS RM52 U17 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U17 {'objetivos': 151, 'teoria': 1575, 'demostracion': 638, 'practica': 1827, 'resumen': 103, 'glosario': 137}
+PASS RM52 U18 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U18 {'objetivos': 157, 'teoria': 1521, 'demostracion': 570, 'practica': 1693, 'resumen': 100, 'glosario': 123}
+PASS RM52 U19 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U19 {'objetivos': 161, 'teoria': 1347, 'demostracion': 565, 'practica': 1676, 'resumen': 103, 'glosario': 122}
+PASS RM52 U20 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U20 {'objetivos': 152, 'teoria': 1339, 'demostracion': 552, 'practica': 1625, 'resumen': 94, 'glosario': 109}
+PASS RM52 U21 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U21 {'objetivos': 155, 'teoria': 1489, 'demostracion': 575, 'practica': 1705, 'resumen': 100, 'glosario': 125}
+PASS RM52 U22 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U22 {'objetivos': 167, 'teoria': 1601, 'demostracion': 479, 'practica': 1604, 'resumen': 96, 'glosario': 119}
+PASS RM52 U23 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U23 {'objetivos': 172, 'teoria': 1539, 'demostracion': 400, 'practica': 1455, 'resumen': 94, 'glosario': 121}
+PASS RM52 U24 (tiempos, posiciones; revisión semántica pendiente)
+PASS FUENTES U24 {'objetivos': 178, 'teoria': 1477, 'demostracion': 396, 'practica': 1428, 'resumen': 92, 'glosario': 114}
+PASS ESTRUCTURAL RM45. Calidad pedagogica, visual y funcional: revision independiente pendiente.
+
+STDERR
+PASS RM52 U24 (tiempos, posiciones; revisión semántica pendiente)
+
+EXIT_CODE=0

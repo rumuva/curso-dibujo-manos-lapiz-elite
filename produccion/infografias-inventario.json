@@ -203,5 +203,38 @@
     "fuente": "Elaboración propia; S01–S07 en fuentes.md",
     "estado": "PRODUCIDO; revisión independiente pendiente",
     "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U22",
+    "archivo": "web/assets/infografias/U22-infografia.svg",
+    "objetivo": "De la ficha a la decisión propia",
+    "actividad": "E110",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Distinguir fuente, evidencia y decisión y comparar medios o ensayos con condiciones registradas",
+    "fuente": "Elaboración propia; H01–H08 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U23",
+    "archivo": "web/assets/infografias/U23-infografia.svg",
+    "objetivo": "Comparar sin convertir autores en recetas",
+    "actividad": "E115",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Distinguir fuente, evidencia y decisión y comparar medios o ensayos con condiciones registradas",
+    "fuente": "Elaboración propia; H01–H08 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
+  },
+  {
+    "unidad": "U24",
+    "archivo": "web/assets/infografias/U24-infografia.svg",
+    "objetivo": "Medio, información y atribución",
+    "actividad": "E120",
+    "comando_mivd25": "/comparison",
+    "justificacion": "Distinguir fuente, evidencia y decisión y comparar medios o ensayos con condiciones registradas",
+    "fuente": "Elaboración propia; H01–H08 en fuentes.md",
+    "estado": "PRODUCIDO; revisión independiente pendiente",
+    "tipo": "infografia conceptual, no lamina anatomica"
   }
 ]

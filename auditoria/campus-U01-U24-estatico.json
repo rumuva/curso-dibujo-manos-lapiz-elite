@@ -1,0 +1,11 @@
+{
+  "alcance": "Comprobación estática, no prueba de navegador ni evaluación semántica",
+  "paginas_html": 26,
+  "minutos_fuentes": 14700,
+  "minutos_plan": 18000,
+  "preguntas": 120,
+  "errores_enlaces_locales_alt": [],
+  "soluciones_docentes_publicadas": false,
+  "estado": "PASS_ESTATICO",
+  "revision_visual_infografias_U22_U24": "Inspección interna del render: sin recortes o solapamientos observados. No son láminas anatómicas."
+}

@@ -1981,7 +1981,53 @@
         "Transferencia a un modelo propio"
       ],
       "objetivo": "Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Cómo se registra una asociación que la ficha considera posible?",
+          "opciones": [
+            "Como una hipótesis conservando su reserva",
+            "Como una identidad segura del modelo",
+            "Como un dato que permite inventar toda la secuencia de ejecución"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué demuestra por sí solo recto frente a verso?",
+          "opciones": [
+            "La cronología exacta de ejecución",
+            "Una designación de caras que debe mantenerse al citar la hoja",
+            "La superioridad anatómica de una cara"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué debe indicar una copia en grafito de un detalle histórico?",
+          "opciones": [
+            "Solo el nombre del artista histórico como autor de la copia",
+            "Que reproduce idénticamente toda técnica y soporte original",
+            "Autor actual, estudio a partir de, obra, inventario y traducción de técnica"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué constituye transferencia en esta unidad?",
+          "opciones": [
+            "Aplicar y revisar una decisión gráfica en un modelo nuevo",
+            "Copiar otra vez el mismo detalle sin cambiar problema",
+            "Deformar la mano propia para que coincida con la histórica"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué evita una lectura crítica del volumen de Miguel Ángel?",
+          "opciones": [
+            "Comprobar orientación y continuidad",
+            "Sustituir observación por una receta universal de musculatura y contraste",
+            "Conservar una incertidumbre sobre una marca del soporte"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U23",
@@ -2027,7 +2073,53 @@
         "Ensayo gráfico razonado"
       ],
       "objetivo": "Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué evita llamar grafito a Praying Hands?",
+          "opciones": [
+            "La técnica documentada de pincel, aguada y realces sobre papel preparado",
+            "La suposición de que toda línea fina es lápiz",
+            "La cantidad de dedos visibles"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué identifica economía gráfica?",
+          "opciones": [
+            "Un dibujo siempre rápido y sin revisión",
+            "Selección de información que sostiene una intención y conserva relaciones necesarias",
+            "Cualquier dibujo sin terminar"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué permite el comentario de Ackland sobre la corrección de manos?",
+          "opciones": [
+            "Afirmar que Rembrandt nunca revisaba",
+            "Usar cualquier zona blanca como papel intacto",
+            "Analizar una revisión documentada distinguiéndola de la lectura propia"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué comparación aporta evidencia más clara?",
+          "opciones": [
+            "Mismo modelo y condiciones registradas, cambiando una operación principal",
+            "Dos posturas distintas sin registrar diferencias",
+            "Elegir de antemano el autor que debe ganar"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué diferencia reserva y realce?",
+          "opciones": [
+            "Son procedimientos idénticos porque ambos parecen claros",
+            "Una preserva soporte y el otro añade material claro",
+            "El realce solo existe en dibujo digital"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U24",
@@ -2073,7 +2165,53 @@
         "Lectura crítica de referentes"
       ],
       "objetivo": "Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.",
-      "preguntas": []
+      "preguntas": [
+        {
+          "enunciado": "¿Qué exige reanudar una postura del natural?",
+          "opciones": [
+            "Comprobar anclajes y registrar cambios antes de combinar estados",
+            "Suponer inmovilidad perfecta durante toda la sesión",
+            "Añadir segmentos para alcanzar cualquier nueva punta"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué aporta una fotografía por sí sola?",
+          "opciones": [
+            "Todas las vistas y tejidos ocultos",
+            "Un instante y una proyección con condiciones que deben registrarse",
+            "Una anatomía independiente de postura y cámara"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué uso de un referente contemporáneo es riguroso?",
+          "opciones": [
+            "Inventar una frase del artista para explicar tu acabado",
+            "Llamar libre a toda imagen localizada en buscador",
+            "Identificar obra y fuente y distinguir dato, observación y decisión propia"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué permite atribuir correctamente una copia?",
+          "opciones": [
+            "Entender su dependencia y autoría; la reproducción concreta requiere comprobar condiciones",
+            "Afirmar cualquier permiso de publicación sin revisar el archivo",
+            "Convertirla automáticamente en dibujo del natural"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué conclusión admite un ensayo con cambios de postura y cámara?",
+          "opciones": [
+            "Una ley universal de superioridad de un medio",
+            "Una interpretación exploratoria con límites y condiciones para repetir",
+            "Una reconstrucción segura del proceso de todos los referentes"
+          ],
+          "correcta": 1
+        }
+      ]
     },
     {
       "id": "U25",

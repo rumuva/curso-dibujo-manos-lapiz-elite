@@ -104,21 +104,21 @@ U21,U21-L2,Uñas y cutículas,O21,"Integrar detalle fino sin perder jerarquía d
 U21,U21-L3,Relieves mínimos,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,contenido-rm/U21.json,avance/unidad-21.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U21,U21-L4,Control del acabado,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,contenido-rm/U21.json,avance/unidad-21.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U21,U21-L5,Edición del detalle,O21,"Integrar detalle fino sin perder jerarquía de valores, anatomía ni calidad superficial del papel.",,,0,contenido-rm/U21.json,avance/unidad-21.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
-U22,U22-L1,Lectura de fichas de museo,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
-U22,U22-L2,Leonardo y estudio anatómico,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
-U22,U22-L3,Miguel Ángel y volumen,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
-U22,U22-L4,Copia analítica declarada,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
-U22,U22-L5,Transferencia a un modelo propio,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,,,PLANIFICADO
-U23,U23-L1,Durero y precisión lineal,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
-U23,U23-L2,Estudios de mano y autorrepresentación,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
-U23,U23-L3,Rembrandt y economía,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
-U23,U23-L4,Comparación de recursos,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
-U23,U23-L5,Ensayo gráfico razonado,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,,,PLANIFICADO
-U24,U24-L1,Estudio académico del natural,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
-U24,U24-L2,Dibujo y fotografía,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
-U24,U24-L3,Figuración contemporánea,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
-U24,U24-L4,Apropiación y atribución,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
-U24,U24-L5,Lectura crítica de referentes,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,,,PLANIFICADO
+U22,U22-L1,Lectura de fichas de museo,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,contenido-rm/U22.json,avance/unidad-22.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U22,U22-L2,Leonardo y estudio anatómico,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,contenido-rm/U22.json,avance/unidad-22.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U22,U22-L3,Miguel Ángel y volumen,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,contenido-rm/U22.json,avance/unidad-22.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U22,U22-L4,Copia analítica declarada,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,contenido-rm/U22.json,avance/unidad-22.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U22,U22-L5,Transferencia a un modelo propio,O22,"Analizar soluciones históricas de estructura y modelado distinguiendo observación, interpretación y copia.",,,0,contenido-rm/U22.json,avance/unidad-22.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U23,U23-L1,Durero y precisión lineal,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,contenido-rm/U23.json,avance/unidad-23.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U23,U23-L2,Estudios de mano y autorrepresentación,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,contenido-rm/U23.json,avance/unidad-23.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U23,U23-L3,Rembrandt y economía,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,contenido-rm/U23.json,avance/unidad-23.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U23,U23-L4,Comparación de recursos,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,contenido-rm/U23.json,avance/unidad-23.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U23,U23-L5,Ensayo gráfico razonado,O23,Comparar recursos lineales y expresivos de obras verificadas y aplicarlos críticamente.,,,0,contenido-rm/U23.json,avance/unidad-23.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U24,U24-L1,Estudio académico del natural,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,contenido-rm/U24.json,avance/unidad-24.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U24,U24-L2,Dibujo y fotografía,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,contenido-rm/U24.json,avance/unidad-24.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U24,U24-L3,Figuración contemporánea,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,contenido-rm/U24.json,avance/unidad-24.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U24,U24-L4,Apropiación y atribución,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,contenido-rm/U24.json,avance/unidad-24.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
+U24,U24-L5,Lectura crítica de referentes,O24,Situar el dibujo de manos en tradiciones académicas y prácticas actuales con referencias contrastables.,,,0,contenido-rm/U24.json,avance/unidad-24.html,FUENTE_SUPERA_CONTROL_ESTRUCTURAL
 U25,U25-L1,Gesto y contexto,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
 U25,U25-L2,Convención cultural,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO
 U25,U25-L3,Ambigüedad y lectura,O25,"Construir un significado visual mediante gesto, contexto y asociaciones culturales justificadas.",,,0,,,PLANIFICADO

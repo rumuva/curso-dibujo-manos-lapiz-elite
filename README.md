@@ -4,16 +4,16 @@
 
 Docente: Rubén Muñoz Valadés. Objetivo: 300 horas y 30 unidades, nivel avanzado orientado a Bellas Artes. Formación propia sin equivalencia universitaria oficial.
 
-## Avance producido U01–U21
+## Avance producido U01–U24
 
-21 fuentes de unidad: 220 horas previstas, 105 ejercicios principales con soluciones privadas, 63 tareas integradas, 21 demostraciones resueltas y 105 preguntas. No son unidades finales aceptadas: revisión independiente y pilotaje pendientes.
+24 fuentes de unidad: 245 horas previstas, 120 ejercicios principales con soluciones privadas, 72 tareas integradas, 24 demostraciones resueltas y 120 preguntas. No son unidades finales aceptadas: revisión independiente y pilotaje pendientes.
 
-Cuatro láminas anatómicas históricas de referencia, siete referencias gráficas naturalistas y veintiuna infografías conceptuales propias. Las referencias artísticas y los mapas no sustituyen las láminas anatómicas restantes. T001: lectura analítica secuencial de Ingres con cuatro pasos, producida y revisada internamente; aceptación independiente pendiente. No es una demostración manuscrita del proceso del artista. VP001 sigue rechazado para integración.
+Cuatro láminas anatómicas históricas de referencia, ocho referencias gráficas naturalistas y veinticuatro infografías conceptuales propias. Las referencias artísticas y los mapas no sustituyen las láminas anatómicas restantes. T001: lectura analítica secuencial de Ingres con cuatro pasos, producida y revisada internamente; aceptación independiente pendiente. No es una demostración manuscrita del proceso del artista. VP001 sigue rechazado para integración.
 
-Campus parcial generado con las plantillas oficiales y progresión local. Publicación de la ampliación U01–U21 verificada en línea; evidencia auditoria/publicacion-U01-U21.json. Las soluciones docentes permanecen fuera del campus público; claves formativas y progreso cliente son inspeccionables, no un sistema seguro de exámenes.
+Campus parcial generado con las plantillas oficiales y progresión local. Ampliación U01–U24 preparada; comprobación pública pendiente. Última versión observada en línea: U01–U21. Las soluciones docentes permanecen fuera del campus público; claves formativas y progreso cliente son inspeccionables, no un sistema seguro de exámenes.
 
 [Campus de avance](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Auditoría](auditoria/informe.md) · [Fuentes](fuentes.md) · [Estado](estado.md)
 
 ## Pendiente
 
-U22–U30 (80 horas), atlas completo y 56 láminas adicionales, 89 tutoriales adicionales y validación de T001 y del conjunto, 45 ejercicios y 45 preguntas más, 9 infografías, 10 proyectos artísticos, proyecto final, portfolio, glosario final, seis documentos definitivos y ZIP final. Auditoría pedagógica, anatómica, visual y funcional integral pendiente.
+U25–U30 (55 horas), atlas completo y 56 láminas adicionales, 89 tutoriales adicionales y validación de T001 y del conjunto, 30 ejercicios y 30 preguntas más, 6 infografías, 10 proyectos artísticos, proyecto final, portfolio, glosario final, seis documentos definitivos y ZIP final. Auditoría pedagógica, anatómica, visual y funcional integral pendiente.

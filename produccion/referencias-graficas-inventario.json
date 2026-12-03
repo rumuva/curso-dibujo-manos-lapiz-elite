@@ -85,5 +85,19 @@
     "sha256": "8125606af37057f7db6e045da04f22c8f2315fb7af186736359cf5dea1d10dfd",
     "cuenta_como_lamina_anatomica": false,
     "cuenta_como_tutorial": false
+  },
+  {
+    "id": "R008",
+    "autor_obra": "Miguel Ángel Buonarroti, estudios para la Sibila Líbica, recto, hacia 1510–1511; Met 24.197.2",
+    "archivo": "web/assets/referentes/Michelangelo-Met337497.jpg",
+    "fuente": "https://www.metmuseum.org/art/collection/search/337497",
+    "api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/337497",
+    "descarga": "https://images.metmuseum.org/CRDImages/dp/original/DP826907.jpg",
+    "uso": "U22",
+    "licencia": "Dominio público declarado por Met, isPublicDomain=true",
+    "transformacion": "Hoja completa optimizada, sin inversión, recorte o modificación de contraste",
+    "sha256": "0635038489929ab396709d92ffbf2075948dea7fafc90b919d70d7aded3bd42f",
+    "cuenta_como_lamina_anatomica": false,
+    "cuenta_como_tutorial": false
   }
 ]
