@@ -262,5 +262,56 @@
     "sha256": "7ef4eac4a0e08cfcda69a3704615dd3d051dc75981bb89f3e904eab780108d62",
     "uso": "U04 · U09",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A017",
+    "archivo": "assets/atlas/Gray222.png",
+    "titulo": "Semilunar",
+    "vista": "Semilunar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray222.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      408,
+      174
+    ],
+    "sha256": "03250f01e0418b788cb0c6cdfedd9ada8393ee7451cf8ea8475c776fcce9f58e",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A018",
+    "archivo": "assets/atlas/Gray226.png",
+    "titulo": "Trapezoide",
+    "vista": "Trapezoide",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray226.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      367,
+      201
+    ],
+    "sha256": "eabfbedd170f46b7974e777848922a9ee6bf097cf6f611f37d468dbeea2af924",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A019",
+    "archivo": "assets/atlas/Gray227.png",
+    "titulo": "Grande o capitado",
+    "vista": "Grande o capitado",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray227.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      500,
+      209
+    ],
+    "sha256": "d828313283ed90a0643020f9e9fe953c79e30786382f558bba3d6d572d24a44c",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
