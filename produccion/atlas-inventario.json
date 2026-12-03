@@ -160,5 +160,107 @@
     "sha256": "4877332555fffb0181243236a9e2456df3a72546869b0e915ad9832901d3b478",
     "uso": "U05 · U08",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A011",
+    "archivo": "assets/atlas/Gray221.png",
+    "titulo": "Escafoides",
+    "vista": "Escafoides",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray221.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      476,
+      197
+    ],
+    "sha256": "7087330bd50609222a76779b19558d2e60a11ab5ee791bae9bcda407e30f3ce9",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A012",
+    "archivo": "assets/atlas/Gray223.png",
+    "titulo": "Piramidal o triquetro",
+    "vista": "Piramidal o triquetro",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray223.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      243,
+      141
+    ],
+    "sha256": "8cc97c166af5034fc29c24233814b488cc3873b69fafc0635c32ee17e80617a4",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A013",
+    "archivo": "assets/atlas/Gray224.png",
+    "titulo": "Pisiforme",
+    "vista": "Pisiforme",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray224.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      135,
+      114
+    ],
+    "sha256": "54ff9d2a1109d1894c4af9aadfe7b2aafc7865be408f61a92d98245b9618eebf",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A014",
+    "archivo": "assets/atlas/Gray225.png",
+    "titulo": "Trapecio",
+    "vista": "Trapecio",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray225.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      562,
+      177
+    ],
+    "sha256": "a20b09f02a2e23cc23cd99e08710515d64970e4b60de053e4e8b0e4c9bbf9712",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A015",
+    "archivo": "assets/atlas/Gray228.png",
+    "titulo": "Ganchoso o hamato",
+    "vista": "Ganchoso o hamato",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray228.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      500,
+      178
+    ],
+    "sha256": "3ac7c63f853681a4112b3c6544b598ff6c5fc594acfe8be62f15b040ae9d8b28",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A016",
+    "archivo": "assets/atlas/Gray229.png",
+    "titulo": "Primer metacarpiano",
+    "vista": "Primer metacarpiano",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray229.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      264,
+      335
+    ],
+    "sha256": "7ef4eac4a0e08cfcda69a3704615dd3d051dc75981bb89f3e904eab780108d62",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
