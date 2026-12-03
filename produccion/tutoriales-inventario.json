@@ -315,5 +315,119 @@
         "trazado": "M307 216 L310 310 L313 369 L355 305 Q378 228 412 224"
       }
     ]
+  },
+  {
+    "id": "T010",
+    "unidad": "U15",
+    "titulo": "La mano alrededor de un objeto",
+    "tipo": "Lectura artística sobre obra histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "R007",
+    "archivo": "avance/atlas.html#T010",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza el eje del objeto",
+        "indicacion": "Traza su dirección desde el extremo izquierdo hasta la parte redondeada que reaparece bajo la mano. Usa un trazo tenue y conserva la diferencia entre eje y contorno.",
+        "trazado": "M120 734 L1490 1030"
+      },
+      {
+        "paso": 2,
+        "titulo": "Distingue los tramos visibles",
+        "indicacion": "Sigue el borde del objeto a la izquierda del pulgar y el segmento que reaparece al otro lado. Deja sin trazo el tramo cubierto por la mano.",
+        "trazado": "M75 737 Q260 828 835 929 M1020 932 Q1435 881 1560 1064"
+      },
+      {
+        "paso": 3,
+        "titulo": "Estudia el pulgar",
+        "indicacion": "Parte de la masa palmar y sigue la diagonal hacia la punta. Dibuja la interrupción del objeto con un breve cambio de dirección, sin perfilar toda la mano con el mismo peso.",
+        "trazado": "M1110 746 Q971 810 844 1022 Q820 1081 902 1087"
+      },
+      {
+        "paso": 4,
+        "titulo": "Cierra el agarre desde abajo",
+        "indicacion": "Observa los dedos bajo el objeto. Agrupa el oscuro inferior y conserva un pequeño claro donde cambia de plano. Compara la lectura con la de la silueta inicial.",
+        "trazado": "M523 951 Q590 1119 799 1130 M973 1090 Q1143 1174 1318 1131"
+      }
+    ]
+  },
+  {
+    "id": "T011",
+    "unidad": "U13",
+    "titulo": "Un gesto en tres escalas de acabado",
+    "tipo": "Lectura artística sobre obra histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "R004",
+    "archivo": "avance/atlas.html#T011",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra el apunte tenue",
+        "indicacion": "Observa la zona superior de la hoja y marca solo la dirección dominante. Si tu copia no permite distinguir un borde, usa una línea discontinua para registrar la duda.",
+        "trazado": "M344 631 Q550 402 884 440"
+      },
+      {
+        "paso": 2,
+        "titulo": "Une la muñeca con el grupo de dedos",
+        "indicacion": "En el estudio central sigue la diagonal ascendente hacia la izquierda. Repite el recorrido con un solo trazo e indica a un lado dónde se ensancha la silueta.",
+        "trazado": "M1150 1190 Q1090 1013 804 794"
+      },
+      {
+        "paso": 3,
+        "titulo": "Aprovecha el estudio más oscuro",
+        "indicacion": "En el apunte inferior distingue la masa próxima a los dedos y el tramo que desciende hacia la derecha. Copia primero en dos manchas y añade después el solape más claro.",
+        "trazado": "M773 1420 Q654 1493 755 1655 M770 1460 Q1020 1530 1211 1860"
+      },
+      {
+        "paso": 4,
+        "titulo": "Compara los tres ritmos",
+        "indicacion": "Reduce cada estudio a una línea y una mancha de seis centímetros. Presenta juntos los tres dibujos y señala qué información se pierde cuando igualas la presión.",
+        "trazado": "M353 650 L827 469 M1147 1180 L818 807 M1193 1869 L747 1450"
+      }
+    ]
+  },
+  {
+    "id": "T012",
+    "unidad": "U17",
+    "titulo": "Escoger el oscuro de la pinza",
+    "tipo": "Lectura artística sobre obra histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "R005",
+    "archivo": "avance/atlas.html#T012",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Sitúa el fragmento",
+        "indicacion": "Trabaja solo con el estudio superior derecho de la hoja. Marca el punto de entrada de la muñeca y el extremo de la forma hacia la derecha antes de copiar los detalles.",
+        "trazado": "M1457 476 Q1864 33 2243 188 L2286 492"
+      },
+      {
+        "paso": 2,
+        "titulo": "Reduce la sombra a una masa",
+        "indicacion": "Sigue la cuña oscura que comienza debajo de la pinza. Haz una muestra aparte con un solo gris oscuro y conserva su dirección ascendente hacia la derecha.",
+        "trazado": "M1662 681 Q1792 512 1988 511 L2245 473 Q2042 634 1662 681 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Preserva el claro",
+        "indicacion": "Identifica la franja clara sobre la sombra. Déjala en el tono del papel hasta que la silueta de la pinza funcione. Añade grises medios solo donde el volumen gira.",
+        "trazado": "M1808 485 Q2090 425 2263 420"
+      },
+      {
+        "paso": 4,
+        "titulo": "Verifica al reducir",
+        "indicacion": "Marca el extremo de la pinza y repite el motivo con una altura de seis centímetros. El contacto debe seguir siendo visible después de quitar las rayas interiores.",
+        "trazado": "M2253 344 Q2344 389 2286 500"
+      }
+    ]
   }
 ]
