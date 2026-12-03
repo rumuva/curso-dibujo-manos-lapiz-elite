@@ -11,5 +11,309 @@
     "pdf": "web/assets/tutoriales/T001-lectura-gesto.pdf",
     "estado": "PRODUCIDO Y REVISADO INTERNAMENTE; aceptación pedagógica/visual independiente pendiente",
     "aceptacion_independiente": false
+  },
+  {
+    "id": "T002",
+    "unidad": "U04",
+    "titulo": "El abanico de la palma",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A001",
+    "archivo": "avance/atlas.html#T002",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Traza el eje de referencia",
+        "indicacion": "Desde el centro del carpo baja hasta la base del dedo medio. Copia esta dirección con una línea muy suave. Deja a la derecha sitio para el pulgar.",
+        "trazado": "M326 121 L299 433"
+      },
+      {
+        "paso": 2,
+        "titulo": "Sitúa los extremos",
+        "indicacion": "Une las cabezas de los metacarpianos del meñique y del índice con una línea auxiliar. Mide la inclinación usando el borde inferior de la hoja como horizontal.",
+        "trazado": "M156 350 L397 430"
+      },
+      {
+        "paso": 3,
+        "titulo": "Abre el abanico",
+        "indicacion": "Añade cuatro ejes desde la muñeca hasta las cabezas. Observa cómo el meñique se aparta del eje central mientras el dedo medio baja casi recto.",
+        "trazado": "M222 173 L156 350 M267 190 L227 382 M308 200 L299 409 M363 186 L397 430"
+      },
+      {
+        "paso": 4,
+        "titulo": "Cierra por los nudillos",
+        "indicacion": "Une ahora los cuatro puntos con una línea quebrada. Compara su recorrido con la recta del paso dos y borra la recta. Conserva los cambios de dirección que realmente ves.",
+        "trazado": "M156 350 L227 382 L299 409 L397 430"
+      }
+    ]
+  },
+  {
+    "id": "T003",
+    "unidad": "U09",
+    "titulo": "El pulgar se separa",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A001",
+    "archivo": "avance/atlas.html#T003",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra el arranque",
+        "indicacion": "En el lado derecho de la hoja, localiza el primer metacarpiano. Señala su base junto al carpo. Evita empezar por la pequeña forma puntiaguda del extremo.",
+        "trazado": "M418 164 L441 178"
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide la diagonal",
+        "indicacion": "Traza una recta desde la base hasta el encuentro con la primera falange. Compara su pendiente con el eje del índice. La separación se construye desde arriba.",
+        "trazado": "M430 170 L520 332 M362 183 L397 430"
+      },
+      {
+        "paso": 3,
+        "titulo": "Distingue los tramos",
+        "indicacion": "Continúa desde la articulación marcada hasta el siguiente giro y después hasta la punta ósea. Dibuja las dos falanges con longitudes distintas, tal como aparecen en esta vista.",
+        "trazado": "M520 332 L539 477 L555 569"
+      },
+      {
+        "paso": 4,
+        "titulo": "Lee el vacío",
+        "indicacion": "Recorre el hueco entre pulgar e índice sin cerrarlo por abajo. Dibuja el espacio blanco en otra hoja. Al compararlo con tu encaje, comprueba si estrechaste la abertura.",
+        "trazado": "M420 390 Q404 256 420 183 Q475 230 488 310 L509 405"
+      }
+    ]
+  },
+  {
+    "id": "T004",
+    "unidad": "U04",
+    "titulo": "La cadena del dedo medio",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A002",
+    "archivo": "avance/atlas.html#T004",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Separa mano y dedo",
+        "indicacion": "Localiza el extremo redondeado del tercer metacarpiano y la base de la primera falange. Traza una marca transversal corta entre ambos.",
+        "trazado": "M317 462 Q351 482 387 464"
+      },
+      {
+        "paso": 2,
+        "titulo": "Dibuja la primera falange",
+        "indicacion": "Baja desde el nudillo hasta el siguiente encuentro. Marca el ancho cerca de los extremos y comprueba el estrechamiento del cuerpo central.",
+        "trazado": "M352 474 L349 664 M321 490 L382 490 M327 568 L373 568 M324 648 L374 648"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara los dos tramos finales",
+        "indicacion": "Añade una segunda línea hasta la articulación siguiente y una tercera hasta el extremo. Compara las longitudes proyectadas de los tres tramos de este dedo.",
+        "trazado": "M349 664 L338 801 L334 890 M317 800 L358 800"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba la continuidad",
+        "indicacion": "Dibuja la cadena desde el carpo en una sola pasada. Haz una pausa en cada cambio de segmento. El primer tramo pertenece a la mano y los tres siguientes al dedo.",
+        "trazado": "M369 220 L352 474 L349 664 L338 801 L334 890"
+      }
+    ]
+  },
+  {
+    "id": "T005",
+    "unidad": "U08",
+    "titulo": "Cuatro puntas desiguales",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A002",
+    "archivo": "avance/atlas.html#T005",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Usa el dedo medio como plomada",
+        "indicacion": "Sitúa el nudillo y la punta del dedo medio. La línea apenas se inclina hacia la izquierda de la página. Úsala para medir las distancias laterales.",
+        "trazado": "M352 474 L334 890"
+      },
+      {
+        "paso": 2,
+        "titulo": "Contrasta índice y anular",
+        "indicacion": "Marca los extremos a ambos lados del dedo medio. En esta proyección el anular llega algo más abajo que el índice. No traslades esta diferencia como regla a otros modelos.",
+        "trazado": "M203 831 L334 890 L477 850"
+      },
+      {
+        "paso": 3,
+        "titulo": "Sitúa el meñique",
+        "indicacion": "Traza desde el nudillo del meñique una dirección hacia la derecha y corrígela en sus articulaciones. Observa cuánto se separa de la vertical central.",
+        "trazado": "M558 400 L603 541 L617 651 L620 721"
+      },
+      {
+        "paso": 4,
+        "titulo": "Relaciona las cuatro puntas",
+        "indicacion": "Une las puntas con tres segmentos provisionales. Observa dónde cambia la pendiente con mayor fuerza. Borra la guía y conserva el desnivel en el dibujo.",
+        "trazado": "M203 831 L334 890 L477 850 L620 721"
+      }
+    ]
+  },
+  {
+    "id": "T006",
+    "unidad": "U05",
+    "titulo": "Dos masas y un centro",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A003",
+    "archivo": "avance/atlas.html#T006",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza la entrada",
+        "indicacion": "Señala el paso de muñeca a palma por la banda transversal situada sobre el arranque de los trazos que divergen. Dibuja una franja ligera sin copiar las letras.",
+        "trazado": "M291 247 Q352 242 407 281"
+      },
+      {
+        "paso": 2,
+        "titulo": "Agrupa el lado del pulgar",
+        "indicacion": "Sigue el volumen ancho que se dirige hacia el pulgar, a la derecha de la hoja. Simplifícalo en una forma de almendra oblicua y reserva su cara iluminada.",
+        "trazado": "M402 237 Q483 118 570 357 Q592 413 579 445 Q468 354 402 237 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Agrupa el lado del meñique",
+        "indicacion": "En el borde opuesto dibuja una forma más estrecha y alargada. Compara su orientación con la anterior. Evita reflejar mecánicamente una masa sobre la otra.",
+        "trazado": "M288 206 Q209 276 163 443 Q238 403 304 292 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Distingue centro y bordes",
+        "indicacion": "Indica con líneas finas las direcciones centrales que salen hacia los dedos. En un segundo boceto de tu palma, conserva solo las transiciones que puedas observar en la superficie.",
+        "trazado": "M336 292 L223 475 M355 299 L290 511 M372 306 L363 480 M389 318 L437 510"
+      }
+    ]
+  },
+  {
+    "id": "T007",
+    "unidad": "U05",
+    "titulo": "Cuatro corredores de movimiento",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A003",
+    "archivo": "avance/atlas.html#T007",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Lee desde la muñeca",
+        "indicacion": "En la parte alta localiza las bandas que bajan por el antebrazo. Indica la dirección general con dos trazos sin prolongarlos a través de las zonas cubiertas.",
+        "trazado": "M299 38 L323 108 M418 40 L448 182"
+      },
+      {
+        "paso": 2,
+        "titulo": "Busca la divergencia",
+        "indicacion": "Justo debajo de la banda transversal de la palma, marca cuatro recorridos cortos que empiezan a abrirse. Dales el carácter de ejes de lectura, sin perfilar cada fibra.",
+        "trazado": "M325 294 L259 381 M348 302 L307 412 M368 309 L365 421 M389 320 L422 424"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara los dos lados",
+        "indicacion": "Sigue por separado el dedo situado más a la izquierda y el índice, a la derecha de los dedos largos. Contrasta sus inclinaciones y el lugar donde cambia la dirección.",
+        "trazado": "M177 443 L103 563 L38 671 M412 542 L398 678 L390 868"
+      },
+      {
+        "paso": 4,
+        "titulo": "Reconstruye la envolvente",
+        "indicacion": "Marca los cuatro extremos y compara su orden. Haz una silueta nueva del natural sobre otra hoja. Usa esta secuencia únicamente para organizar direcciones internas.",
+        "trazado": "M38 671 L145 826 L241 886 L390 868"
+      }
+    ]
+  },
+  {
+    "id": "T008",
+    "unidad": "U05",
+    "titulo": "Del dorso a la muñeca",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A004",
+    "archivo": "avance/atlas.html#T008",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Orienta la referencia",
+        "indicacion": "En esta hoja los dedos apuntan arriba. Identifica el pulgar a la derecha y dibuja la dirección de la muñeca hacia el dedo medio. No inviertas la lámina para hacerla coincidir con la anterior.",
+        "trazado": "M199 645 L170 323 L169 11"
+      },
+      {
+        "paso": 2,
+        "titulo": "Delimita el campo visible",
+        "indicacion": "Localiza el borde que separa la piel conservada de la zona expuesta. Dibuja esa frontera en el esquema de estudio. Omítela en el dibujo de una mano intacta.",
+        "trazado": "M56 338 Q82 305 153 316 Q283 294 309 316"
+      },
+      {
+        "paso": 3,
+        "titulo": "Sigue la apertura",
+        "indicacion": "Observa las franjas claras que se dirigen hacia dedos distintos. Copia tres direcciones con línea ligera. Detente donde dejan de ser visibles en la ilustración.",
+        "trazado": "M157 451 L124 364 L95 322 M176 456 L187 363 L196 317 M180 451 L202 367 L256 320"
+      },
+      {
+        "paso": 4,
+        "titulo": "Cruza la muñeca",
+        "indicacion": "Compara las direcciones largas con la banda oblicua de la muñeca. En tu dibujo del natural sugiere el cambio de plano con un gris amplio en vez de una línea de corte.",
+        "trazado": "M113 514 Q176 569 274 576 M110 579 Q198 640 272 637"
+      }
+    ]
+  },
+  {
+    "id": "T009",
+    "unidad": "U09",
+    "titulo": "El giro hacia el pulgar",
+    "tipo": "Lectura anatómica gráfica sobre referencia histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A004",
+    "archivo": "avance/atlas.html#T009",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra el borde radial",
+        "indicacion": "Sigue el lado de la muñeca más próximo al pulgar. Marca el punto donde el contorno comienza a desviarse hacia fuera. Mantén el resto de la muñeca como referencia.",
+        "trazado": "M274 688 L280 588 L294 532"
+      },
+      {
+        "paso": 2,
+        "titulo": "Prolonga la diagonal",
+        "indicacion": "Desde el lado de la muñeca sigue el recorrido ascendente hacia el pulgar. Dibuja una segunda línea cercana para comprobar la anchura visible de esa franja.",
+        "trazado": "M265 550 L307 472 L351 393 M285 552 L330 468 L366 407"
+      },
+      {
+        "paso": 3,
+        "titulo": "Separa el extremo",
+        "indicacion": "Indica el eje del pulgar desde la zona de transición hasta el extremo visible. Añade la dirección de la uña y comprueba que responde al mismo giro.",
+        "trazado": "M341 390 L383 313 L418 231 M405 258 L431 266"
+      },
+      {
+        "paso": 4,
+        "titulo": "Recorta el hueco",
+        "indicacion": "Sigue el borde derecho del índice hasta el encuentro con el pulgar. Sube después por el perfil interior de este. Traslada ese ángulo a una pose propia y compara las dos aberturas.",
+        "trazado": "M307 216 L310 310 L313 369 L355 305 Q378 228 412 224"
+      }
+    ]
   }
 ]
