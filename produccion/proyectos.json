@@ -1,0 +1,142 @@
+[
+  {
+    "id": "P01",
+    "titulo": "Autorretrato sin rostro",
+    "unidades": "U01–U03",
+    "referencia": "R001",
+    "minutos": 120,
+    "fases": [
+      15,
+      25,
+      55,
+      25
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P02",
+    "titulo": "El esqueleto bajo la piel",
+    "unidades": "U04–U06",
+    "referencia": "A002",
+    "minutos": 150,
+    "fases": [
+      20,
+      35,
+      60,
+      35
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P03",
+    "titulo": "Una mano hecha de planos",
+    "unidades": "U07–U09",
+    "referencia": "R002",
+    "minutos": 120,
+    "fases": [
+      15,
+      30,
+      50,
+      25
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P04",
+    "titulo": "Hacia quien mira",
+    "unidades": "U10–U12",
+    "referencia": "R003",
+    "minutos": 150,
+    "fases": [
+      20,
+      40,
+      60,
+      30
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P05",
+    "titulo": "El peso de una taza",
+    "unidades": "U13–U15",
+    "referencia": "R004",
+    "minutos": 120,
+    "fases": [
+      15,
+      30,
+      50,
+      25
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P06",
+    "titulo": "La misma mano, dos luces",
+    "unidades": "U16–U18",
+    "referencia": "R005",
+    "minutos": 150,
+    "fases": [
+      20,
+      35,
+      65,
+      30
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P07",
+    "titulo": "La piel a dos distancias",
+    "unidades": "U19–U21",
+    "referencia": "R007",
+    "minutos": 150,
+    "fases": [
+      20,
+      35,
+      65,
+      30
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P08",
+    "titulo": "Conversación con una hoja de estudio",
+    "unidades": "U22–U24",
+    "referencia": "R008",
+    "minutos": 150,
+    "fases": [
+      20,
+      35,
+      65,
+      30
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P09",
+    "titulo": "El sobre que cambia de dueño",
+    "unidades": "U25–U26",
+    "referencia": "R006",
+    "minutos": 120,
+    "fases": [
+      15,
+      30,
+      50,
+      25
+    ],
+    "estado": "publicación de taller en revisión"
+  },
+  {
+    "id": "P10",
+    "titulo": "Una firma de doce trazos",
+    "unidades": "U27–U28",
+    "referencia": "R001",
+    "minutos": 150,
+    "fases": [
+      20,
+      35,
+      65,
+      30
+    ],
+    "estado": "publicación de taller en revisión"
+  }
+]
