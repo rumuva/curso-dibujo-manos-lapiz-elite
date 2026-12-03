@@ -771,5 +771,119 @@
         "trazado": "M161 22 L157 72 L169 113 L175 145"
       }
     ]
+  },
+  {
+    "id": "T022",
+    "unidad": "U04",
+    "titulo": "Escafoides · Del arco proximal al lado del pulgar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A011",
+    "archivo": "avance/atlas-carpo.html#T022",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Eje de la primera vista",
+        "indicacion": "Encaja la figura izquierda de un extremo al otro con una línea suave. El tubérculo aparece junto al extremo izquierdo del dibujo. Reserva espacio para la superficie convexa superior.",
+        "trazado": "M60 106 Q121 100 210 94"
+      },
+      {
+        "paso": 2,
+        "titulo": "Superficie hacia el radio",
+        "indicacion": "Sigue la curva rotulada para el radio en la vista izquierda. Compara su altura con la banda inferior. Copia primero el límite de la curva y modela después con dos grises.",
+        "trazado": "M117 88 Q129 44 156 46 Q196 46 218 91"
+      },
+      {
+        "paso": 3,
+        "titulo": "Dos caras en la vista opuesta",
+        "indicacion": "En la figura derecha, distingue la superficie rotulada para el semilunar de la que se indica para el hueso grande. Dales direcciones distintas en un esquema de dos planos.",
+        "trazado": "M327 84 Q347 59 374 76 M350 122 Q387 91 432 107"
+      },
+      {
+        "paso": 4,
+        "titulo": "Vuelta al conjunto",
+        "indicacion": "Abre A005. Coloca el escafoides hacia el lado del pulgar en la fila proximal. Compara la inclinación de su envolvente con el eje largo del antebrazo. Usa la guía para encajar la pieza y revisa el resultado en la vista de conjunto.",
+        "trazado": "M58 107 Q104 81 153 89 L215 94 M114 88 Q132 45 159 47 Q195 49 216 89"
+      }
+    ]
+  },
+  {
+    "id": "T023",
+    "unidad": "U09",
+    "titulo": "Trapecio · Orientar el apoyo del pulgar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A014",
+    "archivo": "avance/atlas-carpo.html#T023",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Contorno de bloque",
+        "indicacion": "Empieza en la vista izquierda. Encaja los límites con cinco segmentos cortos y conserva la diferencia entre el extremo estrecho y la proyección de la derecha.",
+        "trazado": "M94 91 L111 65 L182 37 L213 59 L236 62 L206 140 L142 114 L113 119 Z"
+      },
+      {
+        "paso": 2,
+        "titulo": "Cara del primer metacarpiano",
+        "indicacion": "Busca la superficie rotulada en el borde inferior de la vista izquierda. Dibuja su arco y compara su dirección con la base del bloque. Aplica un gris suave a la cara para que se distinga del borde.",
+        "trazado": "M113 114 Q143 88 181 98 Q200 112 207 137"
+      },
+      {
+        "paso": 3,
+        "titulo": "Rotación de la pieza",
+        "indicacion": "En la vista derecha localiza las caras rotuladas para el escafoides y el trapezoide. Dibuja las dos superficies como masas contiguas y deja libre el área donde sus límites se acercan.",
+        "trazado": "M332 76 Q351 59 378 59 Q399 80 392 123 Q367 139 346 116 Z M395 80 Q429 83 453 106 L452 136 Q422 148 399 123 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dos bloques para el arranque",
+        "indicacion": "Coloca al lado la lámina A016 del primer metacarpiano. Separa las dos piezas mediante una línea de encaje suave y compara su contacto. Repite con dos cuñas simples para preparar el dibujo de la pinza.",
+        "trazado": "M118 114 Q151 88 180 100 Q196 113 206 138 M165 114 L179 151"
+      }
+    ]
+  },
+  {
+    "id": "T024",
+    "unidad": "U09",
+    "titulo": "Primer metacarpiano · Construir una pinza",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A016",
+    "archivo": "avance/atlas-carpo.html#T024",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Base y cabeza",
+        "indicacion": "En la vista izquierda, marca la base ancha situada abajo y la cabeza redondeada de arriba. Vincula ambos extremos por el eje del cuerpo. Comprueba qué anchura máxima corresponde a cada extremo.",
+        "trazado": "M22 254 Q62 234 109 268 M17 25 Q55 8 99 42 M62 253 Q44 164 56 41"
+      },
+      {
+        "paso": 2,
+        "titulo": "Comparar dos vistas",
+        "indicacion": "Usa tres mediciones de ancho en la figura derecha. Colócalas cerca de cada extremo y a media altura. Repite en la otra figura sin igualar ambas siluetas.",
+        "trazado": "M154 42 L224 42 M185 146 L233 146 M153 267 L231 267"
+      },
+      {
+        "paso": 3,
+        "titulo": "Llevar el eje al pulgar",
+        "indicacion": "Mira la base de tu pulgar en reposo. Encaja en una hoja la dirección del metacarpiano desde la muñeca hasta el primer giro del dedo. Añade después las dos falanges mediante dos volúmenes pequeños y comprueba la abertura respecto del índice.",
+        "trazado": "M194 261 Q210 149 191 42 M163 255 Q200 238 230 258"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprobar el contacto",
+        "indicacion": "Junta suavemente pulgar e índice. Haz un segundo dibujo sin cambiar el punto de vista. Compara la orientación del metacarpiano y el espacio entre ambos dedos. Si la pinza parece pegada a la palma, recupera el espacio blanco entre ambos dedos antes de añadir sombra.",
+        "trazado": "M61 253 Q43 155 55 42 M195 259 Q209 153 191 44"
+      }
+    ]
   }
 ]
