@@ -1759,5 +1759,195 @@
         "trazado": "M187 170 Q182 242 208 284 M420 176 Q401 244 432 292"
       }
     ]
+  },
+  {
+    "id": "T048",
+    "unidad": "U15",
+    "titulo": "Agarre anterior · Encajar la mano alrededor del soporte",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A040",
+    "archivo": "avance/atlas-superficie.html#T048",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Sitúa el soporte",
+        "indicacion": "Traza dos verticales para marcar el objeto. Interrúmpelas allí donde la mano lo cubre y deja espacio por encima y por debajo del agarre.",
+        "trazado": "M34 19 L34 36 M34 110 L34 119 M64 17 L64 35 M64 99 L64 115"
+      },
+      {
+        "paso": 2,
+        "titulo": "Encaja el pulgar",
+        "indicacion": "Sigue la curva que cruza por delante del soporte. Simplifica el encuentro del pulgar y la palma en dos masas, y sitúa los dedos que asoman a la izquierda.",
+        "trazado": "M26 39 Q43 30 55 38 Q66 39 80 51 L100 65 M23 40 Q12 56 26 76 Q21 93 33 103"
+      },
+      {
+        "paso": 3,
+        "titulo": "Mide la transición",
+        "indicacion": "Compara el ancho junto a la muñeca con el ancho más cerca del codo. Conserva el estrechamiento detrás del pulgar y el ensanchamiento gradual hacia el brazo.",
+        "trazado": "M119 69 L116 108 M286 84 L285 154"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el contacto",
+        "indicacion": "Dibuja tu mano alrededor de un tubo vacío, desde el lado de la palma. Deja una sombra corta donde un borde se pierde al tocar el tubo. Si el objeto parece flotar, verifica que sus dos tramos visibles estén alineados.",
+        "trazado": "M63 45 Q74 50 81 67 Q91 79 105 85 M59 101 L86 106"
+      }
+    ]
+  },
+  {
+    "id": "T049",
+    "unidad": "U16",
+    "titulo": "Agarre posterior · Agrupar el claroscuro",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A041",
+    "archivo": "avance/atlas-superficie.html#T049",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Lee la silueta",
+        "indicacion": "Empieza en la muñeca junto al objeto y sigue las dos líneas amplias hacia el codo. Marca el ancho del antebrazo en dos lugares antes de copiar los relieves.",
+        "trazado": "M503 68 Q494 83 439 82 Q383 80 323 73 M512 124 Q466 132 420 146 Q365 159 302 151"
+      },
+      {
+        "paso": 2,
+        "titulo": "Localiza el nudillo superior",
+        "indicacion": "Observa la curva alta de la mano junto al tubo. Encájala con una curva sencilla y señala los cambios cortos de dirección del lado derecho que separan los dedos visibles.",
+        "trazado": "M510 67 Q525 44 546 39 Q572 40 583 48 M580 60 L587 68 M583 79 L587 88 M577 101 L583 107"
+      },
+      {
+        "paso": 3,
+        "titulo": "Elige dos valores",
+        "indicacion": "Resume el borde inferior del antebrazo como una masa media. Reserva un valor más oscuro en el encuentro con el soporte y una transición suave junto a la muñeca.",
+        "trazado": "M307 149 Q360 157 415 144 Q484 127 528 128 M545 117 L571 116"
+      },
+      {
+        "paso": 4,
+        "titulo": "Compara con la vista anterior",
+        "indicacion": "Pon al lado A040 y dibuja el mismo agarre observado desde el dorso. Marca dónde se ensancha ahora la mano. Si ambas vistas parecen simétricas, vuelve al giro de la muñeca y comprueba qué parte del pulgar queda visible.",
+        "trazado": "M469 83 L472 131 M513 69 L514 125"
+      }
+    ]
+  },
+  {
+    "id": "T050",
+    "unidad": "U12",
+    "titulo": "Vista anterior · Separar silueta y estructura",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A042",
+    "archivo": "avance/atlas-superficie.html#T050",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Ubica tres referencias",
+        "indicacion": "Marca aproximadamente hombro, codo y muñeca con trazos cortos. Antes de unirlos mide la inclinación general que forman el brazo y el antebrazo hacia la mano.",
+        "trazado": "M539 107 L539 132 M316 119 L316 145 M112 81 L112 116"
+      },
+      {
+        "paso": 2,
+        "titulo": "Dibuja el perfil externo",
+        "indicacion": "Sigue los dos bordes del antebrazo sin trasladar las líneas rojas. Compara la parte estrecha de la muñeca con la zona más ancha cerca del codo.",
+        "trazado": "M90 53 Q109 78 173 75 Q269 73 323 87 M91 121 Q115 115 147 130 Q238 170 320 158"
+      },
+      {
+        "paso": 3,
+        "titulo": "Añade un esquema en vegetal",
+        "indicacion": "Sobre una hoja separada traza un eje desde el codo a la muñeca. Conserva el ángulo aproximado de la mano y marca cómo cambia el ancho antes de que el antebrazo llegue al agarre.",
+        "trazado": "M322 133 Q227 118 111 97 L53 83"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba con otra pose",
+        "indicacion": "Apoya el codo y cambia ligeramente la orientación de la mano. Dibuja una silueta nueva y compara la dirección del agarre con la del antebrazo. Deja el esquema como ayuda de observación y conserva en el dibujo solo lo que ves.",
+        "trazado": "M116 80 L115 119 M62 59 L62 105"
+      }
+    ]
+  },
+  {
+    "id": "T051",
+    "unidad": "U12",
+    "titulo": "Vista posterior · Separar relieve y esquema",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A043",
+    "archivo": "avance/atlas-superficie.html#T051",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja la muñeca",
+        "indicacion": "Localiza el estrechamiento justo antes de la mano, a la derecha del grabado. Compáralo con el ancho en la zona del codo. Dibuja ambas anchuras con dos trazos leves.",
+        "trazado": "M223 57 L223 112 M399 62 L399 103"
+      },
+      {
+        "paso": 2,
+        "titulo": "Sigue la envolvente",
+        "indicacion": "Copia el contorno externo del antebrazo entre esas referencias. Compara el borde alto y el bajo. Conserva la curvatura visible cerca de la unión con la mano.",
+        "trazado": "M220 56 Q258 47 303 61 Q357 65 399 62 Q421 60 434 42 M222 111 Q259 113 312 103 Q361 94 399 101 Q419 107 435 102"
+      },
+      {
+        "paso": 3,
+        "titulo": "Sitúa el eje en otra capa",
+        "indicacion": "Haz un esquema sobre vegetal y marca el recorrido desde el codo hacia la muñeca. Mira cuánto espacio hay entre esa línea y el contorno. Compara la vista anterior A042 antes de dibujar relieves.",
+        "trazado": "M218 84 Q312 86 401 83"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el agarre de perfil",
+        "indicacion": "Dibuja un agarre suave con el dorso hacia ti. Mantén el contorno exterior en el papel y el esquema en el vegetal. Si el perfil calca el eje óseo, amplía el espacio donde observes que el antebrazo gana volumen.",
+        "trazado": "M413 68 Q427 64 440 50 M413 98 Q429 106 451 102"
+      }
+    ]
+  },
+  {
+    "id": "T052",
+    "unidad": "U19",
+    "titulo": "Palma abierta · Dibujar pliegues y cambios de plano",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A044",
+    "archivo": "avance/atlas-superficie.html#T052",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Construye la envolvente",
+        "indicacion": "Copia el ancho de la palma, la separación del pulgar y la altura del dedo medio. Marca con guías discretas dónde acaba la palma y dónde empieza la muñeca.",
+        "trazado": "M87 247 L267 247 M119 385 L245 391 M165 11 L165 174"
+      },
+      {
+        "paso": 2,
+        "titulo": "Agrupa tres masas",
+        "indicacion": "Observa tu palma bajo luz lateral. Marca la zona carnosa del pulgar, el borde del meñique y el centro. Esboza cada una con una mancha amplia, usando la guía solo para ubicar las zonas.",
+        "trazado": "M74 267 Q79 320 121 353 M251 244 Q252 304 231 345 M136 224 Q159 256 179 289"
+      },
+      {
+        "paso": 3,
+        "titulo": "Elige los pliegues visibles",
+        "indicacion": "Comprueba en tu mano dónde los pliegues se reúnen o se separan. Dibuja primero los más visibles y desvanece sus extremos. Las líneas verdes indican qué zonas comparar. Los trazos rojos del grabado muestran arterias.",
+        "trazado": "M99 223 Q157 220 225 270 M124 277 Q157 300 192 306"
+      },
+      {
+        "paso": 4,
+        "titulo": "Gira la palma un poco",
+        "indicacion": "Haz una segunda versión al girar unos grados la muñeca. Revisa qué pliegues pierden contraste con la luz. Si todos conservan la misma fuerza, aclara los extremos y deja una sombra más amplia en el cambio de plano.",
+        "trazado": "M120 374 Q170 398 238 389 M111 205 Q151 212 189 231"
+      }
+    ]
   }
 ]
