@@ -908,5 +908,107 @@
     "sha256": "1fcbd74d19c9214870743d68072b1e31cb7e60bb39b9321aac1c584fdb1442c5",
     "uso": "U08 · U09",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A055",
+    "archivo": "assets/atlas/Gray329.png",
+    "titulo": "Codo · Cara anterior e interna",
+    "vista": "Codo · Cara anterior e interna",
+    "autor": "Henry Vandyke Carter · Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray329.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      313,
+      650
+    ],
+    "sha256": "0aa673980628691a3041fb0396c67644ce76b3c1be87a93e33b1933024ea4858",
+    "uso": "U06 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A056",
+    "archivo": "assets/atlas/Gray330.png",
+    "titulo": "Codo · Cara posterior y externa",
+    "vista": "Codo · Cara posterior y externa",
+    "autor": "Henry Vandyke Carter · Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray330.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      277,
+      613
+    ],
+    "sha256": "793ff69593d7bb084cc3055892b9bca93e087c26fe2c2eb5f6832b2715450855",
+    "uso": "U06 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A057",
+    "archivo": "assets/atlas/Gray331.png",
+    "titulo": "Codo · Volumen de la articulación",
+    "vista": "Codo · Volumen de la articulación",
+    "autor": "Henry Vandyke Carter · Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray331.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      252,
+      550
+    ],
+    "sha256": "c5fb969033afc5ffe1381ccc2af33b98a46ee92f5257420768aa9b87ef49f870",
+    "uso": "U10 · U16",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A058",
+    "archivo": "assets/atlas/Gray811.png",
+    "titulo": "Vista anterior · De la axila a la palma",
+    "vista": "Vista anterior · De la axila a la palma",
+    "autor": "Henry Vandyke Carter · Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray811.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      326,
+      900
+    ],
+    "sha256": "98df6ad11aeaaed60efce4f6eb06407c3eab9d37b2ea4829bb971db977554c62",
+    "uso": "U02 · U13",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A059",
+    "archivo": "assets/atlas/Gray813.png",
+    "titulo": "Vista posterior · El dorso dentro del gesto",
+    "vista": "Vista posterior · El dorso dentro del gesto",
+    "autor": "Henry Vandyke Carter · Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray813.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      283,
+      900
+    ],
+    "sha256": "ce9897fb9fba1543c7eceaff8e67b3a50505c954d59836368acd9f7c52a91e43",
+    "uso": "U12 · U13",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A060",
+    "archivo": "assets/atlas/Gray817.png",
+    "titulo": "Palma profunda · Situar las masas del pulgar y del meñique",
+    "vista": "Palma profunda · Situar las masas del pulgar y del meñique",
+    "autor": "Léo Testut, reproducido en Gray, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray817.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      459,
+      600
+    ],
+    "sha256": "f20db4f327496b0137535491d71832ed296314788bcc4afc65de893e905d0513",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
