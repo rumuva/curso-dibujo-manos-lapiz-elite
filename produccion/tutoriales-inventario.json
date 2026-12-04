@@ -3034,5 +3034,694 @@
         "trazado": "M90 378 Q147 348 185 336 M238 456 L238 528 M304 462 L318 534"
       }
     ]
+  },
+  {
+    "id": "T078",
+    "unidad": "U07",
+    "titulo": "Reducir la mano a tres piezas",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A001",
+      "A006"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T078",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Separa muñeca y palma",
+        "indicacion": "Marca los dos límites entre la parte estrecha y el bloque palmar. Mide cuánto se ensancha este antes de los nudillos.",
+        "zonas": [
+          "25,4,41,38",
+          "29,57,51,39"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Añade la cuña del pulgar",
+        "indicacion": "Agrupa su arranque en una cuña oblicua que salga del bloque. En cada referencia comprueba de qué lado aparece.",
+        "zonas": [
+          "62,8,29,60",
+          "13,27,42,50"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Encaja el abanico",
+        "indicacion": "Une las bases de los cuatro dedos largos y abre cuatro ejes hacia sus puntas. Conserva el desnivel entre nudillos.",
+        "zonas": [
+          "5,37,59,61",
+          "32,1,57,54"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el encaje del natural",
+        "indicacion": "Haz una miniatura de tu palma abierta con las tres piezas. Si el pulgar parece pegado al borde, corrige el inicio de la cuña antes de perfilar la punta.",
+        "zonas": [
+          "5,13,87,85",
+          "15,9,75,77"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T079",
+    "unidad": "U10",
+    "titulo": "Del plano a la mano en tres cuartos",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A002",
+      "A039"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T079",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Ubica la muñeca",
+        "indicacion": "Marca dos puntos a cada lado de la muñeca. Une estos puntos en tu dibujo y compara su dirección con la línea de los nudillos.",
+        "zonas": [
+          "32,2,43,24",
+          "33,20,53,24"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Coloca la segunda cara",
+        "indicacion": "Construye un bloque con plano dorsal y un costado visible. Mira dónde se estrecha al volver hacia el antebrazo. Deja el plano cercano ligeramente más ancho en tu encaje si así lo ves en el modelo.",
+        "zonas": [
+          "28,18,53,32",
+          "34,23,61,57"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Orienta los dedos",
+        "indicacion": "Traza sus ejes a partir del borde del bloque. Compara los huecos que se ven desde la vista oblicua y acorta solo los tramos que realmente se proyectan más cortos.",
+        "zonas": [
+          "10,39,80,56",
+          "28,58,68,39"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con tu mano",
+        "indicacion": "Gira tu mano unos grados sin mover el codo. Repite el bloque y comprueba qué costado desaparece. Si cambia solo la punta de los dedos, recupera el giro desde la muñeca.",
+        "zonas": [
+          "8,14,81,76",
+          "31,25,63,68"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T080",
+    "unidad": "U11",
+    "titulo": "Escorzo · Medir el dedo que apunta hacia ti",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A026",
+      "A027"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T080",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza las bisagras",
+        "indicacion": "Señala los puntos entre falanges y el nudillo. En la lámina lateral mira especialmente el cambio de pendiente entre tramos.",
+        "zonas": [
+          "47,20,36,64",
+          "40,38,33,51"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide las longitudes aparentes",
+        "indicacion": "En tu mano mide la distancia proyectada entre los puntos con el lápiz. Contrasta el dedo de lado con el dedo orientado hacia ti. Registra las medidas sin forzar que coincidan.",
+        "zonas": [
+          "50,24,33,74",
+          "32,46,43,51"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Busca qué queda delante",
+        "indicacion": "En la vista del natural marca cuál de las falanges tapa parte de otra. Dibuja el borde del plano cercano antes de cerrar las líneas del tramo que queda detrás.",
+        "zonas": [
+          "50,72,31,26",
+          "32,65,41,33"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba la punta",
+        "indicacion": "Dibuja dos miniaturas de tu mano. Si el dedo que apunta parece cortado, añade el ancho visible de la yema y comprueba el solape donde esta se une al resto.",
+        "zonas": [
+          "49,79,31,19",
+          "31,81,27,17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T081",
+    "unidad": "U12",
+    "titulo": "Rotar el pulgar · Comparar la base y la punta",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A011",
+      "A016"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T081",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Ubica el lado radial",
+        "indicacion": "Sitúa el escafoides hacia el lado del pulgar en el esquema de muñeca. Observa sus dos vistas para reconocer la misma pieza al cambiar el punto de vista.",
+        "zonas": [
+          "11,19,87,67",
+          "4,66,91,21"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Sigue el primer metacarpiano",
+        "indicacion": "Marca la base y la cabeza en la segunda lámina. Dibuja un eje por vista y toma dos anchos para comparar cuál de los perfiles muestra un costado más ancho.",
+        "zonas": [
+          "13,38,35,47",
+          "4,2,91,85"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Marca el giro del natural",
+        "indicacion": "Apoya el antebrazo y gira la mano unos grados. Mide dónde aparece la punta respecto a la base del pulgar en ambas poses. Dibuja primero la base y añade luego las falanges.",
+        "zonas": [
+          "10,19,38,73",
+          "4,4,91,83"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el hueco",
+        "indicacion": "Compara el intervalo pulgar–índice en tus dos dibujos. Si has movido la punta sin cambiar el hueco, vuelve a medir el ángulo junto a la muñeca.",
+        "zonas": [
+          "10,23,38,64",
+          "3,52,92,35"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T082",
+    "unidad": "U13",
+    "titulo": "Gesto rápido · Tres anclajes antes del contorno",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A043",
+      "A058"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T082",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca un punto por cambio",
+        "indicacion": "Elige tres lugares donde cambie la dirección del conjunto. Traza puntos sobre tu hoja, dejando espacio desde el codo hasta la punta de la mano.",
+        "zonas": [
+          "36,26,63,46",
+          "4,40,67,58"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Conecta con una línea suave",
+        "indicacion": "Dibuja una línea desde el codo a la muñeca y otra desde allí al dedo medio. En tu propio modelo no fijes aún la silueta.",
+        "zonas": [
+          "41,27,57,42",
+          "22,43,48,54"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Añade dos anchos",
+        "indicacion": "Sitúa solo el ancho máximo del antebrazo y el de la muñeca. Comprueba que se ven sus direcciones aunque tapes la mano con vegetal.",
+        "zonas": [
+          "42,28,44,41",
+          "22,41,48,37"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite en menos tiempo",
+        "indicacion": "Haz tres poses propias cómodas de dos minutos cada una. Si el gesto se pierde al oscurecer el contorno, vuelve al trazo de los tres puntos y rescata la dirección inicial.",
+        "zonas": [
+          "42,26,55,43",
+          "16,54,49,44"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T083",
+    "unidad": "U14",
+    "titulo": "De mano abierta a flexión · Dibujar sin perder el origen del dedo",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A044",
+      "A027"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T083",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Fija la muñeca",
+        "indicacion": "Marca su dirección en tu primera silueta. Coloca el punto de arranque del dedo que estudiarás y anótalo en vegetal.",
+        "zonas": [
+          "37,69,43,28",
+          "39,27,32,28"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide el dedo abierto",
+        "indicacion": "Identifica los tres tramos del dedo largo. Señala la yema y las dos articulaciones en el primer boceto. Antes de flexionar guarda una copia del esquema.",
+        "zonas": [
+          "31,2,38,42",
+          "39,47,37,51"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Flexiona y compara",
+        "indicacion": "Flexiona suavemente el dedo sin mover la muñeca. Dibuja su perfil en tres segmentos. Comprueba qué hueco aparece entre el dedo y la palma.",
+        "zonas": [
+          "28,31,53,46",
+          "31,44,45,54"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Superpón los estados",
+        "indicacion": "Pon un vegetal sobre ambos dibujos y compara la dirección del último tramo. Si todo se convierte en una curva uniforme, recupera la posición de las articulaciones antes de remarcar contornos.",
+        "zonas": [
+          "23,24,62,56",
+          "32,40,45,58"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T084",
+    "unidad": "U15",
+    "titulo": "Agarre y contacto · Dónde termina el objeto y empieza la mano",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A040",
+      "A041"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T084",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Mantén el eje del tubo",
+        "indicacion": "Marca dos rectas paralelas y conserva su dirección encima y debajo de la mano. Deja que la silueta interrumpa las rectas donde tapa el tubo.",
+        "zonas": [
+          "3,5,12,35",
+          "88,4,10,75"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Señala las oclusiones",
+        "indicacion": "Dibuja dos interrupciones claras del borde del tubo. Comprueba qué dedo se superpone en cada vista y deja el borde lejano más suave.",
+        "zonas": [
+          "3,9,16,30",
+          "84,16,15,51"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Distingue sombra y contorno",
+        "indicacion": "Dibuja una sombra corta solo donde el modelo muestre contacto. Deja otra sombra más amplia para el giro de la mano. Comprueba que la mano podría soltar el objeto sin perder su forma.",
+        "zonas": [
+          "6,13,16,30",
+          "80,26,19,40"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Prueba tu propia solución",
+        "indicacion": "Dibuja tu mano sosteniendo un tubo vacío y mira el encaje en un espejo. Si el tubo flota, alinea sus tramos visibles y recupera una interrupción de borde.",
+        "zonas": [
+          "3,5,19,37",
+          "78,4,21,75"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T085",
+    "unidad": "U16",
+    "titulo": "Claroscuro · Elegir un borde que se pierda",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A040",
+      "A041"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T085",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Haz una escala corta",
+        "indicacion": "Prepara papel, gris medio y oscuro. En cada grabado señala la transición entre el plano iluminado y el que gira hacia la parte inferior.",
+        "zonas": [
+          "15,21,48,27",
+          "22,36,58,36"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Une las sombras",
+        "indicacion": "Sin dibujar músculos aislados, agrupa la masa inferior del antebrazo. Reserva un espacio claro que indique dónde cambia el plano antes de la mano.",
+        "zonas": [
+          "9,29,52,24",
+          "25,46,62,29"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Suaviza un borde",
+        "indicacion": "Busca en tu modelo un punto donde el borde iluminado se confunda con el fondo. Aligera ahí el contorno y conserva el borde que aclara el agarre.",
+        "zonas": [
+          "9,17,25,26",
+          "73,28,22,34"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba a distancia",
+        "indicacion": "Mira ambos estudios con los ojos entrecerrados. Si cada parte parece una pieza separada, une dos zonas de valor parecido y conserva un solo acento de contacto.",
+        "zonas": [
+          "3,11,45,35",
+          "65,18,34,52"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T086",
+    "unidad": "U19",
+    "titulo": "Pliegues de la palma · Elegir grosor y contraste",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A044",
+      "A007"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T086",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja una palma intacta",
+        "indicacion": "Marca la silueta, la base del pulgar y la muñeca. Lee las dos láminas como referencias internas y deja el dibujo de superficie en una hoja separada.",
+        "zonas": [
+          "16,33,71,49",
+          "19,31,62,60"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Busca un pliegue que cambie de ancho",
+        "indicacion": "Elige en tu mano un pliegue que sea más ancho en un punto y se atenúe en otro. Regístralo con un trazo corto y compara su dirección con la del volumen que lo rodea.",
+        "zonas": [
+          "25,41,47,22",
+          "25,42,48,24"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Prueba una luz lateral",
+        "indicacion": "Gira la mano unos grados y observa qué pliegue pierde contraste. Haz dos muestras pequeñas. En una omite el extremo del pliegue que ves desaparecer.",
+        "zonas": [
+          "21,45,57,34",
+          "22,46,57,33"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Recupera el volumen general",
+        "indicacion": "Mirando tu modelo, vuelve a agrupar los tonos de la base del pulgar y el borde del meñique. Si el dibujo parece un mapa de líneas, aclara las que no cambian la lectura del volumen.",
+        "zonas": [
+          "16,38,68,44",
+          "19,36,61,49"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T087",
+    "unidad": "U21",
+    "titulo": "Detalle del dorso · Jerarquizar relieves y nudillos",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A045",
+      "A002"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T087",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Empieza con cuatro centímetros",
+        "indicacion": "Encaja muñeca, nudillos y puntas con el mínimo de líneas. En la miniatura deja los relieves interiores en una sola masa.",
+        "zonas": [
+          "4,18,94,81",
+          "7,12,86,87"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Amplía un fragmento",
+        "indicacion": "Elige la zona de dos nudillos. Conserva su desnivel y localiza en tu mano qué transiciones se ven desde el mismo lugar.",
+        "zonas": [
+          "19,45,59,22",
+          "25,39,54,19"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Haz una muestra sin perfilar",
+        "indicacion": "Usa el lateral del lápiz para un relieve visible y la punta solo para un solape. Compara cuál de los dos recursos aclara mejor el volumen.",
+        "zonas": [
+          "24,31,44,32",
+          "23,32,56,28"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Vuelve a reducir",
+        "indicacion": "Mira tu ampliación a distancia. Si el relieve compite con los nudillos, aclara la parte donde pierdes su rastro en el modelo. Conserva la dirección del conjunto.",
+        "zonas": [
+          "11,25,72,44",
+          "18,25,65,35"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T088",
+    "unidad": "U25",
+    "titulo": "Un gesto, dos lecturas · La mano que sostiene",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A040",
+      "A041"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T088",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Define la acción visible",
+        "indicacion": "Marca el agarre y el eje del tubo. Escribe dos observaciones verificables, como qué dedo cubre el borde y dónde reaparece el objeto.",
+        "zonas": [
+          "3,5,19,37",
+          "78,4,21,75"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Prueba dos acentos",
+        "indicacion": "Copia dos encuadres con el mismo tamaño. En uno acentúa la sombra de contacto. En el otro resalta un borde que oriente la mirada hacia la muñeca.",
+        "zonas": [
+          "5,12,21,31",
+          "81,22,18,44"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara con una lectura libre",
+        "indicacion": "Muestra los dos dibujos sin título y pide que se describa primero la acción. En solitario escribe dos lecturas y señala qué parte de la imagen sostiene cada una.",
+        "zonas": [
+          "3,10,35,38",
+          "70,10,29,71"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Corrige una pista",
+        "indicacion": "Elige la versión que se entiende mejor a tamaño pequeño. Cambia solo una sombra o un borde y vuelve a comprobar si la acción se reconoce antes que cualquier interpretación.",
+        "zonas": [
+          "3,10,26,33",
+          "78,17,21,55"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T089",
+    "unidad": "U26",
+    "titulo": "Composición · El espacio hacia el que apuntan los dedos",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A044",
+      "A053"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T089",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza la dirección dominante",
+        "indicacion": "Une muñeca y dedo medio con una guía provisional. Marca el pulgar y comprueba qué diagonal crea respecto al eje principal.",
+        "zonas": [
+          "3,1,88,97",
+          "36,48,62,51"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Ensaya dos marcos",
+        "indicacion": "Dibuja un recorte ajustado y otro con espacio hacia el lado del pulgar. Conserva el tamaño de la mano. Mira si alguna punta roza el borde del marco por accidente.",
+        "zonas": [
+          "4,3,85,79",
+          "44,67,54,32"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Comprueba la distribución de valores",
+        "indicacion": "Reduce cada miniatura a claro, gris y oscuro. Compara cómo cambia el centro de interés al mover el margen. Mantén el mismo reparto de sombra si estás comparando solo el recorte.",
+        "zonas": [
+          "19,36,66,45",
+          "44,59,53,33"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Elige al tamaño de salida",
+        "indicacion": "Reduce ambos recortes a la escala a la que los enseñarás. Si los dedos quedan cortados de manera confusa, desplaza el marco y comprueba otra vez antes de corregir la anatomía.",
+        "zonas": [
+          "4,3,86,96",
+          "36,44,62,55"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T090",
+    "unidad": "U28",
+    "titulo": "Estudio final · Del esquema anatómico a una mano del natural",
+    "tipo": "Aplicación al dibujo del natural con dos referencias",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A002",
+      "A041"
+    ],
+    "archivo": "avance/atlas-aplicacion.html#T090",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Selecciona una pose",
+        "indicacion": "Elige tu mano abierta o un agarre suave. Marca en una miniatura la muñeca, los nudillos y las puntas. Usa la referencia ósea para contrastar la dirección de los rayos.",
+        "zonas": [
+          "8,12,84,86",
+          "77,11,21,58"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Construye el volumen",
+        "indicacion": "Encaja la palma como un bloque y separa el primer rayo. Revisa los espacios blancos. En un agarre conserva el eje del objeto antes de añadir sombras.",
+        "zonas": [
+          "10,15,73,53",
+          "79,13,20,56"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Agrupa tres familias de valor",
+        "indicacion": "Reserva papel para la zona clara, usa gris medio para el giro y deja el oscuro para un contacto o solape visible. Señala en qué zona utilizas la referencia histórica.",
+        "zonas": [
+          "16,16,68,54",
+          "66,28,32,41"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Documenta una corrección",
+        "indicacion": "Antes de borrar, copia el estado inicial. Identifica una proporción, un solape o un borde que puedas verificar en tu modelo. Corrígelo y conserva ambas versiones con una frase que explique la diferencia.",
+        "zonas": [
+          "9,13,81,84",
+          "67,17,32,55"
+        ]
+      }
+    ]
   }
 ]
