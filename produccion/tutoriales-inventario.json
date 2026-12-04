@@ -2267,5 +2267,164 @@
         ]
       }
     ]
+  },
+  {
+    "id": "T059",
+    "unidad": "U12",
+    "titulo": "Radio y cúbito · Reconocer ambos huesos al cambiar de vista",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A020",
+      "A021"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T059",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Orienta los extremos",
+        "indicacion": "Localiza el extremo alto del cúbito. Queda a la izquierda en la vista anterior y a la derecha en la posterior. Marca en ambos bocetos la posición aproximada del codo y el lado del pulgar.",
+        "zonas": [
+          "19,4,50,21",
+          "30,2,43,20"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara la muñeca",
+        "indicacion": "Busca el extremo ancho del radio junto a la muñeca. Antes de perfilarlo, mide la anchura del conjunto y sitúa el extremo del cúbito a distinta altura.",
+        "zonas": [
+          "26,82,45,16",
+          "27,80,40,16"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Relaciona los tramos centrales",
+        "indicacion": "Traza dos ejes largos y deja visible el intervalo entre ellos. Observa dónde cambia el ancho de cada pieza y mide ese cambio en dos puntos de cada vista.",
+        "zonas": [
+          "29,26,38,53",
+          "28,25,38,52"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Traslada al natural",
+        "indicacion": "Dibuja tu antebrazo con la palma hacia arriba y repite con el dorso visible manteniendo el codo apoyado. Usa los dos esquemas para orientar los cambios de contorno. Compara los bordes que ganan o pierden anchura.",
+        "zonas": [
+          "26,20,45,75",
+          "26,19,44,74"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T060",
+    "unidad": "U08",
+    "titulo": "Anular y meñique · Organizar el borde de la mano",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A035",
+      "A036"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T060",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Sitúa ambos nudillos",
+        "indicacion": "En las dos láminas las cabezas quedan arriba. En tu mano relajada, encuentra los nudillos del anular y del meñique y dibuja su desnivel desde un mismo punto de vista.",
+        "zonas": [
+          "7,1,80,21",
+          "5,1,91,23"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Distingue las bases",
+        "indicacion": "Mira las caras irregulares de los extremos inferiores. En la lámina del quinto metacarpiano localiza la cara indicada para el ganchoso. Encaja las bases como dos bloques vecinos.",
+        "zonas": [
+          "4,65,84,21",
+          "5,62,90,25"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Traza ejes que se puedan medir",
+        "indicacion": "Copia una vista de cada hueso con un eje y tres medidas de ancho. Después une en un tercer esquema cada base con su nudillo. Comprueba los dos ejes antes de añadir falanges.",
+        "zonas": [
+          "7,15,34,67",
+          "55,16,40,66"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite con un agarre",
+        "indicacion": "Dibuja el lado del meñique de tu mano abierta y al rodear un tubo vacío. Marca los nudillos y compara cómo cambia el contorno. Si el meñique parece desprendido, vuelve a trazar el recorrido desde el carpo.",
+        "zonas": [
+          "4,4,83,82",
+          "4,3,91,86"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T061",
+    "unidad": "U05",
+    "titulo": "Palma y dorso · Seguir recorridos y observar relieves",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A029",
+      "A032"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T061",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza el paso estrecho",
+        "indicacion": "En ambas láminas encuentra la muñeca antes de que las líneas se abran hacia los dedos. Marca su ancho y sitúa el pulgar para orientar cada vista.",
+        "zonas": [
+          "25,61,44,13",
+          "28,59,48,13"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara el abanico",
+        "indicacion": "Elige tres direcciones largas visibles en la disección palmar y tres en la dorsal. Pásalas a vegetal y anota dónde se separan. Respeta las interrupciones de la lectura.",
+        "zonas": [
+          "5,69,89,29",
+          "4,67,92,31"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Comprueba los nudillos",
+        "indicacion": "En un esquema separado, coloca los nudillos antes de terminar el abanico. Compara la inclinación de cada eje con la del dedo al que continúa. Las dos láminas representan poses distintas.",
+        "zonas": [
+          "8,73,76,15",
+          "17,73,77,18"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja en dos capas",
+        "indicacion": "Observa tu mano bajo una luz lateral. Dibuja la silueta y los relieves visibles de la palma y del dorso. Usa el vegetal para comprobar las direcciones internas sin reproducir en la piel todas las líneas de la disección.",
+        "zonas": [
+          "2,65,96,34",
+          "1,65,97,34"
+        ]
+      }
+    ]
   }
 ]
