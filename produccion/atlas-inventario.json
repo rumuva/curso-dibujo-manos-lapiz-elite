@@ -653,5 +653,90 @@
     "sha256": "51a888df9a99735d4d97c5aaf489b5f2819d4de7030326d4893bc7c6bf6b9db4",
     "uso": "U05 · U12",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A040",
+    "archivo": "assets/atlas/Gray1231.png",
+    "titulo": "Relieve anterior · La mano que sostiene",
+    "vista": "Relieve anterior · La mano que sostiene",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray1231.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      600,
+      299
+    ],
+    "sha256": "cb5229dedea9ff8770e662d4c8117c1779e8d973baff8192de5a594aa698d68e",
+    "uso": "U15 · U16",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A041",
+    "archivo": "assets/atlas/Gray1232.png",
+    "titulo": "Relieve posterior · Del codo al agarre",
+    "vista": "Relieve posterior · Del codo al agarre",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray1232.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      600,
+      208
+    ],
+    "sha256": "8084dac0e726345ab28339d806259e43549063f3461f3beaf0762865358bcb12",
+    "uso": "U12 · U15",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A042",
+    "archivo": "assets/atlas/Gray1235.png",
+    "titulo": "Contorno anterior · Relacionar esqueleto y brazo",
+    "vista": "Contorno anterior · Relacionar esqueleto y brazo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray1235.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      600,
+      291
+    ],
+    "sha256": "13c861d3ff85e7877d57db32481203602ae20732f202420358b8519ba7dd2fd4",
+    "uso": "U04 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A043",
+    "archivo": "assets/atlas/Gray1236.png",
+    "titulo": "Contorno posterior · La silueta en dos capas",
+    "vista": "Contorno posterior · La silueta en dos capas",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray1236.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      500,
+      176
+    ],
+    "sha256": "1ebcd05b7e90c9ee92dfc5e8338010f4c819fdd665288c4e0ef2ea8d5a4c8fbf",
+    "uso": "U04 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A044",
+    "archivo": "assets/atlas/Gray1237.png",
+    "titulo": "Palma abierta · Diferenciar pliegues y estructuras internas",
+    "vista": "Palma abierta · Diferenciar pliegues y estructuras internas",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray1237.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      309,
+      500
+    ],
+    "sha256": "60a70e08ca9f888c7ed6ba0cb057e11e0063bd9fff1faf0e6d55d889282f60c8",
+    "uso": "U09 · U19",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
