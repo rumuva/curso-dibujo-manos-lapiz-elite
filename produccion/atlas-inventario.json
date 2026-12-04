@@ -806,5 +806,107 @@
     "sha256": "43dfa2eb9e1fec3cc87d203c535817b6f2cefd999ed382d29be9988fea57bd44",
     "uso": "U02 · U13",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A049",
+    "archivo": "assets/atlas/Gray527.png",
+    "titulo": "Muñeca anterior · Del tramo estrecho al abanico",
+    "vista": "Muñeca anterior · Del tramo estrecho al abanico",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray527.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      283,
+      900
+    ],
+    "sha256": "aeef75484d35b99652bd4266b77dd3e75aec17d75fe417a348c2e444e28f0aaf",
+    "uso": "U09 · U10",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A050",
+    "archivo": "assets/atlas/Gray528.png",
+    "titulo": "Plano profundo anterior · Separar el eje y el contorno",
+    "vista": "Plano profundo anterior · Separar el eje y el contorno",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray528.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      415,
+      900
+    ],
+    "sha256": "4840ab98a45fb8adf8e926b2f0cef01dfc4dd5cbebbcbc7d9df418c00a897da6",
+    "uso": "U05 · U10",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A051",
+    "archivo": "assets/atlas/Gray529.png",
+    "titulo": "Dorso y antebrazo · Llevar el gesto hasta las puntas",
+    "vista": "Dorso y antebrazo · Llevar el gesto hasta las puntas",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray529.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      479,
+      900
+    ],
+    "sha256": "45dc71b06cea8e19cb493ebea1094d4ad8df3ead53780b3ffbe43966ade418c6",
+    "uso": "U12 · U13",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A052",
+    "archivo": "assets/atlas/Gray812.png",
+    "titulo": "Vista anterior · Medir el borde del pulgar",
+    "vista": "Vista anterior · Medir el borde del pulgar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray812.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      371,
+      800
+    ],
+    "sha256": "c237bc3b08140606baa65303fc294091f006516bbb00d1f5675180a544e4b80b",
+    "uso": "U09 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A053",
+    "archivo": "assets/atlas/Gray814.png",
+    "titulo": "Vista posterior · Medir asimetrías de la silueta",
+    "vista": "Vista posterior · Medir asimetrías de la silueta",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray814.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      345,
+      800
+    ],
+    "sha256": "758b97c3e03b93020762e5f3912cabbdce7e052bd4a7f615cf1ccb61f80b0d2f",
+    "uso": "U02 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A054",
+    "archivo": "assets/atlas/Gray815.png",
+    "titulo": "Palma · Construir los huecos entre los dedos",
+    "vista": "Palma · Construir los huecos entre los dedos",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray815.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      475,
+      600
+    ],
+    "sha256": "1fcbd74d19c9214870743d68072b1e31cb7e60bb39b9321aac1c584fdb1442c5",
+    "uso": "U08 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
