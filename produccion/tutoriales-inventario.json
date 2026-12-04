@@ -1949,5 +1949,164 @@
         "trazado": "M120 374 Q170 398 238 389 M111 205 Q151 212 189 231"
       }
     ]
+  },
+  {
+    "id": "T053",
+    "unidad": "U08",
+    "titulo": "Palma y dorso · Reconocer los mismos rayos",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A001",
+      "A002"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T053",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Orienta las dos vistas",
+        "indicacion": "Empieza por el pulgar. Queda a la derecha en la vista palmar y a la izquierda en la dorsal. Señálalo en cada boceto antes de trazar los demás dedos.",
+        "zonas": [
+          "62,8,29,60",
+          "9,11,28,49"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Encuentra el rayo central",
+        "indicacion": "Sigue el dedo medio desde el carpo hasta la última falange en ambas vistas. Dibuja su eje y coloca una marca en el encuentro entre metacarpiano y dedo.",
+        "zonas": [
+          "35,18,20,81",
+          "40,19,17,80"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara la línea de nudillos",
+        "indicacion": "Une con lápiz suave las cabezas de los cuatro metacarpianos largos. Compara los desniveles en cada vista y comprueba que la guía pasa por las articulaciones.",
+        "zonas": [
+          "19,38,47,18",
+          "27,37,51,17"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Traslada al dibujo del natural",
+        "indicacion": "Haz dos siluetas de tu mano extendida, una por cada cara. Localiza pulgar, dedo medio y nudillos sobre vegetal. Si ambos esquemas parecen reflejos idénticos, observa qué relieves cambian al girar y corrige un borde en cada dibujo.",
+        "zonas": [
+          "5,19,85,79",
+          "8,13,80,86"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T054",
+    "unidad": "U15",
+    "titulo": "El mismo objeto · Comparar el agarre por dos caras",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A040",
+      "A041"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T054",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Fija el soporte",
+        "indicacion": "Encaja el tubo con dos verticales. Marca dónde reaparece por encima y por debajo de la mano. Conserva la dirección del objeto en los dos dibujos.",
+        "zonas": [
+          "3,5,12,35",
+          "88,4,10,75"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Busca el perfil que tapa el tubo",
+        "indicacion": "Marca el contorno que interrumpe las rectas del tubo. En la vista anterior observa el pulgar que cruza por delante. En la posterior observa cómo los dedos cierran el perfil exterior.",
+        "zonas": [
+          "3,9,16,30",
+          "84,16,15,51"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Relaciona el agarre con la muñeca",
+        "indicacion": "Compara la anchura del puño con el tramo estrecho que lo une al antebrazo. Añade una sombra corta donde el tubo toca la mano y otra más suave para el giro de la muñeca.",
+        "zonas": [
+          "9,19,15,22",
+          "76,32,14,34"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite con tu mano",
+        "indicacion": "Sostén un tubo vacío sin apretar y haz dos dibujos. Si el tubo parece flotar, prolonga sus bordes visibles sobre vegetal y comprueba que coinciden a ambos lados de la mano.",
+        "zonas": [
+          "3,5,19,37",
+          "78,4,21,75"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T055",
+    "unidad": "U19",
+    "titulo": "De la palma abierta al agarre · Volumen y espacios",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A044",
+      "A040"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T055",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca tres referencias",
+        "indicacion": "En la lámina de la palma identifica la muñeca, la base del pulgar y el arranque de los dedos largos. En el agarre vuelve a buscar esas zonas en el contorno visible.",
+        "zonas": [
+          "17,35,67,48",
+          "3,8,19,33"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara los huecos",
+        "indicacion": "En la mano abierta registra el espacio entre el pulgar y el índice. En el agarre, localiza dónde el tubo ocupa parte de ese espacio. Dibuja los huecos como formas de papel antes de sombrear.",
+        "zonas": [
+          "13,27,24,35",
+          "3,6,12,31"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Agrupa la luz",
+        "indicacion": "En tu modelo, ilumina la palma abierta y agrupa su centro y los bordes en tres valores. Mantén la misma luz al cerrar la mano. En el segundo dibujo comprueba dónde aparece una sombra corta por contacto.",
+        "zonas": [
+          "22,40,58,39",
+          "7,12,15,26"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Compara los dos dibujos",
+        "indicacion": "Tapa los detalles interiores de ambos bocetos con vegetal. Comprueba si la silueta basta para distinguir las dos poses. Recupera solo los pliegues visibles y una o dos sombras que aclaren el contacto con el tubo.",
+        "zonas": [
+          "4,1,87,98",
+          "3,5,21,37"
+        ]
+      }
+    ]
   }
 ]
