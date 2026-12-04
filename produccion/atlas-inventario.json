@@ -738,5 +738,73 @@
     "sha256": "60a70e08ca9f888c7ed6ba0cb057e11e0063bd9fff1faf0e6d55d889282f60c8",
     "uso": "U09 · U19",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A045",
+    "archivo": "assets/atlas/Gray573.png",
+    "titulo": "Dorso de la mano · Relieves y recorridos visibles",
+    "vista": "Dorso de la mano · Relieves y recorridos visibles",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray573.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      400,
+      528
+    ],
+    "sha256": "5bd10d9a4762fabaf5c4b1a8e548d1b064e252ba765609e1ff5e91fca654417a",
+    "uso": "U19 · U21",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A046",
+    "archivo": "assets/atlas/Gray574.png",
+    "titulo": "Del brazo al dorso · Continuidad de la silueta",
+    "vista": "Del brazo al dorso · Continuidad de la silueta",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray574.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      267,
+      700
+    ],
+    "sha256": "1194a0816a5d9d867b88085618bd834605666c085856eb5b56be8f363f58518f",
+    "uso": "U10 · U19",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A047",
+    "archivo": "assets/atlas/Gray575.png",
+    "titulo": "Pliegue del codo · Pasar del brazo al antebrazo",
+    "vista": "Pliegue del codo · Pasar del brazo al antebrazo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray575.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      364,
+      500
+    ],
+    "sha256": "d6f9ad562e607d78c6865256fe6b550b809fd572aca3d88ef77e99cc7b3d6d46",
+    "uso": "U12 · U16",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A048",
+    "archivo": "assets/atlas/Gray818.png",
+    "titulo": "Brazo y antebrazo · Del hombro a la mano",
+    "vista": "Brazo y antebrazo · Del hombro a la mano",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray818.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      374,
+      800
+    ],
+    "sha256": "43dfa2eb9e1fec3cc87d203c535817b6f2cefd999ed382d29be9988fea57bd44",
+    "uso": "U02 · U13",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
