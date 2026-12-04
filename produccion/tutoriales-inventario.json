@@ -2578,5 +2578,233 @@
         "trazado": "M191 144 Q221 248 202 392 Q206 512 243 664 L254 760"
       }
     ]
+  },
+  {
+    "id": "T066",
+    "unidad": "U06",
+    "titulo": "Codo anterior · Unir dos masas",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A055",
+    "archivo": "avance/atlas-gesto-profundo.html#T066",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Ubica el eje del brazo",
+        "indicacion": "Marca la inclinación del húmero en la parte superior de la lámina. Termina la línea antes de atravesar toda la articulación.",
+        "trazado": "M254 46 L182 169"
+      },
+      {
+        "paso": 2,
+        "titulo": "Encaja el ancho de la unión",
+        "indicacion": "Toma una medida transversal a media altura. Comprueba qué lado sobresale antes de dibujar el contorno. Las fibras internas solo sirven como referencia de estudio.",
+        "trazado": "M28 228 L272 228"
+      },
+      {
+        "paso": 3,
+        "titulo": "Conecta el antebrazo",
+        "indicacion": "Dibuja los dos ejes que salen de la zona articular y conserva su separación hacia el borde inferior.",
+        "trazado": "M88 338 Q97 468 116 624 M213 358 Q235 507 247 624"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba una flexión suave",
+        "indicacion": "Dibuja tu codo ligeramente doblado. Une el brazo y el antebrazo antes de sombrear. Si la unión parece una bola añadida, conserva solo el resalte que aparezca en la silueta.",
+        "trazado": "M81 169 Q41 202 50 312 Q56 370 72 442"
+      }
+    ]
+  },
+  {
+    "id": "T067",
+    "unidad": "U12",
+    "titulo": "Codo posterior · Localizar el relieve al girar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A056",
+    "archivo": "avance/atlas-gesto-profundo.html#T067",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca la referencia posterior",
+        "indicacion": "En esta vista localiza el extremo alto del cúbito a la derecha. Coloca una marca donde sobresale junto a la unión.",
+        "trazado": "M202 245 Q238 233 260 264"
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide el contorno vecino",
+        "indicacion": "Sigue el borde opuesto desde el brazo hasta el inicio del antebrazo. Anota el punto donde cambia su inclinación.",
+        "trazado": "M53 67 Q72 153 58 208 Q17 276 39 313"
+      },
+      {
+        "paso": 3,
+        "titulo": "Construye los dos tramos",
+        "indicacion": "Traza dos direcciones largas desde la unión hacia la parte inferior. Compara los anchos por debajo del codo y decide dónde se estrecha cada pieza.",
+        "trazado": "M89 417 Q58 490 55 595 M213 300 Q191 454 163 588"
+      },
+      {
+        "paso": 4,
+        "titulo": "Compara con la vista anterior",
+        "indicacion": "Pon tu esquema junto a A055 y dibuja tu codo desde atrás. Conserva el mismo grado de flexión. Si ambos perfiles se parecen demasiado, vuelve a observar en qué cara sobresale la punta del codo.",
+        "trazado": "M235 257 Q271 270 255 331 Q238 368 224 386"
+      }
+    ]
+  },
+  {
+    "id": "T068",
+    "unidad": "U16",
+    "titulo": "Codo en volumen · Un cambio de luz entre dos planos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A057",
+    "archivo": "avance/atlas-gesto-profundo.html#T068",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja la dirección superior",
+        "indicacion": "Traza una línea por el centro de la masa del brazo, que se inclina hacia la parte superior derecha. Delimita su anchura antes de acercarte al codo.",
+        "trazado": "M181 22 Q154 110 116 176"
+      },
+      {
+        "paso": 2,
+        "titulo": "Aísla la zona de unión",
+        "indicacion": "Usa el área azul para localizar la cápsula articular distendida del grabado. Dibuja una envolvente baja y observa la diferencia de anchura respecto a los tramos vecinos.",
+        "trazado": "M20 253 Q48 242 88 220 Q118 154 156 192 Q197 154 212 220 Q242 258 227 302 L199 330 L33 314 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Recupera la salida del antebrazo",
+        "indicacion": "Marca los ejes cortos de los huesos que bajan. Compara el ensanchamiento de la articulación con el ancho del conjunto en la parte inferior.",
+        "trazado": "M86 324 L108 528 M156 380 Q164 456 202 534 M73 522 L222 522"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja una sombra del natural",
+        "indicacion": "Ilumina lateralmente tu codo. Sitúa una sombra en el cambio de plano y suaviza el borde donde la superficie siga girando. El azul ayuda a estudiar el volumen interno.",
+        "trazado": "M23 286 Q83 330 139 308 Q186 297 224 280"
+      }
+    ]
+  },
+  {
+    "id": "T069",
+    "unidad": "U13",
+    "titulo": "Gesto anterior · Conectar el brazo con la palma",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A058",
+    "archivo": "avance/atlas-gesto-profundo.html#T069",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Elige cuatro referencias",
+        "indicacion": "Marca aproximadamente hombro, codo, muñeca y punta del dedo medio en la silueta. Dibuja los puntos con lápiz suave antes de unirlos.",
+        "trazado": "M205 81 L222 81 M150 414 L166 414 M124 648 L140 648 M124 873 L140 873"
+      },
+      {
+        "paso": 2,
+        "titulo": "Une hombro, codo y muñeca",
+        "indicacion": "Traza una línea de gesto que cambie de dirección en el codo y continúe hacia la muñeca. Déjala separada de las líneas internas del grabado.",
+        "trazado": "M209 81 Q163 189 170 297 Q160 360 156 414 Q150 522 130 648"
+      },
+      {
+        "paso": 3,
+        "titulo": "Mide la longitud de la mano",
+        "indicacion": "Compara la longitud de la mano desde la muñeca hasta el dedo medio con la longitud proyectada del antebrazo. Comprueba la proporción antes de calcular el ancho de la palma.",
+        "trazado": "M156 414 L130 648 M130 648 L130 873"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja del natural con la palma visible",
+        "indicacion": "Haz una silueta rápida sin sombrear. Si la mano parece separada del brazo, vuelve a encajar la muñeca y prolonga su dirección hacia el centro de la palma.",
+        "trazado": "M130 648 L117 738 L130 873 M121 720 L65 729 L20 774"
+      }
+    ]
+  },
+  {
+    "id": "T070",
+    "unidad": "U12",
+    "titulo": "Gesto posterior · Mantener la dirección al girar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A059",
+    "archivo": "avance/atlas-gesto-profundo.html#T070",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Fija el lado del pulgar",
+        "indicacion": "Localiza el pulgar que se abre a la derecha y el dedo medio hacia el centro. Marca ambos antes de construir el encaje dorsal.",
+        "trazado": "M164 702 L260 765 M136 756 L156 882"
+      },
+      {
+        "paso": 2,
+        "titulo": "Traza el gesto por tramos",
+        "indicacion": "Une el centro del brazo con el codo, la muñeca y la mano. Conserva la dirección de cada tramo. Evita que el eje cambie de golpe al llegar a la muñeca.",
+        "trazado": "M147 117 Q150 243 102 378 Q108 486 122 567 L130 684 L144 819"
+      },
+      {
+        "paso": 3,
+        "titulo": "Toma dos anchuras",
+        "indicacion": "Compara el ancho del antebrazo a media altura con el ancho justo antes de la mano. Marca también el borde que se abre hacia el pulgar.",
+        "trazado": "M65 468 L164 468 M99 666 L170 666 M170 675 L212 711"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el cambio de cara",
+        "indicacion": "Pasa de A058 a esta vista posterior y repite ambos esquemas en tu modelo. Ajusta el borde que se acorta al girar y comprueba la continuidad de la muñeca antes de dibujar las uñas.",
+        "trazado": "M99 621 Q110 666 93 729 M173 621 Q164 666 187 693"
+      }
+    ]
+  },
+  {
+    "id": "T071",
+    "unidad": "U09",
+    "titulo": "Palma · Diferenciar la base del pulgar y la del meñique",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A060",
+    "archivo": "avance/atlas-gesto-profundo.html#T071",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Localiza los dos lados",
+        "indicacion": "Señala la base del pulgar a la izquierda y el borde del meñique a la derecha. Encaja primero el ancho de la muñeca y después el de la palma.",
+        "trazado": "M197 192 L330 192 M110 288 L367 288"
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara las inclinaciones",
+        "indicacion": "Traza un eje oblicuo en el lado del pulgar y otro más vertical en el lado del meñique. Observa dónde se separan de la muñeca antes de dibujar el contorno de piel.",
+        "trazado": "M239 204 Q193 264 138 294 M312 210 Q335 282 358 348"
+      },
+      {
+        "paso": 3,
+        "titulo": "Sitúa el espacio del pulgar",
+        "indicacion": "Sigue el perfil desde la punta del pulgar hasta la separación con el índice. Copia el espacio blanco en otra hoja antes de completar la silueta.",
+        "trazado": "M50 402 Q96 384 161 336 Q179 348 188 390"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con tu palma",
+        "indicacion": "Ilumina tu mano de lado y dibuja las dos masas. Si las dos tienen el mismo tamaño y valor, vuelve a medir su anchura y suaviza únicamente el borde que veas perderse.",
+        "trazado": "M129 276 Q151 294 133 324 M317 228 Q353 276 358 330"
+      }
+    ]
   }
 ]
