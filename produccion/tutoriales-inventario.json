@@ -1303,5 +1303,157 @@
         "trazado": "M122 120 L190 120 M121 301 L185 301 M127 442 L181 442"
       }
     ]
+  },
+  {
+    "id": "T036",
+    "unidad": "U05",
+    "titulo": "Masa anterior · Encajar del codo a la muñeca",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A028",
+    "archivo": "avance/atlas-tendones.html#T036",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos anchos de partida",
+        "indicacion": "Marca la anchura del grupo muscular en el tercio superior y la del conjunto tendinoso cerca de la muñeca. Compara estas medidas antes de dibujar el contorno.",
+        "trazado": "M42 224 L211 224 M78 612 L185 612"
+      },
+      {
+        "paso": 2,
+        "titulo": "Envolvente asimétrica",
+        "indicacion": "Sigue ambos lados desde la zona del codo. Observa cómo el borde derecho se abre en el tercio superior y vuelve hacia el centro antes de la muñeca.",
+        "trazado": "M66 41 Q57 144 39 265 Q34 369 71 519 L80 619 M185 38 Q182 103 210 159 Q224 243 193 360 L181 619"
+      },
+      {
+        "paso": 3,
+        "titulo": "Del vientre al tendón",
+        "indicacion": "Elige dos recorridos largos. Marca el cambio de anchura al pasar de la zona rojiza a la zona clara. Comprueba que los cambios ocurren a alturas distintas.",
+        "trazado": "M174 179 Q204 290 181 382 Q171 438 171 529 L165 598 M73 224 Q79 297 97 349 Q115 415 129 503 L139 593"
+      },
+      {
+        "paso": 4,
+        "titulo": "Estudio del natural",
+        "indicacion": "Con la palma hacia arriba, dibuja un antebrazo en dos minutos. Marca el ancho máximo y el estrechamiento de la muñeca. Aplica una sombra amplia antes de buscar los relieves que puedas ver.",
+        "trazado": "M43 235 L210 235 M75 531 L188 531 M80 616 L185 616"
+      }
+    ]
+  },
+  {
+    "id": "T037",
+    "unidad": "U15",
+    "titulo": "Flexores profundos · Del antebrazo a un agarre",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A029",
+    "archivo": "avance/atlas-tendones.html#T037",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra los recorridos largos",
+        "indicacion": "Sitúa dos líneas desde la zona media del antebrazo hacia la muñeca. Comprueba que llegan juntas a su zona estrecha.",
+        "trazado": "M95 238 Q102 416 120 516 L140 669 M160 240 Q149 389 165 529 L171 680"
+      },
+      {
+        "paso": 2,
+        "titulo": "Dibuja el paso estrecho",
+        "indicacion": "Marca una guía transversal a la altura de la muñeca. Compara con el ancho que ocupan las direcciones al pasar hacia la palma.",
+        "trazado": "M102 678 L218 673 M62 764 L260 765"
+      },
+      {
+        "paso": 3,
+        "titulo": "Abre el abanico",
+        "indicacion": "Sigue tres direcciones desde la muñeca hacia los dedos largos. Dibuja primero sus ejes y comprueba la separación antes de detallar las formas.",
+        "trazado": "M151 689 Q111 767 80 845 M158 689 Q149 787 138 936 M171 691 Q185 785 187 915"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el agarre",
+        "indicacion": "Rodea un tubo de cartón vacío con tu mano y dibuja su silueta. Señala dónde desaparece el tubo detrás de los dedos. Usa el abanico para ordenar direcciones en el esquema y recupera en el dibujo solo los relieves que observes.",
+        "trazado": "M151 689 Q111 767 80 845 M158 689 Q149 787 138 936 M171 691 Q185 785 187 915 M158 689 Q202 767 289 816"
+      }
+    ]
+  },
+  {
+    "id": "T038",
+    "unidad": "U08",
+    "titulo": "Extensores · Del paso de la muñeca al dorso",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A032",
+    "archivo": "avance/atlas-tendones.html#T038",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca la transición",
+        "indicacion": "Traza dos líneas a ambos lados del centro del antebrazo. Observa cómo las zonas claras se acercan al llegar a la muñeca. Sitúa una guía transversal para comparar el ancho.",
+        "trazado": "M165 341 Q171 535 165 729 L151 799 M257 320 Q275 530 246 713 L239 790 M133 774 L264 774"
+      },
+      {
+        "paso": 2,
+        "titulo": "Separa las direcciones",
+        "indicacion": "En el dorso, elige tres recorridos que se abran desde la muñeca hacia los dedos. Marca primero las diagonales grandes y evita copiar todas las líneas pequeñas del grabado.",
+        "trazado": "M190 790 Q178 927 174 1056 M221 792 Q232 921 239 1070 M246 790 Q275 921 316 1027"
+      },
+      {
+        "paso": 3,
+        "titulo": "Sitúa los nudillos",
+        "indicacion": "Marca los encuentros entre metacarpianos y dedos como referencias de encaje. Compara sus alturas en esta pose y usa una línea quebrada provisional para relacionarlos.",
+        "trazado": "M144 982 L185 1015 L239 1018 L289 982"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con el dorso real",
+        "indicacion": "Con luz lateral, extiende suavemente los dedos. Haz un primer dibujo con masas de valor y usa el segundo para marcar solo dos o tres relieves que puedas seguir con la vista. Comprueba que cada uno se orienta hacia el dedo que corresponde.",
+        "trazado": "M190 790 Q178 923 178 1009 M221 792 Q230 907 239 1015 M246 790 Q271 905 289 984"
+      }
+    ]
+  },
+  {
+    "id": "T039",
+    "unidad": "U09",
+    "titulo": "Plano profundo · Encajar la salida hacia el pulgar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A033",
+    "archivo": "avance/atlas-tendones.html#T039",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Establece el eje principal",
+        "indicacion": "Sitúa un eje desde el centro del antebrazo hacia la muñeca. Marca el tramo donde el grupo de formas se estrecha. Usa este eje para medir las demás direcciones.",
+        "trazado": "M277 228 Q259 525 236 735 L211 893"
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara la diagonal",
+        "indicacion": "Busca las líneas que se separan hacia el pulgar, a la izquierda de la lámina. Sigue una de ellas desde el antebrazo hasta el costado de la mano y compárala con el eje anterior.",
+        "trazado": "M222 530 Q185 698 160 809 Q121 911 31 1045"
+      },
+      {
+        "paso": 3,
+        "titulo": "Dos direcciones en la mano",
+        "indicacion": "Traza un eje hacia el pulgar y otro hacia el dedo medio. Marca la abertura entre ambos. En tu esquema distingue la dirección hacia la base del pulgar de la que lleva a su extremo.",
+        "trazado": "M209 881 L119 961 L27 1047 M209 881 L244 981 L261 1090"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja el cambio de plano",
+        "indicacion": "Observa tu mano con el pulgar separado. Encaja el borde desde la muñeca hasta el inicio del pulgar. Comprueba con la sombra cómo gira la superficie. Si aparece un ángulo brusco, vuelve a medir dónde empieza a desviarse el contorno.",
+        "trazado": "M203 854 Q158 918 127 961 Q84 989 33 1045"
+      }
+    ]
   }
 ]
