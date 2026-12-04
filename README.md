@@ -6,7 +6,7 @@ Docente: Rubén Muñoz Valadés. Objetivo: 300 horas y 30 unidades, nivel avanza
 
 ## Revisión U01–U30 · 3 de diciembre de 2026
 
-Las 30 unidades cubren 300 horas previstas, 150 ejercicios principales, 90 tareas integradas, 30 demostraciones textuales, 150 preguntas y 30 infografías conceptuales. Las soluciones de taller quedan fuera del campus. El cuestionario formativo se corrige localmente con un umbral de 4 sobre 5. Los tiempos aún requieren pilotaje.
+Las 30 unidades cubren 300 horas previstas, 150 ejercicios principales, 90 tareas integradas, 30 demostraciones textuales, 150 preguntas y 30 infografías conceptuales. Las soluciones de taller quedan fuera del campus. La autoevaluación de unidad se corrige localmente con un umbral de 4 de 5. La evaluación final combina diez casos y el dossier de taller dentro de los 60 minutos reservados. Los tiempos aún requieren pilotaje.
 
 [Campus](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Atlas interactivo](avance/atlas.html) · [Diez proyectos de taller](avance/proyectos.html) · [Proyecto final y portfolio](avance/Proyecto_final.html) · [Glosario](avance/Glosario.html) · [Fuentes](fuentes.md)
 
