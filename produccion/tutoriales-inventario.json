@@ -1455,5 +1455,119 @@
         "trazado": "M203 854 Q158 918 127 961 Q84 989 33 1045"
       }
     ]
+  },
+  {
+    "id": "T040",
+    "unidad": "U09",
+    "titulo": "Base del pulgar · Construir la cuña entre dos dedos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A030",
+    "archivo": "avance/atlas-tendones.html#T040",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca los dos ejes",
+        "indicacion": "En la lámina el pulgar queda a la derecha y el índice a la izquierda. Traza una dirección desde la base hasta el extremo de cada dedo y compara la diferencia de longitud aparente.",
+        "trazado": "M270 25 Q286 156 298 309 M183 35 Q171 255 185 383 L207 449"
+      },
+      {
+        "paso": 2,
+        "titulo": "Encaja el primer espacio",
+        "indicacion": "Delimita la masa rojiza del primer interóseo dorsal, entre las bases de los dos dedos. Simplifícala como una cuña alargada que se estrecha al descender en esta vista.",
+        "trazado": "M200 86 Q222 55 245 81 Q269 116 248 163 Q228 202 209 215 Q191 160 200 86 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Distingue masa y recorrido",
+        "indicacion": "Indica con una línea fina un tendón que recorre el pulgar y usa una mancha ancha para la cuña del paso anterior. Compara los bordes de ambos recursos antes de añadir detalle.",
+        "trazado": "M273 128 Q277 169 292 211 L298 277 M201 90 Q217 153 212 202"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta una pinza del natural",
+        "indicacion": "Haz dos croquis del mismo tamaño, con la mano abierta y con pulgar e índice en contacto suave. Compara la silueta y el claro entre los dos dedos. Si la cuña domina la mancha, aclara su borde y comprueba el dibujo con luz lateral.",
+        "trazado": "M249 212 Q237 264 224 290 Q216 312 211 336"
+      }
+    ]
+  },
+  {
+    "id": "T041",
+    "unidad": "U10",
+    "titulo": "Sección transversal · Dibujar el grosor en tres cuartos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A031",
+    "archivo": "avance/atlas-tendones.html#T041",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Mide la envolvente",
+        "indicacion": "Marca los extremos laterales y la altura del contorno. Compara la relación de ancho y alto y dibuja una envolvente irregular de cuatro curvas amplias.",
+        "trazado": "M136 211 L426 211 M286 79 L286 328"
+      },
+      {
+        "paso": 2,
+        "titulo": "Sitúa las dos piezas óseas",
+        "indicacion": "Localiza el radio a la izquierda y el cúbito a la derecha. Comprueba el desnivel de sus centros en la imagen y deja visible el tejido que los separa.",
+        "trazado": "M194 221 Q200 203 226 208 L251 220 Q237 245 216 255 Q194 250 194 221 Z M292 234 Q319 223 335 238 Q355 253 346 268 Q331 281 311 277 Z"
+      },
+      {
+        "paso": 3,
+        "titulo": "Divide el grosor en masas",
+        "indicacion": "Toma el contorno completo como límite. Agrupa la zona superior y la inferior con dos valores y deja las divisiones pequeñas para el esquema de estudio. Compara el grosor a ambos lados del centro.",
+        "trazado": "M145 226 Q245 178 421 220 M171 289 Q260 343 391 286"
+      },
+      {
+        "paso": 4,
+        "titulo": "Traslada el volumen",
+        "indicacion": "Dibuja tu antebrazo en tres cuartos. Usa la sección como guía temporal para decidir qué plano recibe luz y dónde gira hacia la sombra. Compara el ancho del mismo tramo en tu dibujo y en el modelo.",
+        "trazado": "M151 167 Q255 125 410 166 M149 246 Q283 295 409 245"
+      }
+    ]
+  },
+  {
+    "id": "T042",
+    "unidad": "U12",
+    "titulo": "Supinador · Mostrar el giro desde el antebrazo",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A034",
+    "archivo": "avance/atlas-tendones.html#T042",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Alinea codo y muñeca",
+        "indicacion": "Marca la dirección del antebrazo en la lámina desde el codo hacia los extremos cortados que aparecen abajo. Sitúa esos extremos a distinta altura y deja espacio al cambiar de dirección.",
+        "trazado": "M81 168 Q102 304 126 415 L133 531"
+      },
+      {
+        "paso": 2,
+        "titulo": "Localiza la banda oblicua",
+        "indicacion": "Sigue la zona rojiza que envuelve el radio cerca del codo. Copia dos guías cortas de su dirección, comparándolas con el eje largo del antebrazo.",
+        "trazado": "M89 238 Q119 270 150 338 M91 290 Q121 336 164 370"
+      },
+      {
+        "paso": 3,
+        "titulo": "Representa el giro con planos",
+        "indicacion": "Dibuja un cilindro de papel y coloca una banda oblicua en su superficie. Gíralo y observa cómo cambia la dirección aparente de la banda. En la lámina compara el plano ancho visible con el costado estrecho.",
+        "trazado": "M58 249 Q78 307 113 359 M118 220 Q142 251 154 293"
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite con el codo apoyado",
+        "indicacion": "Dibuja dos poses del antebrazo desde el mismo lugar, una con la palma hacia arriba y otra con la palma hacia dentro. Conserva el punto del codo y mide de nuevo el ancho cerca de la muñeca. Si solo cambia la mano, revisa los planos intermedios.",
+        "trazado": "M63 187 Q62 317 115 404 L158 514 M143 202 Q161 317 184 413 L198 519"
+      }
+    ]
   }
 ]
