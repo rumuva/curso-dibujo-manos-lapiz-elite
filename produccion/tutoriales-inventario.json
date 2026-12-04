@@ -2108,5 +2108,164 @@
         ]
       }
     ]
+  },
+  {
+    "id": "T056",
+    "unidad": "U08",
+    "titulo": "Un dedo de frente y de perfil",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A026",
+      "A027"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T056",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra el nudillo",
+        "indicacion": "Localiza el encuentro de la primera falange con el metacarpiano en cada imagen. Haz una marca transversal en ambos bocetos antes de medir el dedo.",
+        "zonas": [
+          "39,10,57,20",
+          "40,32,31,20"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide cada tramo",
+        "indicacion": "Desde el nudillo, marca las dos articulaciones siguientes y la punta. Compara los largos dentro de cada vista. La proyección de perfil puede cambiar la longitud aparente.",
+        "zonas": [
+          "48,23,34,76",
+          "32,46,43,52"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Encaja el giro de perfil",
+        "indicacion": "Une las marcas con líneas rectas provisionales. Compara las pendientes de los tres tramos y suaviza sus encuentros solo después de comprobar el encaje.",
+        "zonas": [
+          "49,49,32,49",
+          "32,64,40,34"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba los pliegues del natural",
+        "indicacion": "Dibuja tu dedo de lado y por la palma sin cambiar su flexión. Marca en vegetal las articulaciones y observa dónde caen los pliegues. Si un pliegue se aleja de la marca, vuelve a observar antes de mover el nudillo.",
+        "zonas": [
+          "47,50,37,35",
+          "39,63,33,29"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T057",
+    "unidad": "U10",
+    "titulo": "Dos cortes de la muñeca · Un volumen en perspectiva",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A022",
+      "A023"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T057",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Mide las envolventes",
+        "indicacion": "Dibuja los dos contornos en recuadros del mismo ancho. Compara su altura relativa y señala dónde se ensancha cada borde. Las reproducciones se muestran por separado.",
+        "zonas": [
+          "25,22,53,60",
+          "21,21,56,61"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Agrupa los elementos óseos",
+        "indicacion": "En el primer corte identifica las dos piezas grandes. En el segundo, localiza el grupo de huesos del carpo. Reduce cada conjunto a una mancha clara y reserva un margen para los tejidos que lo rodean.",
+        "zonas": [
+          "29,35,45,43",
+          "25,32,42,45"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Une los planos exteriores",
+        "indicacion": "Dibuja los dos esquemas como secciones transversales dentro de un solo volumen. Mantén un eje común y une los bordes exteriores. Comprueba qué costado gira antes hacia la sombra.",
+        "zonas": [
+          "25,30,51,49",
+          "22,29,53,52"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con tu muñeca",
+        "indicacion": "Observa tu mano en tres cuartos con luz lateral. Dibújala y usa las secciones como guía provisional para el grosor. Si el encaje parece un tubo uniforme, ajusta el cambio de anchura que veas junto a la palma.",
+        "zonas": [
+          "24,23,54,60",
+          "21,21,56,61"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T058",
+    "unidad": "U12",
+    "titulo": "La muñeca por la palma y por el dorso",
+    "tipo": "Comparación gráfica de dos láminas históricas",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuentes": [
+      "A038",
+      "A039"
+    ],
+    "archivo": "avance/atlas-comparativas.html#T058",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Identifica el lado del pulgar",
+        "indicacion": "En la vista palmar está a la izquierda y en la dorsal a la derecha. Etiqueta las dos vistas y sitúa los extremos del antebrazo antes de encajar la mano.",
+        "zonas": [
+          "1,57,29,37",
+          "75,53,24,39"
+        ]
+      },
+      {
+        "paso": 2,
+        "titulo": "Localiza la transición",
+        "indicacion": "Busca el punto donde terminan los extremos del antebrazo y comienza el conjunto del carpo. Marca una guía curva y comprueba su inclinación en cada lámina.",
+        "zonas": [
+          "10,25,48,30",
+          "36,25,49,30"
+        ]
+      },
+      {
+        "paso": 3,
+        "titulo": "Abre el abanico",
+        "indicacion": "Traza desde el centro de la muñeca varias direcciones hacia los metacarpianos. Conserva la dirección independiente del primer rayo. Compara qué espacio ocupa cada lado de la mano.",
+        "zonas": [
+          "1,55,72,44",
+          "29,52,70,46"
+        ]
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja las dos caras del natural",
+        "indicacion": "Haz dos croquis bajo la misma luz, uno por cada cara. Registra el giro con una sombra amplia. Si dibujas estrías del grabado sobre la piel, revisa qué transiciones puedes ver realmente.",
+        "zonas": [
+          "9,31,54,49",
+          "30,33,62,47"
+        ]
+      }
+    ]
   }
 ]
