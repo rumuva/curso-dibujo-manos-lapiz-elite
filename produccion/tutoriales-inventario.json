@@ -1569,5 +1569,195 @@
         "trazado": "M63 187 Q62 317 115 404 L158 514 M143 202 Q161 317 184 413 L198 519"
       }
     ]
+  },
+  {
+    "id": "T043",
+    "unidad": "U08",
+    "titulo": "Anular · Construir el cuarto metacarpiano",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A035",
+    "archivo": "avance/atlas-borde-cubital.html#T043",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Compara los extremos",
+        "indicacion": "Marca la cabeza redondeada de arriba y la base irregular de abajo en la vista izquierda. Une sus centros con una línea fina.",
+        "trazado": "M74 36 L56 326"
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide el cuerpo",
+        "indicacion": "Toma tres anchos en esta vista. Observa cómo la zona media es más estrecha que la cabeza y que el extremo que se apoya en el carpo.",
+        "trazado": "M40 55 L106 57 M32 190 L72 190 M28 310 L96 310"
+      },
+      {
+        "paso": 3,
+        "titulo": "Cambia de punto de vista",
+        "indicacion": "Repite las medidas en la figura derecha. Marca la cara que se orienta hacia el quinto metacarpiano y compara su dirección con la base de la figura anterior.",
+        "trazado": "M189 57 L265 57 M224 191 L266 191 M207 333 Q221 317 259 315 L268 339 Q243 347 214 348 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Pasa al dibujo del dorso",
+        "indicacion": "Dibuja tu mano relajada. Desde el nudillo del anular retrocede hacia la muñeca. Marca este recorrido en vegetal y comprueba que llega a la base del rayo sin confundirse con el eje del dedo medio.",
+        "trazado": "M71 41 Q47 152 51 228 Q49 273 60 323"
+      }
+    ]
+  },
+  {
+    "id": "T044",
+    "unidad": "U09",
+    "titulo": "Meñique · Leer el borde exterior de la palma",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A036",
+    "archivo": "avance/atlas-borde-cubital.html#T044",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Sitúa la base",
+        "indicacion": "Localiza en la vista derecha la cara rotulada para el ganchoso, en el extremo inferior. Señala la posición de esa cara antes de trazar el cuerpo.",
+        "trazado": "M150 304 Q175 282 204 305 Q214 314 218 324"
+      },
+      {
+        "paso": 2,
+        "titulo": "Orienta el eje",
+        "indicacion": "Une el centro de la base con la cabeza de arriba. Compara los bordes alrededor del eje y toma el ancho en el centro y cerca del carpo.",
+        "trazado": "M191 302 Q213 211 205 140 L190 45 M178 167 L223 167 M151 291 L230 291"
+      },
+      {
+        "paso": 3,
+        "titulo": "Contrasta la pieza vecina",
+        "indicacion": "En la figura izquierda, busca la superficie rotulada para el cuarto metacarpiano. Compara hacia dónde mira con la cara del ganchoso de la vista derecha. Usa gris medio para que cada superficie tenga dirección propia.",
+        "trazado": "M24 296 Q30 269 48 274 Q68 280 82 301 Q73 320 49 316 Z"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja un agarre ligero",
+        "indicacion": "Esboza el borde del meñique con la mano abierta. Repite al rodear un tubo vacío y compara la dirección desde la muñeca hasta el nudillo. Si el dedo queda fuera de la palma, vuelve a unir el nudillo con la base del quinto metacarpiano.",
+        "trazado": "M47 292 Q42 205 51 140 L61 44"
+      }
+    ]
+  },
+  {
+    "id": "T045",
+    "unidad": "U04",
+    "titulo": "Falanges · Contar desde cada nudillo",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A037",
+    "archivo": "avance/atlas-borde-cubital.html#T045",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra los nudillos",
+        "indicacion": "Marca las cabezas de los metacarpianos. En esta lámina el pulgar y el índice están separados de sus falanges. Conserva esa referencia al contar.",
+        "trazado": "M18 238 L80 257 L151 275 L211 293 M297 206 L316 202"
+      },
+      {
+        "paso": 2,
+        "titulo": "Sigue un dedo largo",
+        "indicacion": "Recorre el dedo medio, que baja cerca del centro de la figura. Marca los tres segmentos que siguen al nudillo y distingue la punta de la última articulación.",
+        "trazado": "M149 291 L148 430 L148 520 L145 559"
+      },
+      {
+        "paso": 3,
+        "titulo": "Compara con el pulgar",
+        "indicacion": "En el lado derecho localiza las dos falanges. Únelas en un esquema respetando sus ejes. Los espacios de separación del grabado se usan para leer las piezas.",
+        "trazado": "M305 239 L349 301 M349 313 L367 360"
+      },
+      {
+        "paso": 4,
+        "titulo": "Verifica en tu mano",
+        "indicacion": "Dibuja tu mano abierta y marca cada nudillo antes de contar. Delimita todos los tramos con papel vegetal. Si aparecen cuatro segmentos en un dedo largo, identifica el tramo que pertenece al metacarpiano.",
+        "trazado": "M140 123 L150 276 M149 291 L148 430 L148 520 L145 559"
+      }
+    ]
+  },
+  {
+    "id": "T046",
+    "unidad": "U09",
+    "titulo": "Carpo palmar · Encajar la transición hacia la palma",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A038",
+    "archivo": "avance/atlas-borde-cubital.html#T046",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Dos extremos de antebrazo",
+        "indicacion": "Sitúa el radio, a la izquierda, y el cúbito, a la derecha. Comprueba la diferencia de anchura antes de cerrar los límites superiores.",
+        "trazado": "M80 31 L180 31 M242 31 L277 31 M59 154 Q121 140 196 143"
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara las diagonales",
+        "indicacion": "Observa las fibras visibles entre los extremos óseos y el carpo. Traza dos guías cortas que se crucen cerca del centro. Mantén suaves las líneas, ya que corresponden al estudio interno.",
+        "trazado": "M79 191 Q132 211 210 267 M259 169 Q232 233 207 270"
+      },
+      {
+        "paso": 3,
+        "titulo": "Abre la base de la palma",
+        "indicacion": "Marca los metacarpianos que asoman en el borde inferior. Dibuja su abanico a partir de la muñeca y comprueba que el primer rayo se separa hacia la izquierda.",
+        "trazado": "M117 293 L36 397 M151 322 L127 438 M199 331 L210 444 M247 326 L272 428 M284 324 L335 398"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el plano palmar",
+        "indicacion": "Observa tu mano con la palma arriba. Encaja tres masas, una para el antebrazo, otra para la muñeca y otra para la base de la palma. Une las masas con un gris continuo y revisa el contorno junto al pulgar.",
+        "trazado": "M68 183 Q66 232 84 279 Q104 315 127 345 M270 181 Q278 244 284 300"
+      }
+    ]
+  },
+  {
+    "id": "T047",
+    "unidad": "U12",
+    "titulo": "Carpo dorsal · Comparar el cambio de vista",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A039",
+    "archivo": "avance/atlas-borde-cubital.html#T047",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Verifica la orientación",
+        "indicacion": "El radio queda a la derecha en la lámina. Marca su ancho y sitúa el cúbito a la izquierda. Antes de seguir, indica con una flecha hacia qué lado quedaría el pulgar.",
+        "trazado": "M268 42 L383 42 M193 42 L241 42 M407 302 L474 359"
+      },
+      {
+        "paso": 2,
+        "titulo": "Lee la banda oblicua",
+        "indicacion": "Sigue la gran banda dorsal bajo el radio. Observa sus direcciones principales y representa sus límites con dos arcos suaves en el esquema de estudio.",
+        "trazado": "M191 223 Q271 181 385 188 M207 234 Q276 245 389 254"
+      },
+      {
+        "paso": 3,
+        "titulo": "Del eje al abanico",
+        "indicacion": "Desde el centro de la muñeca, marca las direcciones que se abren hacia los metacarpianos inferiores. Compara qué rayo se desvía más hacia el lado derecho en la lámina.",
+        "trazado": "M284 253 L179 378 M299 256 L223 405 M315 257 L293 412 M338 260 L363 413 M370 265 L477 370"
+      },
+      {
+        "paso": 4,
+        "titulo": "Repite por las dos caras",
+        "indicacion": "Haz dos croquis del mismo tamaño de tu muñeca, por la palma y por el dorso. Señala el lado del pulgar en ambos. Compara el perfil bajo la misma luz y registra qué relieves aparecen al girar.",
+        "trazado": "M187 170 Q182 242 208 284 M420 176 Q401 244 432 292"
+      }
+    ]
   }
 ]
