@@ -449,5 +449,124 @@
     "sha256": "49ca62e7d50da63b6352b26ec0cb21ea0625680146299099aadaac950b20aa35",
     "uso": "U06 · U14",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A028",
+    "archivo": "assets/atlas/Gray414.png",
+    "titulo": "Cara anterior · De la masa al tendón",
+    "vista": "Cara anterior · De la masa al tendón",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray414.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      227,
+      700
+    ],
+    "sha256": "15dd40a9a1286e6443ccd5400a6e26308b42cdcf72b1a946b6676fdf9895c2b1",
+    "uso": "U05 · U06",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A029",
+    "archivo": "assets/atlas/Gray415.png",
+    "titulo": "Flexores profundos · Direcciones hacia la palma",
+    "vista": "Flexores profundos · Direcciones hacia la palma",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray415.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      337,
+      1000
+    ],
+    "sha256": "9aaaf0af15f3fb4c57418d3f2e977d4951ae8d3031601608fe151f9bf3e30272",
+    "uso": "U05 · U15",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A030",
+    "archivo": "assets/atlas/Gray416.png",
+    "titulo": "Perfil profundo · Entre índice y pulgar",
+    "vista": "Perfil profundo · Entre índice y pulgar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray416.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      500,
+      466
+    ],
+    "sha256": "93fb1d6ac2265f597f26588bee64cea64b127283afb2c06e7557a29077011058",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A031",
+    "archivo": "assets/atlas/Gray417.png",
+    "titulo": "Corte transversal · Masas del antebrazo",
+    "vista": "Corte transversal · Masas del antebrazo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray417.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      550,
+      422
+    ],
+    "sha256": "d93bb38f4f86fc65360c3e6e44a7d2fd31fb3f3ff69188d9d8ab6147d8a64443",
+    "uso": "U05 · U10",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A032",
+    "archivo": "assets/atlas/Gray418.png",
+    "titulo": "Cara posterior · Abanico de los extensores",
+    "vista": "Cara posterior · Abanico de los extensores",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray418.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      406,
+      1241
+    ],
+    "sha256": "6c90234d781bdcf910debe23e9bc6d898e0f7cdd268d54397e7c742558288fb5",
+    "uso": "U05 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A033",
+    "archivo": "assets/atlas/Gray419.png",
+    "titulo": "Plano posterior profundo · Diagonales hacia el pulgar",
+    "vista": "Plano posterior profundo · Diagonales hacia el pulgar",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray419.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      442,
+      1129
+    ],
+    "sha256": "b29cd49f995c45efac025caf126acf3b84ccfa9442796dcdcff8db8ee0ce6b68",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A034",
+    "archivo": "assets/atlas/Gray420.png",
+    "titulo": "Supinador · El giro nace cerca del codo",
+    "vista": "Supinador · El giro nace cerca del codo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray420.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      329,
+      550
+    ],
+    "sha256": "1a8c5b23a00abf3c965128f7f3db1dade4ecda3dda4396bdef2f85d3f51c51bb",
+    "uso": "U05 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]
