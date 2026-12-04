@@ -1,7 +1,7 @@
 # Dibujo de manos a lápiz Élite — programación revisada
 Docente: Rubén Muñoz Valadés. Formación autónoma avanzada, sin acreditación universitaria oficial.
 
-Estado: diseño curricular, pendiente de producción y auditoría. El índice HTML de 50 horas es una versión anterior.
+Estado: edición de 300 horas publicada para revisión. El índice HTML histórico de 50 horas no corresponde a esta edición. Consulta el [estado del proyecto](estado.md) y el [campus de 30 unidades](avance/index.html).
 
 | Bloque | Unidades y horas | Total |
 |---|---|---:|
@@ -21,4 +21,6 @@ Distribución global prevista, actualizada desde el plan RM45: teoria 3588 min, 
 
 Objetivo general: construir y representar manos desde la anatomía y la observación, controlar perspectiva y valores, desarrollar una colección original y justificar decisiones artísticas.
 
-Entregables pendientes: atlas con referencias verificadas, láminas secuenciales, manual y guía Word/PDF, fichas, evaluación y soluciones separadas, HTML responsive, ZIP y auditoría visual y funcional. Las dos unidades anteriores se conservarán como borradores para revisión y reasignación. No se afirma equivalencia académica ni reconocimiento universitario.
+Evaluación final: en cada unidad U26–U30, sesión 4: 5 minutos para dos casos; sesión 5: 7 minutos para valorar el portfolio. Son 60 minutos ya incluidos, sin añadir horas. La realización de las obras y el ensayo de la defensa están en el tiempo de práctica. Consulta la [evaluación final](avance/evaluacion-final.html).
+
+Pendientes de cierre: revisión anatómica y pedagógica independiente, prueba con lectores de pantalla y pilotaje de los tiempos con alumnado. No se afirma equivalencia académica ni reconocimiento universitario.

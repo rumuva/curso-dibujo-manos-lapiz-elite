@@ -33,4 +33,4 @@
 - U29: Colección original — 960 minutos.
 - U30: Memoria, portfolio y defensa crítica — 360 minutos.
 
-Las actividades prácticas se cuentan una vez. Los proyectos artísticos se integrarán en los talleres y la colección final, sin añadir horas de nuevo. La evaluación final ocupa los 60 minutos de evaluación de U30.
+Las actividades prácticas se cuentan una vez. Los proyectos artísticos se integrarán en los talleres y la colección final, sin añadir horas de nuevo. La evaluación final ocupa 60 minutos ya incluidos en la evaluación ordinaria. En cada unidad U26–U30 se reservan 5 minutos de la sesión 4 para dos casos y 7 minutos de la sesión 5 para la evidencia del portfolio. Total: 25 minutos de casos y 35 de portfolio. La elaboración de las obras y el ensayo de la defensa se mantienen en el tiempo de práctica previsto; no añaden horas.
