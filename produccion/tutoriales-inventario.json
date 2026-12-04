@@ -2426,5 +2426,157 @@
         ]
       }
     ]
+  },
+  {
+    "id": "T062",
+    "unidad": "U19",
+    "titulo": "Relieve del dorso · Elegir qué detalles dibujar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A045",
+    "archivo": "avance/atlas-relieve.html#T062",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja el dorso",
+        "indicacion": "Marca la anchura de la muñeca y el abanico de los dedos. Deja las líneas de la red venosa para después. Comprueba primero la silueta y los huecos.",
+        "trazado": "M120 127 L244 127 M68 296 L288 275"
+      },
+      {
+        "paso": 2,
+        "titulo": "Agrupa las direcciones",
+        "indicacion": "En papel vegetal resume dos recorridos largos del grabado. Dales una dirección general y deja fuera las ramificaciones pequeñas.",
+        "trazado": "M140 53 Q148 169 164 238 Q176 269 140 343 M200 53 Q208 158 232 238 Q240 269 228 343"
+      },
+      {
+        "paso": 3,
+        "titulo": "Contrasta con tu mano",
+        "indicacion": "Apoya la mano con el dorso hacia arriba e ilumínala de lado. Elige un relieve visible para dibujarlo con una transición suave. Comprueba con la vista oblicua si el relieve persiste.",
+        "trazado": "M136 195 Q180 222 184 306 M204 195 Q240 227 228 296"
+      },
+      {
+        "paso": 4,
+        "titulo": "Revisa el contraste",
+        "indicacion": "Mira el boceto a un brazo de distancia. Si los relieves llaman más la atención que el volumen de la mano, aclara sus extremos. Conserva el valor más oscuro para el contacto con la superficie de apoyo cuando realmente se vea.",
+        "trazado": "M108 253 Q156 285 184 301 M212 253 Q244 275 264 306"
+      }
+    ]
+  },
+  {
+    "id": "T063",
+    "unidad": "U10",
+    "titulo": "Del antebrazo al dorso · Conectar tres masas",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A046",
+    "archivo": "avance/atlas-relieve.html#T063",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Traza el gesto",
+        "indicacion": "Localiza el brazo, el antebrazo y la mano en el esquema general. Une sus centros con una línea continua. Reserva sitio para la mano antes de perfilar la muñeca.",
+        "trazado": "M139 98 Q117 217 139 329 Q142 448 115 567 L115 658"
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara tres anchos",
+        "indicacion": "Marca la parte ancha del antebrazo, el estrechamiento inmediato a la mano y el ancho del dorso justo antes de los dedos. En tu boceto anota las tres medidas sin copiar las etiquetas.",
+        "trazado": "M83 420 L168 420 M77 567 L150 567 M45 623 L182 623"
+      },
+      {
+        "paso": 3,
+        "titulo": "Define la transición",
+        "indicacion": "Traza dos curvas suaves desde el tramo estrecho hacia el dorso. Sigue en el grabado el contorno externo para comprobar dónde empieza a abrirse cada borde.",
+        "trazado": "M83 539 Q75 581 51 616 M147 539 Q152 581 174 616"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba el encaje del natural",
+        "indicacion": "Haz una miniatura de tu antebrazo y mano vistos en diagonal. Amplía después solo la muñeca y compara su dirección con la miniatura. Si parece una unión rígida, revisa qué lado empieza a ensancharse primero.",
+        "trazado": "M80 539 L147 539 M72 588 L158 588 M48 623 L176 623"
+      }
+    ]
+  },
+  {
+    "id": "T064",
+    "unidad": "U16",
+    "titulo": "Pliegue del codo · Dibujar un cambio de plano",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A047",
+    "archivo": "avance/atlas-relieve.html#T064",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Separa las masas",
+        "indicacion": "Marca la dirección del brazo que entra desde arriba y la del antebrazo que continúa hacia abajo. Utiliza el contorno del grabado como referencia de encaje.",
+        "trazado": "M178 50 Q164 145 160 215 M164 290 Q153 385 175 470"
+      },
+      {
+        "paso": 2,
+        "titulo": "Encuentra la zona de transición",
+        "indicacion": "Compara el ancho por encima y por debajo del codo. Sitúa una franja suave entre ambos tramos. La franja es una guía para estudiar el dibujo, no un pliegue visible en el grabado.",
+        "trazado": "M102 210 L222 210 M102 280 L226 280"
+      },
+      {
+        "paso": 3,
+        "titulo": "Agrupa la sombra del natural",
+        "indicacion": "Con el codo ligeramente flexionado, observa dónde la sombra cambia de dirección. Dibuja una mancha corta y deja uno de sus extremos menos definido. Mantén el mismo punto de vista.",
+        "trazado": "M109 240 Q160 230 215 255"
+      },
+      {
+        "paso": 4,
+        "titulo": "Compara dos aperturas",
+        "indicacion": "Abre un poco más el codo y repite. Revisa qué ocurre con la longitud y el contraste de la sombra. Si la has repetido sin cambios, señala en el modelo el extremo que se suaviza primero.",
+        "trazado": "M109 245 Q157 250 215 260 M109 270 Q167 260 222 270"
+      }
+    ]
+  },
+  {
+    "id": "T065",
+    "unidad": "U13",
+    "titulo": "Del hombro a los dedos · Una línea de gesto",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A048",
+    "archivo": "avance/atlas-relieve.html#T065",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra los puntos de apoyo",
+        "indicacion": "Localiza hombro, codo y muñeca en la lámina. Haz tres marcas de posición en tu hoja. Comprueba sus alturas antes de unirlas.",
+        "trazado": "M180 144 L213 144 M183 384 L221 384 M228 664 L262 664"
+      },
+      {
+        "paso": 2,
+        "titulo": "Une los tramos",
+        "indicacion": "Traza el gesto general con dos direcciones y una transición. Dibuja después un bloque para el brazo y otro para el antebrazo. Deja los detalles internos para el esquema de consulta.",
+        "trazado": "M191 144 Q221 248 202 392 Q206 512 243 664"
+      },
+      {
+        "paso": 3,
+        "titulo": "Añade la mano al eje",
+        "indicacion": "Prolonga el gesto desde la muñeca hasta el dorso. Compara la salida del pulgar con la dirección de los dedos largos y encaja primero el hueco que los separa.",
+        "trazado": "M247 656 Q251 696 251 760 M247 680 Q284 696 325 744"
+      },
+      {
+        "paso": 4,
+        "titulo": "Haz una miniatura del natural",
+        "indicacion": "Dibuja tu brazo y mano en una pose cómoda en dos minutos. Tapa los dedos y revisa si la muñeca todavía apunta hacia la mano. Luego vuelve al dibujo completo y corrige el eje antes de añadir detalle.",
+        "trazado": "M191 144 Q221 248 202 392 Q206 512 243 664 L254 760"
+      }
+    ]
   }
 ]
