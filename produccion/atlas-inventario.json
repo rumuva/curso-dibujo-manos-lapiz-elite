@@ -568,5 +568,90 @@
     "sha256": "1a8c5b23a00abf3c965128f7f3db1dade4ecda3dda4396bdef2f85d3f51c51bb",
     "uso": "U05 · U12",
     "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A035",
+    "archivo": "assets/atlas/Gray232.png",
+    "titulo": "Cuarto metacarpiano · Dirección del anular",
+    "vista": "Cuarto metacarpiano · Dirección del anular",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray232.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      321,
+      421
+    ],
+    "sha256": "768ee7f178de3a28344f780d9deb0334c1430b44540032c3b68c411d06a60a42",
+    "uso": "U04 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A036",
+    "archivo": "assets/atlas/Gray233.png",
+    "titulo": "Quinto metacarpiano · El borde del meñique",
+    "vista": "Quinto metacarpiano · El borde del meñique",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray233.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      254,
+      375
+    ],
+    "sha256": "8c6e6a6ef375617ebdf015818f8c396e04dc9c4f7887a0af2e7828691c707967",
+    "uso": "U04 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A037",
+    "archivo": "assets/atlas/Gray234.png",
+    "titulo": "Conjunto óseo · Contar las falanges",
+    "vista": "Conjunto óseo · Contar las falanges",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray234.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      400,
+      594
+    ],
+    "sha256": "52117013aaa25af6e987fb49efe45b343398ea3d2557f24f126e578c887a3855",
+    "uso": "U04 · U08",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A038",
+    "archivo": "assets/atlas/Gray334.png",
+    "titulo": "Carpo palmar · Transición desde el antebrazo",
+    "vista": "Carpo palmar · Transición desde el antebrazo",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray334.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      509,
+      466
+    ],
+    "sha256": "7d754f91c3cae875ac3707088ce2102aca107d68d919a276779abbd7be2b5a29",
+    "uso": "U05 · U09",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
+  },
+  {
+    "id": "A039",
+    "archivo": "assets/atlas/Gray335.png",
+    "titulo": "Carpo dorsal · Dirección de las bandas y los ejes",
+    "vista": "Carpo dorsal · Dirección de las bandas y los ejes",
+    "autor": "Henry Vandyke Carter · Anatomy of the Human Body, edición de 1918",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gray335.png",
+    "licencia": "Dominio público",
+    "modificada": false,
+    "dimensiones_originales": [
+      508,
+      441
+    ],
+    "sha256": "51a888df9a99735d4d97c5aaf489b5f2819d4de7030326d4893bc7c6bf6b9db4",
+    "uso": "U05 · U12",
+    "estado": "REFERENCIA INTEGRADA · revisión independiente pendiente"
   }
 ]

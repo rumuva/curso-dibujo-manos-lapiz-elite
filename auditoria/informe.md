@@ -4,7 +4,7 @@ Las 30 unidades cubren 300 horas previstas, 150 ejercicios principales, 90 tarea
 
 [Campus](https://rumuva.github.io/curso-dibujo-manos-lapiz-elite/avance/index.html) · [Atlas interactivo](avance/atlas.html) · [Diez proyectos de taller](avance/proyectos.html) · [Proyecto final y portfolio](avance/Proyecto_final.html) · [Glosario](avance/Glosario.html) · [Fuentes](fuentes.md)
 
-Quedan pendientes el atlas completo, 26 láminas adicionales a las 34 referencias históricas, 48 tutoriales adicionales y la validación de los cuarenta y dos producidos, validación de los diez proyectos de taller, edición definitiva y auditoría integral. La colección de tres originales se realiza como proyecto final del alumnado. Las ocho referencias artísticas y las infografías conceptuales se contabilizan aparte.
+Quedan pendientes el atlas completo, 21 láminas adicionales a las 39 referencias históricas, 48 tutoriales adicionales y la validación de los cuarenta y dos producidos, validación de los diez proyectos de taller, edición definitiva y auditoría integral. La colección de tres originales se realiza como proyecto final del alumnado. Las ocho referencias artísticas y las infografías conceptuales se contabilizan aparte.
 
 
 ## Registro histórico hasta U24
