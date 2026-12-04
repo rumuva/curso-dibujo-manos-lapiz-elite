@@ -2806,5 +2806,233 @@
         "trazado": "M129 276 Q151 294 133 324 M317 228 Q353 276 358 330"
       }
     ]
+  },
+  {
+    "id": "T072",
+    "unidad": "U10",
+    "titulo": "Vista anterior · Medir el estrechamiento de la muñeca",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A049",
+    "archivo": "avance/atlas-perfiles.html#T072",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encuentra los tres anchos",
+        "indicacion": "Marca un ancho en el tercio medio del antebrazo, otro inmediatamente antes de la mano y otro en la base de los dedos. Anota sus diferencias como tres segmentos en el margen.",
+        "trazado": "M85 414 L212 414 M88 648 L184 648 M68 738 L218 738"
+      },
+      {
+        "paso": 2,
+        "titulo": "Traza un eje continuo",
+        "indicacion": "Une el centro de las tres mediciones con una línea fina. Observa dónde cambia de dirección al entrar en la palma. Mantén las líneas de la disección en el esquema de consulta.",
+        "trazado": "M147 198 Q144 423 136 639 Q139 693 144 756"
+      },
+      {
+        "paso": 3,
+        "titulo": "Abre el borde del pulgar",
+        "indicacion": "Observa qué borde se separa primero al llegar a la mano. Esboza la base del pulgar con una diagonal y compara su dirección con la de los dedos largos.",
+        "trazado": "M108 648 Q91 702 59 729 L28 792 M147 702 L150 828"
+      },
+      {
+        "paso": 4,
+        "titulo": "Repítelo en tu mano",
+        "indicacion": "Con el codo apoyado y la palma visible, dibuja el tramo desde el antebrazo hasta los nudillos. Si la palma parece arrancar demasiado pronto, sitúa de nuevo el ancho menor y comprueba dónde vuelven a abrirse los bordes.",
+        "trazado": "M96 621 L187 621 M76 720 L218 720"
+      }
+    ]
+  },
+  {
+    "id": "T073",
+    "unidad": "U10",
+    "titulo": "Plano anterior profundo · Medir cada borde por separado",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A050",
+    "archivo": "avance/atlas-perfiles.html#T073",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca la dirección del conjunto",
+        "indicacion": "Traza un eje largo en el antebrazo y otro corto en la muñeca. Hazlos suaves para poder corregirlos tras medir el contorno.",
+        "trazado": "M237 99 Q224 333 216 540 L220 693"
+      },
+      {
+        "paso": 2,
+        "titulo": "Toma dos medidas laterales",
+        "indicacion": "A la misma altura, mide desde el eje a cada uno de los bordes. Repite más abajo. Dibuja las cuatro medidas en tu hoja para comprobar la asimetría.",
+        "trazado": "M137 279 L307 279 M133 495 L286 495"
+      },
+      {
+        "paso": 3,
+        "titulo": "Recupera la envolvente",
+        "indicacion": "Conecta los extremos de las medidas y ajusta la curva cuando se acerca a la muñeca. Usa el contorno externo del grabado y deja las líneas internas en una capa aparte.",
+        "trazado": "M162 90 Q116 315 137 495 Q154 630 145 702 M295 90 Q320 306 295 477 Q270 621 282 702"
+      },
+      {
+        "paso": 4,
+        "titulo": "Contrasta con el natural",
+        "indicacion": "Gira ligeramente tu antebrazo. Superpón el eje del esquema a tu dibujo nuevo y señala qué borde ha cambiado más. Si ambos se desplazan por igual, revisa las dos distancias en la misma sección.",
+        "trazado": "M149 603 L282 603 M145 684 L282 684"
+      }
+    ]
+  },
+  {
+    "id": "T074",
+    "unidad": "U13",
+    "titulo": "Vista dorsal · Prolongar el gesto hacia los dedos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A051",
+    "archivo": "avance/atlas-perfiles.html#T074",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Fija la dirección larga",
+        "indicacion": "Dibuja el eje del antebrazo y llévalo hasta el centro de la mano. Haz una pausa donde la forma se abre tras la muñeca para revisar la inclinación.",
+        "trazado": "M225 117 Q216 333 240 549 L268 720"
+      },
+      {
+        "paso": 2,
+        "titulo": "Localiza la salida del pulgar",
+        "indicacion": "Elige el dedo que más se separa del conjunto y traza su eje. Compara su ángulo con el que va hacia los dedos centrales.",
+        "trazado": "M259 684 L398 846 M259 684 L259 864"
+      },
+      {
+        "paso": 3,
+        "titulo": "Distribuye los dedos largos",
+        "indicacion": "Desde los nudillos propone cuatro direcciones diferentes. Comprueba los espacios entre puntas antes de dibujar cada falange.",
+        "trazado": "M225 711 L139 864 M240 729 L187 882 M263 738 L244 882 M292 729 L311 864"
+      },
+      {
+        "paso": 4,
+        "titulo": "Dibuja otro gesto",
+        "indicacion": "Observa tu mano dorsal con los dedos relajados. Haz una miniatura con el antebrazo y cuatro ejes digitales. Si todos quedan paralelos, mide los ángulos de las puntas de los dos dedos exteriores y corrígelos primero.",
+        "trazado": "M163 810 L321 819 M235 639 L302 693"
+      }
+    ]
+  },
+  {
+    "id": "T075",
+    "unidad": "U09",
+    "titulo": "Vista anterior · Encajar el arranque del pulgar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A052",
+    "archivo": "avance/atlas-perfiles.html#T075",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Usa la silueta como límite",
+        "indicacion": "Sigue el borde exterior del antebrazo hasta el estrechamiento de la muñeca. Los colores del grabado representan territorios cutáneos. Usa la línea de contorno para medir.",
+        "trazado": "M141 384 Q137 520 96 600 Q93 648 74 680"
+      },
+      {
+        "paso": 2,
+        "titulo": "Busca dónde sale el pulgar",
+        "indicacion": "En la parte baja localiza el borde que se separa del grupo de dedos. Marca su comienzo y su punta con dos referencias antes de unirlas.",
+        "trazado": "M130 624 L67 704 M67 704 L41 712"
+      },
+      {
+        "paso": 3,
+        "titulo": "Mide el hueco vecino",
+        "indicacion": "Compara el intervalo entre el pulgar y el índice con el ángulo que traza el pulgar respecto al eje del antebrazo. Registra el intervalo como una forma de papel.",
+        "trazado": "M82 672 L115 704 L93 760"
+      },
+      {
+        "paso": 4,
+        "titulo": "Haz una vista propia",
+        "indicacion": "Coloca tu palma frente a ti y encaja primero el borde desde la muñeca hasta el pulgar. Si parece que el pulgar nace a la altura de los nudillos, corrige el inicio del contorno antes de retocar la yema.",
+        "trazado": "M130 560 Q111 608 93 656 L52 704"
+      }
+    ]
+  },
+  {
+    "id": "T076",
+    "unidad": "U12",
+    "titulo": "Vista posterior · Detectar qué borde se acorta al girar",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A053",
+    "archivo": "avance/atlas-perfiles.html#T076",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Marca el lado del pulgar",
+        "indicacion": "Localiza el pulgar que se abre a la derecha del grabado. Dibuja el eje del antebrazo y señala hacia qué lado se aparta el pulgar al llegar a la mano.",
+        "trazado": "M162 360 Q190 496 221 616 M221 616 L286 688"
+      },
+      {
+        "paso": 2,
+        "titulo": "Compara los dos bordes",
+        "indicacion": "Mide el espacio que hay desde el eje del dedo medio hasta el extremo de cada lado. Haz las dos medidas desde la misma línea provisional.",
+        "trazado": "M193 656 L297 656 M214 608 L269 608"
+      },
+      {
+        "paso": 3,
+        "titulo": "Registra el giro",
+        "indicacion": "Observa tu dorso y gíralo unos grados. Repite la medición sin desplazar la muñeca sobre la hoja. Conserva en ambos dibujos qué borde se ve más estrecho.",
+        "trazado": "M200 616 L210 720 M262 616 L279 696"
+      },
+      {
+        "paso": 4,
+        "titulo": "Corrige la segunda silueta",
+        "indicacion": "Pon ambos dibujos uno junto al otro. Si parecen calcos, comprueba con el lápiz la anchura del pulgar y del lado del meñique desde cada pose. Corrige el borde que haya cambiado más.",
+        "trazado": "M193 648 L300 648 M210 696 L293 696"
+      }
+    ]
+  },
+  {
+    "id": "T077",
+    "unidad": "U08",
+    "titulo": "Espacios negativos · Dibujar primero los huecos",
+    "tipo": "Lectura gráfica sobre lámina anatómica histórica",
+    "pasos": 4,
+    "duracion_minutos": 20,
+    "fuente": "A054",
+    "archivo": "avance/atlas-perfiles.html#T077",
+    "estado": "EN REVISIÓN",
+    "aceptacion_independiente": false,
+    "secuencia": [
+      {
+        "paso": 1,
+        "titulo": "Encaja el hueco del pulgar",
+        "indicacion": "Dibuja la abertura entre el pulgar y el índice como una forma independiente. Localiza el cierre de la curva y compara el ancho cerca de la punta.",
+        "trazado": "M90 384 Q142 360 185 330 L204 372"
+      },
+      {
+        "paso": 2,
+        "titulo": "Mide dos huecos largos",
+        "indicacion": "Marca los huecos entre dedos largos sin perfilar aún toda la mano. Compara su profundidad y su abertura. Comprueba cuál termina más cerca de la palma.",
+        "trazado": "M228 450 L233 522 M290 444 L304 522"
+      },
+      {
+        "paso": 3,
+        "titulo": "Cierra la silueta alrededor",
+        "indicacion": "Dibuja ahora los bordes que rodean los espacios blancos. Deja un valor claro en los huecos y revisa cómo cambia su forma desde el fondo hasta la abertura.",
+        "trazado": "M95 384 Q147 360 185 330 M233 450 L233 516 M299 450 L318 522"
+      },
+      {
+        "paso": 4,
+        "titulo": "Comprueba los huecos del natural",
+        "indicacion": "Haz una silueta de tu mano relajada. Recorta tres huecos en vegetal o dibújalos por separado. Si se parecen demasiado entre sí, vuelve a comparar dónde se ensancha y dónde se cierra cada uno.",
+        "trazado": "M90 378 Q147 348 185 336 M238 456 L238 528 M304 462 L318 534"
+      }
+    ]
   }
 ]
