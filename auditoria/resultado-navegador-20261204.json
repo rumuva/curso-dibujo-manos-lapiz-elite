@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-04",
+  "perfiles": [
+    {
+      "ancho_px": 390,
+      "cuestionarios_superados": 30,
+      "rutas_comprobadas": 48,
+      "pruebas": [
+        "Bloqueo de U30 al inicio, bloqueo de U02 con 0/5 y apertura con 4/5. Reinicio y persistencia de U01.",
+        "5/5 en cada unidad, apertura consecutiva y 30/30 tras recargar la portada.",
+        "Todas las páginas auxiliares y desplegables del atlas comprobados.",
+        "Guía del atlas cambia y se oculta. Formulario final seleccionable e imprimible."
+      ],
+      "errores_javascript": [],
+      "respuestas_http_erroneas": []
+    },
+    {
+      "ancho_px": 1366,
+      "cuestionarios_superados": 30,
+      "rutas_comprobadas": 48,
+      "pruebas": [
+        "Bloqueo de U30 al inicio, bloqueo de U02 con 0/5 y apertura con 4/5. Reinicio y persistencia de U01.",
+        "5/5 en cada unidad, apertura consecutiva y 30/30 tras recargar la portada.",
+        "Todas las páginas auxiliares y desplegables del atlas comprobados.",
+        "Guía del atlas cambia y se oculta. Formulario final seleccionable e imprimible."
+      ],
+      "errores_javascript": [],
+      "respuestas_http_erroneas": []
+    }
+  ],
+  "incidencias": [],
+  "motor": "131.0.6778.0",
+  "estado": "PASS",
+  "alcance": "Copia local del campus por HTTP, con almacenamiento aislado. Chromium sin interfaz en dos anchos de ventana.",
+  "correcciones": [
+    "Encabezado principal del glosario y del proyecto final."
+  ],
+  "limitaciones": [
+    "Prueba en Chromium. No incluye Safari, Firefox, lectores de pantalla ni pruebas con alumnado.",
+    "La evaluación de casos se selecciona e imprime. Sus respuestas no se envían ni guardan."
+  ],
+  "commit_base": "f4bb67aff39808bd3a4109e6e4b59e902ceb77ba",
+  "arbol_web_probado": "61c5c7ffa85f879afd579a17c8e24557af396d81"
+}
