@@ -7,7 +7,7 @@
  function sync(){const d=read();
   document.querySelectorAll('[data-rm46-target]').forEach(a=>{const n=Number(a.dataset.rm46Target),ok=can(d,n);if(ok){a.href='unidad-'+n+'.html';a.removeAttribute('aria-disabled');a.textContent=a.dataset.rm46Label||'Abrir unidad';}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.textContent='Bloqueada · supera las unidades anteriores';}});
   const guard=document.querySelector('[data-rm46-guard]'),main=document.querySelector('[data-rm46-content]');
-  if(guard&&main){const n=Number(b.dataset.unit.slice(1)),ok=can(d,n);guard.hidden=ok;main.hidden=!ok;if(!ok){const first=Array.from({length:n-1},(_,i)=>i+1).find(i=>!pass(d,i));guard.querySelector('a[data-rm46-resume]').href='unidad-'+first+'.html';}}
+  if(guard&&main){const n=Number(b.dataset.unit.slice(1)),ok=can(d,n);guard.hidden=ok;main.hidden=!ok;const skip=document.querySelector("a.skip");if(skip){skip.href=ok?"#contenido":"#aviso-bloqueo";skip.textContent=ok?"Saltar al contenido":"Saltar al aviso de unidad bloqueada";}if(!ok){const first=Array.from({length:n-1},(_,i)=>i+1).find(i=>!pass(d,i));guard.querySelector('a[data-rm46-resume]').href='unidad-'+first+'.html';}}
  }
  sync();window.addEventListener('pageshow',sync);window.addEventListener('storage',sync);
  document.addEventListener('submit',()=>queueMicrotask(sync));

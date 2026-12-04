@@ -11,7 +11,9 @@
       55,
       25
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Cubre el modelado y deja solo la silueta. Comprueba en el espejo del papel si el vacío entre los dedos sigue describiendo la pose.",
+    "evidencia_de_revision": "Conserva una miniatura anterior y posterior; marca qué borde o vacío cambiaste y qué relación de ancho y alto se mantuvo."
   },
   {
     "id": "P02",
@@ -25,7 +27,9 @@
       60,
       35
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Usa las tres marcas de registro para retirar y reponer el vegetal sin mover la base. Señala una forma visible y otra inferida; no dibujes ambas con el mismo código.",
+    "evidencia_de_revision": "Entrega una foto de las capas separadas y otra del conjunto alineado, con una leyenda de observación e hipótesis."
   },
   {
     "id": "P03",
@@ -39,7 +43,9 @@
       50,
       25
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Superpón los tres dibujos a contraluz. Marca el eje y el contorno del cilindro; una desviación entre fases exige corregir la proyección antes del sombreado.",
+    "evidencia_de_revision": "Adjunta la sección transversal con al menos dos contactos marcados y describe qué solape cambió en el dibujo final."
   },
   {
     "id": "P04",
@@ -53,7 +59,9 @@
       60,
       30
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Tapa la vista lateral y ordena las otras dos referencias de menor a mayor acortamiento. El orden debe poder justificarse por un solape, no por el sombreado.",
+    "evidencia_de_revision": "Anota en cada vista dos referencias visibles, y usa una flecha para señalar dónde corriges un cruce en la versión final."
   },
   {
     "id": "P05",
@@ -67,7 +75,9 @@
       50,
       25
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Oculta las flechas de acción. Los tres fotogramas deben distinguir apoyo, suspensión y retorno solo por el contacto y la sombra.",
+    "evidencia_de_revision": "Incluye una tira de las tres viñetas y un detalle del apoyo final con el punto de contacto identificado."
   },
   {
     "id": "P06",
@@ -81,7 +91,9 @@
       65,
       30
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Superpón el contorno del díptico y compara por separado la dirección de las sombras. El cambio debe venir de la iluminación, no de un nuevo encaje.",
+    "evidencia_de_revision": "Entrega una miniatura tonal de cada versión y marca qué borde pasa de blando a claro o de claro a perdido."
   },
   {
     "id": "P07",
@@ -95,7 +107,9 @@
       65,
       30
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Mira la obra reducida al tamaño de una postal. Si la textura domina sobre el gesto, reserva el mayor contraste para la zona principal.",
+    "evidencia_de_revision": "Conserva una foto general y un recorte del detalle. Anota qué textura quitaste o suavizaste para recuperar la jerarquía."
   },
   {
     "id": "P08",
@@ -109,7 +123,9 @@
       65,
       30
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Retira la reproducción y explica en una frase la decisión gráfica tomada del referente. Debe mantenerse en la pose propia sin copiar su silueta.",
+    "evidencia_de_revision": "Identifica autor, obra y fragmento en la copia, y señala en la pose propia la aplicación y un cambio estructural justificable."
   },
   {
     "id": "P09",
@@ -123,7 +139,9 @@
       50,
       25
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Reduce la cubierta al tamaño de una miniatura y prueba a leer primero el gesto y luego el título. Si ambos compiten, cambia el vacío antes que aumentar el contraste.",
+    "evidencia_de_revision": "Entrega dos miniaturas y la cubierta elegida. Marca el punto de contacto que hace legible la dirección de la acción."
   },
   {
     "id": "P10",
@@ -137,6 +155,8 @@
       65,
       30
     ],
-    "estado": "publicación de taller en revisión"
+    "estado": "publicación de taller en revisión",
+    "prueba_taller": "Numera los trazos de una tarjeta en una copia. Después comprueba si la misma regla hace distinguibles las otras dos acciones sin rótulos.",
+    "evidencia_de_revision": "Adjunta las tres tarjetas, el recuento y una excepción anotada. Explica qué gana la imagen con esa excepción."
   }
 ]
